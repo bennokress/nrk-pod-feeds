@@ -1,0 +1,103 @@
+{
+  "version": "1.2.0",
+  "title": "Flyselskapet Norse konkurs",
+  "author": "NRK",
+  "podcastName": "Dagsrevyen",
+  "chapters": [
+    {
+      "startTime": 8,
+      "title": "Dagsrevyen",
+      "img": "https://nrk-od-world-61.akamaized.net/open/ps/nnfa/nnfa19112726/8db047f4-7.smil/thumb.jpg?t=34&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 61,
+      "title": "Norse",
+      "img": "https://nrk-od-world-61.akamaized.net/open/ps/nnfa/nnfa19112726/8db047f4-7.smil/thumb.jpg?t=87&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 187,
+      "title": "Direkte Bergen",
+      "img": "https://nrk-od-world-61.akamaized.net/open/ps/nnfa/nnfa19112726/8db047f4-7.smil/thumb.jpg?t=212&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 251,
+      "title": "Nussir",
+      "img": "https://nrk-od-world-61.akamaized.net/open/ps/nnfa/nnfa19112726/8db047f4-7.smil/thumb.jpg?t=277&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 360,
+      "title": "Gjest: Aglen",
+      "img": "https://nrk-od-world-61.akamaized.net/open/ps/nnfa/nnfa19112726/8db047f4-7.smil/thumb.jpg?t=386&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 426,
+      "title": "Hvalsafari",
+      "img": "https://nrk-od-world-61.akamaized.net/open/ps/nnfa/nnfa19112726/8db047f4-7.smil/thumb.jpg?t=451&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 533,
+      "title": "Frps alternative budsjett",
+      "img": "https://nrk-od-world-61.akamaized.net/open/ps/nnfa/nnfa19112726/8db047f4-7.smil/thumb.jpg?t=558&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 612,
+      "title": "Gjest: Aglen",
+      "img": "https://nrk-od-world-61.akamaized.net/open/ps/nnfa/nnfa19112726/8db047f4-7.smil/thumb.jpg?t=638&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 678,
+      "title": "Presset øker på MDG",
+      "img": "https://nrk-od-world-61.akamaized.net/open/ps/nnfa/nnfa19112726/8db047f4-7.smil/thumb.jpg?t=703&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 779,
+      "title": "Zelenskyj",
+      "img": "https://nrk-od-world-61.akamaized.net/open/ps/nnfa/nnfa19112726/8db047f4-7.smil/thumb.jpg?t=804&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 885,
+      "title": "Utenriksnyheter",
+      "img": "https://nrk-od-world-61.akamaized.net/open/ps/nnfa/nnfa19112726/8db047f4-7.smil/thumb.jpg?t=910&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 986,
+      "title": "Black Friday",
+      "img": "https://nrk-od-world-61.akamaized.net/open/ps/nnfa/nnfa19112726/8db047f4-7.smil/thumb.jpg?t=1012&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1105,
+      "title": "Leselyst-satsing",
+      "img": "https://nrk-od-world-61.akamaized.net/open/ps/nnfa/nnfa19112726/8db047f4-7.smil/thumb.jpg?t=1130&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1212,
+      "title": "Ekte juletrær",
+      "img": "https://nrk-od-world-61.akamaized.net/open/ps/nnfa/nnfa19112726/8db047f4-7.smil/thumb.jpg?t=1237&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1316,
+      "title": "Sporten",
+      "img": "https://nrk-od-world-61.akamaized.net/open/ps/nnfa/nnfa19112726/8db047f4-7.smil/thumb.jpg?t=1342&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1324,
+      "title": "Klæbo comeback",
+      "img": "https://nrk-od-world-61.akamaized.net/open/ps/nnfa/nnfa19112726/8db047f4-7.smil/thumb.jpg?t=1350&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1379,
+      "title": "Langrenn",
+      "img": "https://nrk-od-world-61.akamaized.net/open/ps/nnfa/nnfa19112726/8db047f4-7.smil/thumb.jpg?t=1405&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1449,
+      "title": "Kombinert",
+      "img": "https://nrk-od-world-61.akamaized.net/open/ps/nnfa/nnfa19112726/8db047f4-7.smil/thumb.jpg?t=1474&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1515,
+      "title": "Værmelding",
+      "img": "https://nrk-od-world-61.akamaized.net/open/ps/nnfa/nnfa19112726/8db047f4-7.smil/thumb.jpg?t=1540&scale=1920x1080&v=high"
+    }
+  ]
+}
