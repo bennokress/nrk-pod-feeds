@@ -1,0 +1,88 @@
+{
+  "version": "1.2.0",
+  "title": "Spennende innspurt i spansk valgkamp",
+  "author": "NRK",
+  "podcastName": "Kveldsnytt",
+  "chapters": [
+    {
+      "startTime": 0,
+      "title": "VIGNETT",
+      "img": "https://nrk-od-world-86.akamaized.net/open/ps/nnfa/nnfa23112726/4bb9c3fc-5.smil/thumb.jpg?t=26&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 37,
+      "title": "Kongsberg",
+      "img": "https://nrk-od-world-86.akamaized.net/open/ps/nnfa/nnfa23112726/4bb9c3fc-5.smil/thumb.jpg?t=62&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 62,
+      "title": "Spania migranter",
+      "img": "https://nrk-od-world-86.akamaized.net/open/ps/nnfa/nnfa23112726/4bb9c3fc-5.smil/thumb.jpg?t=88&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 154,
+      "title": "MDG krever mer åpenhet rundt gruvesalg",
+      "img": "https://nrk-od-world-86.akamaized.net/open/ps/nnfa/nnfa23112726/4bb9c3fc-5.smil/thumb.jpg?t=179&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 252,
+      "title": "Monster energy",
+      "img": "https://nrk-od-world-86.akamaized.net/open/ps/nnfa/nnfa23112726/4bb9c3fc-5.smil/thumb.jpg?t=278&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 284,
+      "title": "Estland grense",
+      "img": "https://nrk-od-world-86.akamaized.net/open/ps/nnfa/nnfa23112726/4bb9c3fc-5.smil/thumb.jpg?t=309&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 306,
+      "title": "Norse",
+      "img": "https://nrk-od-world-86.akamaized.net/open/ps/nnfa/nnfa23112726/4bb9c3fc-5.smil/thumb.jpg?t=331&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 368,
+      "title": "Dyr bru",
+      "img": "https://nrk-od-world-86.akamaized.net/open/ps/nnfa/nnfa23112726/4bb9c3fc-5.smil/thumb.jpg?t=394&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 400,
+      "title": "Nettpromo",
+      "img": "https://nrk-od-world-86.akamaized.net/open/ps/nnfa/nnfa23112726/4bb9c3fc-5.smil/thumb.jpg?t=426&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 421,
+      "title": "Julebordsesongen",
+      "img": "https://nrk-od-world-86.akamaized.net/open/ps/nnfa/nnfa23112726/4bb9c3fc-5.smil/thumb.jpg?t=446&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 525,
+      "title": "Skiskyting",
+      "img": "https://nrk-od-world-86.akamaized.net/open/ps/nnfa/nnfa23112726/4bb9c3fc-5.smil/thumb.jpg?t=551&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 605,
+      "title": "Premier League",
+      "img": "https://nrk-od-world-86.akamaized.net/open/ps/nnfa/nnfa23112726/4bb9c3fc-5.smil/thumb.jpg?t=631&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 671,
+      "title": "Fotball",
+      "img": "https://nrk-od-world-86.akamaized.net/open/ps/nnfa/nnfa23112726/4bb9c3fc-5.smil/thumb.jpg?t=697&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 693,
+      "title": "Friski",
+      "img": "https://nrk-od-world-86.akamaized.net/open/ps/nnfa/nnfa23112726/4bb9c3fc-5.smil/thumb.jpg?t=718&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 775,
+      "title": "Været Kveldsnytt",
+      "img": "https://nrk-od-world-86.akamaized.net/open/ps/nnfa/nnfa23112726/4bb9c3fc-5.smil/thumb.jpg?t=800&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 844,
+      "title": "AVSLUTT",
+      "img": "https://nrk-od-world-86.akamaized.net/open/ps/nnfa/nnfa23112726/4bb9c3fc-5.smil/thumb.jpg?t=869&scale=1920x1080&v=high"
+    }
+  ]
+}
