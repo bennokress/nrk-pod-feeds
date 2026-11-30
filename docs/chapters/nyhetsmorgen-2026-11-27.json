@@ -1,0 +1,278 @@
+{
+  "version": "1.2.0",
+  "title": "Skyhøye strømpriser",
+  "author": "NRK",
+  "podcastName": "Nyhetsmorgen",
+  "chapters": [
+    {
+      "startTime": 0,
+      "title": "Åpning 06:30",
+      "img": "https://nrk-od-world-21.akamaized.net/open/ps/nnfa/nnfa05112726/7da40f49-7.smil/thumb.jpg?t=25&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 80,
+      "title": "Tiltak mot høye strømpriser",
+      "img": "https://nrk-od-world-21.akamaized.net/open/ps/nnfa/nnfa05112726/7da40f49-7.smil/thumb.jpg?t=105&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 200,
+      "title": "Folk om å vaksinere seg",
+      "img": "https://nrk-od-world-21.akamaized.net/open/ps/nnfa/nnfa05112726/7da40f49-7.smil/thumb.jpg?t=226&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 269,
+      "title": "Vaksinere seg eller ikke",
+      "img": "https://nrk-od-world-21.akamaized.net/open/ps/nnfa/nnfa05112726/7da40f49-7.smil/thumb.jpg?t=295&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 520,
+      "title": "Siste nytt",
+      "img": "https://nrk-od-world-21.akamaized.net/open/ps/nnfa/nnfa05112726/7da40f49-7.smil/thumb.jpg?t=545&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 689,
+      "title": "Julebord i endring",
+      "img": "https://nrk-od-world-21.akamaized.net/open/ps/nnfa/nnfa05112726/7da40f49-7.smil/thumb.jpg?t=715&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 866,
+      "title": "NFI stenger søkeportal",
+      "img": "https://nrk-od-world-21.akamaized.net/open/ps/nnfa/nnfa05112726/7da40f49-7.smil/thumb.jpg?t=891&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1042,
+      "title": "Overskrifter 06:45",
+      "img": "https://nrk-od-world-21.akamaized.net/open/ps/nnfa/nnfa05112726/7da40f49-7.smil/thumb.jpg?t=1067&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1096,
+      "title": "Norsk 17-åring trekte seg frå drapsoppdrag",
+      "img": "https://nrk-od-world-21.akamaized.net/open/ps/nnfa/nnfa05112726/7da40f49-7.smil/thumb.jpg?t=1122&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1189,
+      "title": "Etter COP31",
+      "img": "https://nrk-od-world-21.akamaized.net/open/ps/nnfa/nnfa05112726/7da40f49-7.smil/thumb.jpg?t=1214&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1412,
+      "title": "Nvidia tar grep",
+      "img": "https://nrk-od-world-21.akamaized.net/open/ps/nnfa/nnfa05112726/7da40f49-7.smil/thumb.jpg?t=1437&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1655,
+      "title": "17-åringen Storm satser på racing",
+      "img": "https://nrk-od-world-21.akamaized.net/open/ps/nnfa/nnfa05112726/7da40f49-7.smil/thumb.jpg?t=1681&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1808,
+      "title": "Åpning 07:00",
+      "img": "https://nrk-od-world-21.akamaized.net/open/ps/nnfa/nnfa05112726/7da40f49-7.smil/thumb.jpg?t=1834&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1874,
+      "title": "Tiltak mot høye strømpriser",
+      "img": "https://nrk-od-world-21.akamaized.net/open/ps/nnfa/nnfa05112726/7da40f49-7.smil/thumb.jpg?t=1900&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2072,
+      "title": "Politisk toppmøte i Debatten",
+      "img": "https://nrk-od-world-21.akamaized.net/open/ps/nnfa/nnfa05112726/7da40f49-7.smil/thumb.jpg?t=2097&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2345,
+      "title": "Før Politisk kvarter",
+      "img": "https://nrk-od-world-21.akamaized.net/open/ps/nnfa/nnfa05112726/7da40f49-7.smil/thumb.jpg?t=2370&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2375,
+      "title": "Vil ikke forhandle med arabiske partier",
+      "img": "https://nrk-od-world-21.akamaized.net/open/ps/nnfa/nnfa05112726/7da40f49-7.smil/thumb.jpg?t=2400&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2599,
+      "title": "Ingen vil snakke med de arabiske partiene",
+      "img": "https://nrk-od-world-21.akamaized.net/open/ps/nnfa/nnfa05112726/7da40f49-7.smil/thumb.jpg?t=2625&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2905,
+      "title": "Overskrifter 07:15",
+      "img": "https://nrk-od-world-21.akamaized.net/open/ps/nnfa/nnfa05112726/7da40f49-7.smil/thumb.jpg?t=2931&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2954,
+      "title": "Fosterheimkrise",
+      "img": "https://nrk-od-world-21.akamaized.net/open/ps/nnfa/nnfa05112726/7da40f49-7.smil/thumb.jpg?t=2979&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 3149,
+      "title": "Mulig Norse-konkurs, hva nå?",
+      "img": "https://nrk-od-world-21.akamaized.net/open/ps/nnfa/nnfa05112726/7da40f49-7.smil/thumb.jpg?t=3174&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 3391,
+      "title": "Trygge gatelys",
+      "img": "https://nrk-od-world-21.akamaized.net/open/ps/nnfa/nnfa05112726/7da40f49-7.smil/thumb.jpg?t=3417&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 3565,
+      "title": "Teasing dagens sending",
+      "img": "https://nrk-od-world-21.akamaized.net/open/ps/nnfa/nnfa05112726/7da40f49-7.smil/thumb.jpg?t=3590&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 3567,
+      "title": "Bakemesterskapet - julespesial - starter lør",
+      "img": "https://nrk-od-world-21.akamaized.net/open/ps/nnfa/nnfa05112726/7da40f49-7.smil/thumb.jpg?t=3592&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 3599,
+      "title": "Overskrifter 07:30",
+      "img": "https://nrk-od-world-21.akamaized.net/open/ps/nnfa/nnfa05112726/7da40f49-7.smil/thumb.jpg?t=3624&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 3632,
+      "title": "Færre har tatt vaksine",
+      "img": "https://nrk-od-world-21.akamaized.net/open/ps/nnfa/nnfa05112726/7da40f49-7.smil/thumb.jpg?t=3658&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 3758,
+      "title": "Tiltak mot høye strømpriser",
+      "img": "https://nrk-od-world-21.akamaized.net/open/ps/nnfa/nnfa05112726/7da40f49-7.smil/thumb.jpg?t=3783&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 3880,
+      "title": "Norsk 17-åring trakk seg fra drapsoppdrag",
+      "img": "https://nrk-od-world-21.akamaized.net/open/ps/nnfa/nnfa05112726/7da40f49-7.smil/thumb.jpg?t=3905&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 3972,
+      "title": "NFI stenger søkeportal",
+      "img": "https://nrk-od-world-21.akamaized.net/open/ps/nnfa/nnfa05112726/7da40f49-7.smil/thumb.jpg?t=3997&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 4080,
+      "title": "Julebord i endring",
+      "img": "https://nrk-od-world-21.akamaized.net/open/ps/nnfa/nnfa05112726/7da40f49-7.smil/thumb.jpg?t=4105&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 4199,
+      "title": "Åpning 07:40",
+      "img": "https://nrk-od-world-21.akamaized.net/open/ps/nnfa/nnfa05112726/7da40f49-7.smil/thumb.jpg?t=4225&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 4209,
+      "title": "Færre julebordsbestillinger",
+      "img": "https://nrk-od-world-21.akamaized.net/open/ps/nnfa/nnfa05112726/7da40f49-7.smil/thumb.jpg?t=4234&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 4438,
+      "title": "Topper 07:44",
+      "img": "https://nrk-od-world-21.akamaized.net/open/ps/nnfa/nnfa05112726/7da40f49-7.smil/thumb.jpg?t=4464&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 5399,
+      "title": "NRK Nyheter 08:00",
+      "img": "https://nrk-od-world-21.akamaized.net/open/ps/nnfa/nnfa05112726/7da40f49-7.smil/thumb.jpg?t=5425&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 5579,
+      "title": "Åpning 08:03",
+      "img": "https://nrk-od-world-21.akamaized.net/open/ps/nnfa/nnfa05112726/7da40f49-7.smil/thumb.jpg?t=5604&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 5657,
+      "title": "Tiltak mot høye strømpriser",
+      "img": "https://nrk-od-world-21.akamaized.net/open/ps/nnfa/nnfa05112726/7da40f49-7.smil/thumb.jpg?t=5683&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 5855,
+      "title": "Valg i Spania",
+      "img": "https://nrk-od-world-21.akamaized.net/open/ps/nnfa/nnfa05112726/7da40f49-7.smil/thumb.jpg?t=5881&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 6099,
+      "title": "Hvor mye makt har tech-toppene?",
+      "img": "https://nrk-od-world-21.akamaized.net/open/ps/nnfa/nnfa05112726/7da40f49-7.smil/thumb.jpg?t=6125&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 6370,
+      "title": "Overskrifter 08:15",
+      "img": "https://nrk-od-world-21.akamaized.net/open/ps/nnfa/nnfa05112726/7da40f49-7.smil/thumb.jpg?t=6396&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 6415,
+      "title": "Mener oppdrettsbransjen har vokst for mye",
+      "img": "https://nrk-od-world-21.akamaized.net/open/ps/nnfa/nnfa05112726/7da40f49-7.smil/thumb.jpg?t=6440&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 6667,
+      "title": "Fredagspanelet",
+      "img": "https://nrk-od-world-21.akamaized.net/open/ps/nnfa/nnfa05112726/7da40f49-7.smil/thumb.jpg?t=6692&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 7361,
+      "title": "Overskrifter 08:30",
+      "img": "https://nrk-od-world-21.akamaized.net/open/ps/nnfa/nnfa05112726/7da40f49-7.smil/thumb.jpg?t=7387&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 7417,
+      "title": "Færre har tatt vaksine",
+      "img": "https://nrk-od-world-21.akamaized.net/open/ps/nnfa/nnfa05112726/7da40f49-7.smil/thumb.jpg?t=7443&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 7497,
+      "title": "Zelenskyj mot Trump",
+      "img": "https://nrk-od-world-21.akamaized.net/open/ps/nnfa/nnfa05112726/7da40f49-7.smil/thumb.jpg?t=7523&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 7733,
+      "title": "Protesterer mot Black Week",
+      "img": "https://nrk-od-world-21.akamaized.net/open/ps/nnfa/nnfa05112726/7da40f49-7.smil/thumb.jpg?t=7758&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 7920,
+      "title": "Vil ikke forhandle med arabiske partier",
+      "img": "https://nrk-od-world-21.akamaized.net/open/ps/nnfa/nnfa05112726/7da40f49-7.smil/thumb.jpg?t=7945&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 8142,
+      "title": "Ingen vil snakke med de arabiske partiene",
+      "img": "https://nrk-od-world-21.akamaized.net/open/ps/nnfa/nnfa05112726/7da40f49-7.smil/thumb.jpg?t=8167&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 8361,
+      "title": "Overskrifter 08:45",
+      "img": "https://nrk-od-world-21.akamaized.net/open/ps/nnfa/nnfa05112726/7da40f49-7.smil/thumb.jpg?t=8387&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 8406,
+      "title": "Fosterheimkrise",
+      "img": "https://nrk-od-world-21.akamaized.net/open/ps/nnfa/nnfa05112726/7da40f49-7.smil/thumb.jpg?t=8432&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 8524,
+      "title": "SV mener MDG overdriver dieseprisen",
+      "img": "https://nrk-od-world-21.akamaized.net/open/ps/nnfa/nnfa05112726/7da40f49-7.smil/thumb.jpg?t=8550&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 8707,
+      "title": "Julebord i endring",
+      "img": "https://nrk-od-world-21.akamaized.net/open/ps/nnfa/nnfa05112726/7da40f49-7.smil/thumb.jpg?t=8732&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 8845,
+      "title": "DIR Før Abels tårn i NRK P2",
+      "img": "https://nrk-od-world-21.akamaized.net/open/ps/nnfa/nnfa05112726/7da40f49-7.smil/thumb.jpg?t=8871&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 8903,
+      "title": "Været i dag",
+      "img": "https://nrk-od-world-21.akamaized.net/open/ps/nnfa/nnfa05112726/7da40f49-7.smil/thumb.jpg?t=8929&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 8989,
+      "title": "Avslutning",
+      "img": "https://nrk-od-world-21.akamaized.net/open/ps/nnfa/nnfa05112726/7da40f49-7.smil/thumb.jpg?t=9003.52&scale=1920x1080&v=high"
+    }
+  ]
+}

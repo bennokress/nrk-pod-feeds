@@ -1,0 +1,78 @@
+{
+  "version": "1.2.0",
+  "title": "Byer under vann",
+  "author": "NRK",
+  "podcastName": "Kveldsnytt",
+  "chapters": [
+    {
+      "startTime": 0,
+      "title": "VIGNETT",
+      "img": "https://nrk-od-world-11.akamaized.net/open/ps/nnfa/nnfa23112826/9e44a747-6.smil/thumb.jpg?t=25&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 36,
+      "title": "Flom",
+      "img": "https://nrk-od-world-11.akamaized.net/open/ps/nnfa/nnfa23112826/9e44a747-6.smil/thumb.jpg?t=61&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 131,
+      "title": "Israel",
+      "img": "https://nrk-od-world-11.akamaized.net/open/ps/nnfa/nnfa23112826/9e44a747-6.smil/thumb.jpg?t=156&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 161,
+      "title": "Brann gård",
+      "img": "https://nrk-od-world-11.akamaized.net/open/ps/nnfa/nnfa23112826/9e44a747-6.smil/thumb.jpg?t=186&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 189,
+      "title": "Harket",
+      "img": "https://nrk-od-world-11.akamaized.net/open/ps/nnfa/nnfa23112826/9e44a747-6.smil/thumb.jpg?t=214&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 287,
+      "title": "Bomring Drammen",
+      "img": "https://nrk-od-world-11.akamaized.net/open/ps/nnfa/nnfa23112826/9e44a747-6.smil/thumb.jpg?t=312&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 350,
+      "title": "Peru beslag",
+      "img": "https://nrk-od-world-11.akamaized.net/open/ps/nnfa/nnfa23112826/9e44a747-6.smil/thumb.jpg?t=375&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 378,
+      "title": "Maskorama",
+      "img": "https://nrk-od-world-11.akamaized.net/open/ps/nnfa/nnfa23112826/9e44a747-6.smil/thumb.jpg?t=404&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 454,
+      "title": "Nøtteknekkeren",
+      "img": "https://nrk-od-world-11.akamaized.net/open/ps/nnfa/nnfa23112826/9e44a747-6.smil/thumb.jpg?t=480&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 564,
+      "title": "Fotball",
+      "img": "https://nrk-od-world-11.akamaized.net/open/ps/nnfa/nnfa23112826/9e44a747-6.smil/thumb.jpg?t=590&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 647,
+      "title": "Ishockey",
+      "img": "https://nrk-od-world-11.akamaized.net/open/ps/nnfa/nnfa23112826/9e44a747-6.smil/thumb.jpg?t=673&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 737,
+      "title": "Håndball",
+      "img": "https://nrk-od-world-11.akamaized.net/open/ps/nnfa/nnfa23112826/9e44a747-6.smil/thumb.jpg?t=762&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 767,
+      "title": "Været Kveldsnytt",
+      "img": "https://nrk-od-world-11.akamaized.net/open/ps/nnfa/nnfa23112826/9e44a747-6.smil/thumb.jpg?t=792&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 834,
+      "title": "AVSLUTT",
+      "img": "https://nrk-od-world-11.akamaized.net/open/ps/nnfa/nnfa23112826/9e44a747-6.smil/thumb.jpg?t=860&scale=1920x1080&v=high"
+    }
+  ]
+}

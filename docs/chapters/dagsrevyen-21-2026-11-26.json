@@ -1,0 +1,53 @@
+{
+  "version": "1.2.0",
+  "title": "Riksrevisjonen: Sykehusene mindre effektive",
+  "author": "NRK",
+  "podcastName": "Dagsrevyen 21",
+  "chapters": [
+    {
+      "startTime": 0,
+      "title": "Dagsrevyen 21",
+      "img": "https://nrk-od-world-99.akamaized.net/open/ps/nnfa/nnfa21112626/59b78c47-10.smil/thumb.jpg?t=25&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 25,
+      "title": "Rapport om helseøkonomi",
+      "img": "https://nrk-od-world-99.akamaized.net/open/ps/nnfa/nnfa21112626/59b78c47-10.smil/thumb.jpg?t=51&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 131,
+      "title": "Sverige regjering",
+      "img": "https://nrk-od-world-99.akamaized.net/open/ps/nnfa/nnfa21112626/59b78c47-10.smil/thumb.jpg?t=156&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 215,
+      "title": "Norse",
+      "img": "https://nrk-od-world-99.akamaized.net/open/ps/nnfa/nnfa21112626/59b78c47-10.smil/thumb.jpg?t=241&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 307,
+      "title": "Influensa",
+      "img": "https://nrk-od-world-99.akamaized.net/open/ps/nnfa/nnfa21112626/59b78c47-10.smil/thumb.jpg?t=333&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 335,
+      "title": "Direkte:",
+      "img": "https://nrk-od-world-99.akamaized.net/open/ps/nnfa/nnfa21112626/59b78c47-10.smil/thumb.jpg?t=360&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 499,
+      "title": "Brageprisen",
+      "img": "https://nrk-od-world-99.akamaized.net/open/ps/nnfa/nnfa21112626/59b78c47-10.smil/thumb.jpg?t=525&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 527,
+      "title": "Været",
+      "img": "https://nrk-od-world-99.akamaized.net/open/ps/nnfa/nnfa21112626/59b78c47-10.smil/thumb.jpg?t=552&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 577,
+      "title": "AVSLUTT",
+      "img": "https://nrk-od-world-99.akamaized.net/open/ps/nnfa/nnfa21112626/59b78c47-10.smil/thumb.jpg?t=596.6&scale=1920x1080&v=high"
+    }
+  ]
+}

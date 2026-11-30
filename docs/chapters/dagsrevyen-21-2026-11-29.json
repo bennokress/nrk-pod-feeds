@@ -1,0 +1,68 @@
+{
+  "version": "1.2.0",
+  "title": "Fare for spredning",
+  "author": "NRK",
+  "podcastName": "Dagsrevyen 21",
+  "chapters": [
+    {
+      "startTime": 0,
+      "title": "Dagsrevyen 21",
+      "img": "https://nrk-od-world-72.akamaized.net/open/ps/nnfa/nnfa21112926/32f26f66-6.smil/thumb.jpg?t=26&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 28,
+      "title": "Valg Spania",
+      "img": "https://nrk-od-world-72.akamaized.net/open/ps/nnfa/nnfa21112926/32f26f66-6.smil/thumb.jpg?t=53&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 64,
+      "title": "Direkte:",
+      "img": "https://nrk-od-world-72.akamaized.net/open/ps/nnfa/nnfa21112926/32f26f66-6.smil/thumb.jpg?t=90&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 207,
+      "title": "Brann Trøndelag",
+      "img": "https://nrk-od-world-72.akamaized.net/open/ps/nnfa/nnfa21112926/32f26f66-6.smil/thumb.jpg?t=233&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 294,
+      "title": "Albania",
+      "img": "https://nrk-od-world-72.akamaized.net/open/ps/nnfa/nnfa21112926/32f26f66-6.smil/thumb.jpg?t=320&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 325,
+      "title": "Kapp Verde",
+      "img": "https://nrk-od-world-72.akamaized.net/open/ps/nnfa/nnfa21112926/32f26f66-6.smil/thumb.jpg?t=351&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 345,
+      "title": "Sverige",
+      "img": "https://nrk-od-world-72.akamaized.net/open/ps/nnfa/nnfa21112926/32f26f66-6.smil/thumb.jpg?t=370&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 397,
+      "title": "Cuba",
+      "img": "https://nrk-od-world-72.akamaized.net/open/ps/nnfa/nnfa21112926/32f26f66-6.smil/thumb.jpg?t=423&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 480,
+      "title": "Haaland sint",
+      "img": "https://nrk-od-world-72.akamaized.net/open/ps/nnfa/nnfa21112926/32f26f66-6.smil/thumb.jpg?t=506&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 511,
+      "title": "Nettpromo",
+      "img": "https://nrk-od-world-72.akamaized.net/open/ps/nnfa/nnfa21112926/32f26f66-6.smil/thumb.jpg?t=537&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 527,
+      "title": "Været",
+      "img": "https://nrk-od-world-72.akamaized.net/open/ps/nnfa/nnfa21112926/32f26f66-6.smil/thumb.jpg?t=553&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 583,
+      "title": "AVSLUTT",
+      "img": "https://nrk-od-world-72.akamaized.net/open/ps/nnfa/nnfa21112926/32f26f66-6.smil/thumb.jpg?t=603.6&scale=1920x1080&v=high"
+    }
+  ]
+}
