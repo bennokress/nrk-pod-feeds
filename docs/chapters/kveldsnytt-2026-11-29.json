@@ -1,0 +1,78 @@
+{
+  "version": "1.2.0",
+  "title": "Erklærer valgseier",
+  "author": "NRK",
+  "podcastName": "Kveldsnytt",
+  "chapters": [
+    {
+      "startTime": 0,
+      "title": "VIGNETT",
+      "img": "https://nrk-od-world-35.akamaized.net/open/ps/nnfa/nnfa23112926/9450ad2d-5.smil/thumb.jpg?t=26&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 40,
+      "title": "Valg Spania",
+      "img": "https://nrk-od-world-35.akamaized.net/open/ps/nnfa/nnfa23112926/9450ad2d-5.smil/thumb.jpg?t=66&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 114,
+      "title": "Direkte:",
+      "img": "https://nrk-od-world-35.akamaized.net/open/ps/nnfa/nnfa23112926/9450ad2d-5.smil/thumb.jpg?t=139&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 256,
+      "title": "Brann Trøndelag",
+      "img": "https://nrk-od-world-35.akamaized.net/open/ps/nnfa/nnfa23112926/9450ad2d-5.smil/thumb.jpg?t=282&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 306,
+      "title": "Kate",
+      "img": "https://nrk-od-world-35.akamaized.net/open/ps/nnfa/nnfa23112926/9450ad2d-5.smil/thumb.jpg?t=331&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 415,
+      "title": "Farevarsel",
+      "img": "https://nrk-od-world-35.akamaized.net/open/ps/nnfa/nnfa23112926/9450ad2d-5.smil/thumb.jpg?t=440&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 486,
+      "title": "Nettpromo",
+      "img": "https://nrk-od-world-35.akamaized.net/open/ps/nnfa/nnfa23112926/9450ad2d-5.smil/thumb.jpg?t=512&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 501,
+      "title": "Julegran tennes",
+      "img": "https://nrk-od-world-35.akamaized.net/open/ps/nnfa/nnfa23112926/9450ad2d-5.smil/thumb.jpg?t=527&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 604,
+      "title": "Fotball",
+      "img": "https://nrk-od-world-35.akamaized.net/open/ps/nnfa/nnfa23112926/9450ad2d-5.smil/thumb.jpg?t=629&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 676,
+      "title": "Arsenal-City",
+      "img": "https://nrk-od-world-35.akamaized.net/open/ps/nnfa/nnfa23112926/9450ad2d-5.smil/thumb.jpg?t=701&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 700,
+      "title": "Parahockey",
+      "img": "https://nrk-od-world-35.akamaized.net/open/ps/nnfa/nnfa23112926/9450ad2d-5.smil/thumb.jpg?t=726&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 736,
+      "title": "Alpint",
+      "img": "https://nrk-od-world-35.akamaized.net/open/ps/nnfa/nnfa23112926/9450ad2d-5.smil/thumb.jpg?t=761&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 839,
+      "title": "Været Kveldsnytt",
+      "img": "https://nrk-od-world-35.akamaized.net/open/ps/nnfa/nnfa23112926/9450ad2d-5.smil/thumb.jpg?t=865&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 900,
+      "title": "AVSLUTT",
+      "img": "https://nrk-od-world-35.akamaized.net/open/ps/nnfa/nnfa23112926/9450ad2d-5.smil/thumb.jpg?t=916.68&scale=1920x1080&v=high"
+    }
+  ]
+}
