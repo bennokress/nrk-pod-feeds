@@ -1,3 +1,8 @@
+# lxml comes in via podgen. Only take prebuilt wheels so a fresh release
+# without wheels for our Python version falls back to the previous version
+# instead of failing to build from source.
+--only-binary=lxml
+
 requests==2.34.2
 podgen==1.1.0
 pytest==9.2.0
