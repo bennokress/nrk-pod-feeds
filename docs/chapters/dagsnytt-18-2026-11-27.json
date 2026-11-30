@@ -1,0 +1,58 @@
+{
+  "version": "1.2.0",
+  "title": "Frps alternative budsjett",
+  "author": "NRK",
+  "podcastName": "Dagsnytt 18",
+  "chapters": [
+    {
+      "startTime": 2,
+      "title": "Dagsnytt atten",
+      "img": "https://nrk-od-world-23.akamaized.net/open/ps/nnfa/nnfa56112726/0e1a50c7-6.smil/thumb.jpg?t=27&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 52,
+      "title": "Frps budsjett",
+      "img": "https://nrk-od-world-23.akamaized.net/open/ps/nnfa/nnfa56112726/0e1a50c7-6.smil/thumb.jpg?t=78&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 933,
+      "title": "- Homofili kan gå over",
+      "img": "https://nrk-od-world-23.akamaized.net/open/ps/nnfa/nnfa56112726/0e1a50c7-6.smil/thumb.jpg?t=959&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1541,
+      "title": "Styring av høyere utdanning",
+      "img": "https://nrk-od-world-23.akamaized.net/open/ps/nnfa/nnfa56112726/0e1a50c7-6.smil/thumb.jpg?t=1566&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1987,
+      "title": "Kommer senere",
+      "img": "https://nrk-od-world-23.akamaized.net/open/ps/nnfa/nnfa56112726/0e1a50c7-6.smil/thumb.jpg?t=2012&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2004,
+      "title": "Utenlandske selskaper",
+      "img": "https://nrk-od-world-23.akamaized.net/open/ps/nnfa/nnfa56112726/0e1a50c7-6.smil/thumb.jpg?t=2029&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2609,
+      "title": "Valg i Spania",
+      "img": "https://nrk-od-world-23.akamaized.net/open/ps/nnfa/nnfa56112726/0e1a50c7-6.smil/thumb.jpg?t=2634&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 3051,
+      "title": "Norges styggeste bygg?",
+      "img": "https://nrk-od-world-23.akamaized.net/open/ps/nnfa/nnfa56112726/0e1a50c7-6.smil/thumb.jpg?t=3076&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 3526,
+      "title": "AVSLUTNING",
+      "img": "https://nrk-od-world-23.akamaized.net/open/ps/nnfa/nnfa56112726/0e1a50c7-6.smil/thumb.jpg?t=3543.28&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 3530,
+      "title": "SLUTTKJENNING",
+      "img": "https://nrk-od-world-23.akamaized.net/open/ps/nnfa/nnfa56112726/0e1a50c7-6.smil/thumb.jpg?t=3543.28&scale=1920x1080&v=high"
+    }
+  ]
+}
