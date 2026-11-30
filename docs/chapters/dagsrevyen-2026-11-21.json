@@ -1,0 +1,113 @@
+{
+  "version": "1.2.0",
+  "title": "Evakueres etter angrep",
+  "author": "NRK",
+  "podcastName": "Dagsrevyen",
+  "chapters": [
+    {
+      "startTime": 0,
+      "title": "Dagsrevyen",
+      "img": "https://nrk-od-world-47.akamaized.net/open/ps/nnfa/nnfa20112126/1c17c1a6-5.smil/thumb.jpg?t=25&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 59,
+      "title": "Russisk skip angrepet",
+      "img": "https://nrk-od-world-47.akamaized.net/open/ps/nnfa/nnfa20112126/1c17c1a6-5.smil/thumb.jpg?t=85&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 182,
+      "title": "Direkte: Moskva",
+      "img": "https://nrk-od-world-47.akamaized.net/open/ps/nnfa/nnfa20112126/1c17c1a6-5.smil/thumb.jpg?t=208&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 304,
+      "title": "PST risikovurdering",
+      "img": "https://nrk-od-world-47.akamaized.net/open/ps/nnfa/nnfa20112126/1c17c1a6-5.smil/thumb.jpg?t=329&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 421,
+      "title": "Er KI en boble?",
+      "img": "https://nrk-od-world-47.akamaized.net/open/ps/nnfa/nnfa20112126/1c17c1a6-5.smil/thumb.jpg?t=446&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 530,
+      "title": "Direkte: Washington",
+      "img": "https://nrk-od-world-47.akamaized.net/open/ps/nnfa/nnfa20112126/1c17c1a6-5.smil/thumb.jpg?t=556&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 638,
+      "title": "Åpenhetspris",
+      "img": "https://nrk-od-world-47.akamaized.net/open/ps/nnfa/nnfa20112126/1c17c1a6-5.smil/thumb.jpg?t=663&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 719,
+      "title": "SV nytt slagord",
+      "img": "https://nrk-od-world-47.akamaized.net/open/ps/nnfa/nnfa20112126/1c17c1a6-5.smil/thumb.jpg?t=744&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 839,
+      "title": "Åge Aleksandersen",
+      "img": "https://nrk-od-world-47.akamaized.net/open/ps/nnfa/nnfa20112126/1c17c1a6-5.smil/thumb.jpg?t=865&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 954,
+      "title": "Westlife",
+      "img": "https://nrk-od-world-47.akamaized.net/open/ps/nnfa/nnfa20112126/1c17c1a6-5.smil/thumb.jpg?t=980&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 982,
+      "title": "Direkte: Oslo",
+      "img": "https://nrk-od-world-47.akamaized.net/open/ps/nnfa/nnfa20112126/1c17c1a6-5.smil/thumb.jpg?t=1007&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1143,
+      "title": "Landslagstrener",
+      "img": "https://nrk-od-world-47.akamaized.net/open/ps/nnfa/nnfa20112126/1c17c1a6-5.smil/thumb.jpg?t=1168&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1427,
+      "title": "GTA",
+      "img": "https://nrk-od-world-47.akamaized.net/open/ps/nnfa/nnfa20112126/1c17c1a6-5.smil/thumb.jpg?t=1452&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1733,
+      "title": "Elise By Olsen",
+      "img": "https://nrk-od-world-47.akamaized.net/open/ps/nnfa/nnfa20112126/1c17c1a6-5.smil/thumb.jpg?t=1759&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2130,
+      "title": "Sporten",
+      "img": "https://nrk-od-world-47.akamaized.net/open/ps/nnfa/nnfa20112126/1c17c1a6-5.smil/thumb.jpg?t=2156&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2135,
+      "title": "Eliteserien",
+      "img": "https://nrk-od-world-47.akamaized.net/open/ps/nnfa/nnfa20112126/1c17c1a6-5.smil/thumb.jpg?t=2160&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2209,
+      "title": "Fotball",
+      "img": "https://nrk-od-world-47.akamaized.net/open/ps/nnfa/nnfa20112126/1c17c1a6-5.smil/thumb.jpg?t=2234&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2270,
+      "title": "Skøyter",
+      "img": "https://nrk-od-world-47.akamaized.net/open/ps/nnfa/nnfa20112126/1c17c1a6-5.smil/thumb.jpg?t=2295&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2289,
+      "title": "Hopp Lillehammer",
+      "img": "https://nrk-od-world-47.akamaized.net/open/ps/nnfa/nnfa20112126/1c17c1a6-5.smil/thumb.jpg?t=2314&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2376,
+      "title": "Beitostølen",
+      "img": "https://nrk-od-world-47.akamaized.net/open/ps/nnfa/nnfa20112126/1c17c1a6-5.smil/thumb.jpg?t=2402&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2462,
+      "title": "Værmelding",
+      "img": "https://nrk-od-world-47.akamaized.net/open/ps/nnfa/nnfa20112126/1c17c1a6-5.smil/thumb.jpg?t=2487&scale=1920x1080&v=high"
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "version": "1.2.0",
+  "title": "–Jeg har et rikt liv",
+  "author": "NRK",
+  "podcastName": "Dagsrevyen",
+  "chapters": [
+    {
+      "startTime": 0,
+      "title": "Dagsrevyen",
+      "img": "https://nrk-od-world-16.akamaized.net/open/ps/nnfa/nnfa20112826/5249802e-8.smil/thumb.jpg?t=25&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 105,
+      "title": "Hundesykdom",
+      "img": "https://nrk-od-world-16.akamaized.net/open/ps/nnfa/nnfa20112826/5249802e-8.smil/thumb.jpg?t=131&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 252,
+      "title": "Delirium",
+      "img": "https://nrk-od-world-16.akamaized.net/open/ps/nnfa/nnfa20112826/5249802e-8.smil/thumb.jpg?t=278&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 367,
+      "title": "Utenriksnyheter",
+      "img": "https://nrk-od-world-16.akamaized.net/open/ps/nnfa/nnfa20112826/5249802e-8.smil/thumb.jpg?t=393&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 455,
+      "title": "Afghanistan skole",
+      "img": "https://nrk-od-world-16.akamaized.net/open/ps/nnfa/nnfa20112826/5249802e-8.smil/thumb.jpg?t=481&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 561,
+      "title": "Kanariøyene",
+      "img": "https://nrk-od-world-16.akamaized.net/open/ps/nnfa/nnfa20112826/5249802e-8.smil/thumb.jpg?t=586&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 692,
+      "title": "Demo sykehus",
+      "img": "https://nrk-od-world-16.akamaized.net/open/ps/nnfa/nnfa20112826/5249802e-8.smil/thumb.jpg?t=718&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 789,
+      "title": "Nyhetsmeldinger",
+      "img": "https://nrk-od-world-16.akamaized.net/open/ps/nnfa/nnfa20112826/5249802e-8.smil/thumb.jpg?t=814&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 870,
+      "title": "Svart teater",
+      "img": "https://nrk-od-world-16.akamaized.net/open/ps/nnfa/nnfa20112826/5249802e-8.smil/thumb.jpg?t=896&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1028,
+      "title": "Morten Harket",
+      "img": "https://nrk-od-world-16.akamaized.net/open/ps/nnfa/nnfa20112826/5249802e-8.smil/thumb.jpg?t=1054&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1361,
+      "title": "Klimaaktivist",
+      "img": "https://nrk-od-world-16.akamaized.net/open/ps/nnfa/nnfa20112826/5249802e-8.smil/thumb.jpg?t=1386&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1734,
+      "title": "Hyrox",
+      "img": "https://nrk-od-world-16.akamaized.net/open/ps/nnfa/nnfa20112826/5249802e-8.smil/thumb.jpg?t=1759&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2112,
+      "title": "Sporten",
+      "img": "https://nrk-od-world-16.akamaized.net/open/ps/nnfa/nnfa20112826/5249802e-8.smil/thumb.jpg?t=2137&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2120,
+      "title": "Langrenn, Ruka",
+      "img": "https://nrk-od-world-16.akamaized.net/open/ps/nnfa/nnfa20112826/5249802e-8.smil/thumb.jpg?t=2146&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2199,
+      "title": "Kontiolahti",
+      "img": "https://nrk-od-world-16.akamaized.net/open/ps/nnfa/nnfa20112826/5249802e-8.smil/thumb.jpg?t=2224&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2270,
+      "title": "Premier League",
+      "img": "https://nrk-od-world-16.akamaized.net/open/ps/nnfa/nnfa20112826/5249802e-8.smil/thumb.jpg?t=2296&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2335,
+      "title": "Eliteserien",
+      "img": "https://nrk-od-world-16.akamaized.net/open/ps/nnfa/nnfa20112826/5249802e-8.smil/thumb.jpg?t=2361&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2367,
+      "title": "Hockey",
+      "img": "https://nrk-od-world-16.akamaized.net/open/ps/nnfa/nnfa20112826/5249802e-8.smil/thumb.jpg?t=2393&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2465,
+      "title": "Værmelding",
+      "img": "https://nrk-od-world-16.akamaized.net/open/ps/nnfa/nnfa20112826/5249802e-8.smil/thumb.jpg?t=2491&scale=1920x1080&v=high"
+    }
+  ]
+}
