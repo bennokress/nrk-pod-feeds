@@ -1,29 +1,80 @@
 name: Renovate Notification
 
+# Pushover only for Renovate pull requests that need a person: those Renovate does not merge on
+# its own, and those whose auto-merge got stuck (switched off, or a check failed).
+
 on:
   pull_request:
-    types: [opened]
+    types: [opened, auto_merge_disabled]
     branches: [main]
+  workflow_run:
+    workflows: ["**", "!Renovate Notification"]
+    types: [completed]
+    branches: ["renovate/**"]
+
+permissions:
+  pull-requests: read
 
 jobs:
   notify:
-    if: startsWith(github.event.pull_request.head.ref, 'renovate/')
     runs-on: ubuntu-latest
+    if: >-
+      (github.event_name == 'pull_request'
+        && startsWith(github.event.pull_request.head.ref, 'renovate/')
+        && (github.event.action == 'auto_merge_disabled'
+          || !contains(github.event.pull_request.body, '**Automerge**: Enabled')))
+      || (github.event_name == 'workflow_run'
+        && github.event.workflow_run.conclusion == 'failure'
+        && github.event.workflow_run.pull_requests[0] != null)
     steps:
+      - name: Work out the message
+        id: message
+        env:
+          GH_TOKEN: ${{ github.token }}
+          EVENT: ${{ github.event_name }}
+          ACTION: ${{ github.event.action }}
+          REASON: ${{ github.event.reason }}
+          PR_NUMBER: ${{ github.event.pull_request.number || github.event.workflow_run.pull_requests[0].number }}
+          RUN_NAME: ${{ github.event.workflow_run.name }}
+          RUN_URL: ${{ github.event.workflow_run.html_url }}
+        run: |
+          pr=$(gh pr view "$PR_NUMBER" --repo "$GITHUB_REPOSITORY" --json title,url,state,autoMergeRequest)
+          title=$(jq -r .title <<< "$pr")
+          url=$(jq -r .url <<< "$pr")
+          send=true
+          if [ "$EVENT" = workflow_run ]; then
+            # A pull request without auto-merge was announced when it opened; only a stuck auto-merge is news.
+            if [ "$(jq -r .state <<< "$pr")" != OPEN ] || [ "$(jq -r '.autoMergeRequest != null' <<< "$pr")" != true ]; then
+              send=false
+            fi
+            message="Auto-Merge hängt, ${RUN_NAME} ist rot: ${title}"
+            url="$RUN_URL"
+          elif [ "$ACTION" = auto_merge_disabled ]; then
+            message="Auto-Merge abgeschaltet (${REASON:-ohne Grund}): ${title}"
+          else
+            message="$title"
+          fi
+          {
+            echo "send=$send"
+            echo "title=$title"
+            echo "message=$message"
+            echo "url=$url"
+          } >> "$GITHUB_OUTPUT"
+
       - name: Send Pushover notification
+        if: steps.message.outputs.send == 'true'
         env:
           PUSHOVER_TOKEN: ${{ secrets.RENOVATE_PUSHOVER_TOKEN }}
           PUSHOVER_USER: ${{ secrets.RENOVATE_PUSHOVER_USER }}
-          PR_TITLE: ${{ github.event.pull_request.title }}
-          PR_URL: ${{ github.event.pull_request.html_url }}
-          PR_NUMBER: ${{ github.event.pull_request.number }}
+          MESSAGE: ${{ steps.message.outputs.message }}
+          URL: ${{ steps.message.outputs.url }}
           REPOSITORY: ${{ github.repository }}
         run: |
           curl --silent --show-error --fail-with-body \
             --data-urlencode "token=${PUSHOVER_TOKEN}" \
             --data-urlencode "user=${PUSHOVER_USER}" \
             --data-urlencode "title=Renovate: ${REPOSITORY}" \
-            --data-urlencode "message=${PR_TITLE}" \
-            --data-urlencode "url=${PR_URL}" \
-            --data-urlencode "url_title=Open pull request #${PR_NUMBER}" \
+            --data-urlencode "message=${MESSAGE}" \
+            --data-urlencode "url=${URL}" \
+            --data-urlencode "url_title=Öffnen" \
             https://api.pushover.net/1/messages.json
