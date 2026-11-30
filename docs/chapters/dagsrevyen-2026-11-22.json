@@ -1,0 +1,133 @@
+{
+  "version": "1.2.0",
+  "title": "Dramatisk sluttspurt",
+  "author": "NRK",
+  "podcastName": "Dagsrevyen",
+  "chapters": [
+    {
+      "startTime": 0,
+      "title": "Dagsrevyen",
+      "img": "https://nrk-od-world-71.akamaized.net/open/ps/nnfa/nnfa20112226/3a100bb4-9.smil/thumb.jpg?t=25&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 57,
+      "title": "Klimaforhandlingene",
+      "img": "https://nrk-od-world-71.akamaized.net/open/ps/nnfa/nnfa20112226/3a100bb4-9.smil/thumb.jpg?t=82&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 175,
+      "title": "Aasland om forhandlingene",
+      "img": "https://nrk-od-world-71.akamaized.net/open/ps/nnfa/nnfa20112226/3a100bb4-9.smil/thumb.jpg?t=200&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 332,
+      "title": "Gjest: Lars Nehru Sand",
+      "img": "https://nrk-od-world-71.akamaized.net/open/ps/nnfa/nnfa20112226/3a100bb4-9.smil/thumb.jpg?t=357&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 455,
+      "title": "Ukraina",
+      "img": "https://nrk-od-world-71.akamaized.net/open/ps/nnfa/nnfa20112226/3a100bb4-9.smil/thumb.jpg?t=480&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 561,
+      "title": "Budsjettforhandlinger",
+      "img": "https://nrk-od-world-71.akamaized.net/open/ps/nnfa/nnfa20112226/3a100bb4-9.smil/thumb.jpg?t=586&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 584,
+      "title": "Direkte: Stortinget",
+      "img": "https://nrk-od-world-71.akamaized.net/open/ps/nnfa/nnfa20112226/3a100bb4-9.smil/thumb.jpg?t=609&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 707,
+      "title": "Skjønnhetsindustri",
+      "img": "https://nrk-od-world-71.akamaized.net/open/ps/nnfa/nnfa20112226/3a100bb4-9.smil/thumb.jpg?t=732&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 817,
+      "title": "Oslo Ap",
+      "img": "https://nrk-od-world-71.akamaized.net/open/ps/nnfa/nnfa20112226/3a100bb4-9.smil/thumb.jpg?t=842&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 895,
+      "title": "Bispevigsling",
+      "img": "https://nrk-od-world-71.akamaized.net/open/ps/nnfa/nnfa20112226/3a100bb4-9.smil/thumb.jpg?t=920&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1005,
+      "title": "Førjulsmarked",
+      "img": "https://nrk-od-world-71.akamaized.net/open/ps/nnfa/nnfa20112226/3a100bb4-9.smil/thumb.jpg?t=1031&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1157,
+      "title": "USA",
+      "img": "https://nrk-od-world-71.akamaized.net/open/ps/nnfa/nnfa20112226/3a100bb4-9.smil/thumb.jpg?t=1182&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1485,
+      "title": "Taiwan",
+      "img": "https://nrk-od-world-71.akamaized.net/open/ps/nnfa/nnfa20112226/3a100bb4-9.smil/thumb.jpg?t=1511&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1827,
+      "title": "Gaza",
+      "img": "https://nrk-od-world-71.akamaized.net/open/ps/nnfa/nnfa20112226/3a100bb4-9.smil/thumb.jpg?t=1852&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2198,
+      "title": "Alpint",
+      "img": "https://nrk-od-world-71.akamaized.net/open/ps/nnfa/nnfa20112226/3a100bb4-9.smil/thumb.jpg?t=2224&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2254,
+      "title": "Beitostølen Langrenn",
+      "img": "https://nrk-od-world-71.akamaized.net/open/ps/nnfa/nnfa20112226/3a100bb4-9.smil/thumb.jpg?t=2279&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2346,
+      "title": "Beitostølen Langrenn",
+      "img": "https://nrk-od-world-71.akamaized.net/open/ps/nnfa/nnfa20112226/3a100bb4-9.smil/thumb.jpg?t=2372&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2367,
+      "title": "Vintersport",
+      "img": "https://nrk-od-world-71.akamaized.net/open/ps/nnfa/nnfa20112226/3a100bb4-9.smil/thumb.jpg?t=2393&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2454,
+      "title": "NHL",
+      "img": "https://nrk-od-world-71.akamaized.net/open/ps/nnfa/nnfa20112226/3a100bb4-9.smil/thumb.jpg?t=2479&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2477,
+      "title": "Eliteserien",
+      "img": "https://nrk-od-world-71.akamaized.net/open/ps/nnfa/nnfa20112226/3a100bb4-9.smil/thumb.jpg?t=2502&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2552,
+      "title": "Kvalikk eliteserien",
+      "img": "https://nrk-od-world-71.akamaized.net/open/ps/nnfa/nnfa20112226/3a100bb4-9.smil/thumb.jpg?t=2577&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2569,
+      "title": "Kvalikk toppserien",
+      "img": "https://nrk-od-world-71.akamaized.net/open/ps/nnfa/nnfa20112226/3a100bb4-9.smil/thumb.jpg?t=2595&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2591,
+      "title": "Premier League",
+      "img": "https://nrk-od-world-71.akamaized.net/open/ps/nnfa/nnfa20112226/3a100bb4-9.smil/thumb.jpg?t=2616&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2658,
+      "title": "Parahockey",
+      "img": "https://nrk-od-world-71.akamaized.net/open/ps/nnfa/nnfa20112226/3a100bb4-9.smil/thumb.jpg?t=2683&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2771,
+      "title": "Værmelding",
+      "img": "https://nrk-od-world-71.akamaized.net/open/ps/nnfa/nnfa20112226/3a100bb4-9.smil/thumb.jpg?t=2796&scale=1920x1080&v=high"
+    }
+  ]
+}
