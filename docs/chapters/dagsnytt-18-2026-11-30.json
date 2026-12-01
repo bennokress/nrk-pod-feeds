@@ -1,0 +1,93 @@
+{
+  "version": "1.2.0",
+  "title": "Budsjett-nei fra MDG",
+  "author": "NRK",
+  "podcastName": "Dagsnytt 18",
+  "chapters": [
+    {
+      "startTime": 1,
+      "title": "Dagsnytt atten",
+      "img": "https://nrk-od-world-96.akamaized.net/open/ps/nnfa/nnfa56113026/d97bf2d8-5.smil/thumb.jpg?t=26&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 56,
+      "title": "Oppvaskmøte om VGS",
+      "img": "https://nrk-od-world-96.akamaized.net/open/ps/nnfa/nnfa56113026/d97bf2d8-5.smil/thumb.jpg?t=82&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 485,
+      "title": "JINGLE",
+      "img": "https://nrk-od-world-96.akamaized.net/open/ps/nnfa/nnfa56113026/d97bf2d8-5.smil/thumb.jpg?t=510&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 495,
+      "title": "Høyresiden vant i Spania",
+      "img": "https://nrk-od-world-96.akamaized.net/open/ps/nnfa/nnfa56113026/d97bf2d8-5.smil/thumb.jpg?t=520&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 999,
+      "title": "JINGLE",
+      "img": "https://nrk-od-world-96.akamaized.net/open/ps/nnfa/nnfa56113026/d97bf2d8-5.smil/thumb.jpg?t=1024&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1009,
+      "title": "Dyreorganer i mennesker",
+      "img": "https://nrk-od-world-96.akamaized.net/open/ps/nnfa/nnfa56113026/d97bf2d8-5.smil/thumb.jpg?t=1034&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1458,
+      "title": "JINGLE",
+      "img": "https://nrk-od-world-96.akamaized.net/open/ps/nnfa/nnfa56113026/d97bf2d8-5.smil/thumb.jpg?t=1484&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1468,
+      "title": "Amanda-prisen",
+      "img": "https://nrk-od-world-96.akamaized.net/open/ps/nnfa/nnfa56113026/d97bf2d8-5.smil/thumb.jpg?t=1494&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2056,
+      "title": "JINGLE",
+      "img": "https://nrk-od-world-96.akamaized.net/open/ps/nnfa/nnfa56113026/d97bf2d8-5.smil/thumb.jpg?t=2081&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2066,
+      "title": "Kommer senere",
+      "img": "https://nrk-od-world-96.akamaized.net/open/ps/nnfa/nnfa56113026/d97bf2d8-5.smil/thumb.jpg?t=2091&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2081,
+      "title": "MDG og regjeringskrise",
+      "img": "https://nrk-od-world-96.akamaized.net/open/ps/nnfa/nnfa56113026/d97bf2d8-5.smil/thumb.jpg?t=2107&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2575,
+      "title": "JINGLE",
+      "img": "https://nrk-od-world-96.akamaized.net/open/ps/nnfa/nnfa56113026/d97bf2d8-5.smil/thumb.jpg?t=2601&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2586,
+      "title": "Tannhelsereformen",
+      "img": "https://nrk-od-world-96.akamaized.net/open/ps/nnfa/nnfa56113026/d97bf2d8-5.smil/thumb.jpg?t=2611&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 3132,
+      "title": "JINGLE",
+      "img": "https://nrk-od-world-96.akamaized.net/open/ps/nnfa/nnfa56113026/d97bf2d8-5.smil/thumb.jpg?t=3158&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 3143,
+      "title": "Kristersson statsminister",
+      "img": "https://nrk-od-world-96.akamaized.net/open/ps/nnfa/nnfa56113026/d97bf2d8-5.smil/thumb.jpg?t=3168&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 3529,
+      "title": "AVSLUTNING",
+      "img": "https://nrk-od-world-96.akamaized.net/open/ps/nnfa/nnfa56113026/d97bf2d8-5.smil/thumb.jpg?t=3544.24&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 3533,
+      "title": "SLUTTKJENNING",
+      "img": "https://nrk-od-world-96.akamaized.net/open/ps/nnfa/nnfa56113026/d97bf2d8-5.smil/thumb.jpg?t=3544.24&scale=1920x1080&v=high"
+    }
+  ]
+}
