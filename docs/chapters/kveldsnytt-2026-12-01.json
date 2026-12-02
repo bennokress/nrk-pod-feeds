@@ -1,0 +1,58 @@
+{
+  "version": "1.2.0",
+  "title": "Netanyahus tilhengere demonstrerer",
+  "author": "NRK",
+  "podcastName": "Kveldsnytt",
+  "chapters": [
+    {
+      "startTime": 0,
+      "title": "VIGNETT",
+      "img": "https://nrk-od-world-81.akamaized.net/open/ps/nnfa/nnfa23120126/d300d8da-6.smil/thumb.jpg?t=26&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 35,
+      "title": "Demonstrasjoner Israel",
+      "img": "https://nrk-od-world-81.akamaized.net/open/ps/nnfa/nnfa23120126/d300d8da-6.smil/thumb.jpg?t=61&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 128,
+      "title": "Nvidia-høring slutt",
+      "img": "https://nrk-od-world-81.akamaized.net/open/ps/nnfa/nnfa23120126/d300d8da-6.smil/thumb.jpg?t=153&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 163,
+      "title": "Ukraina",
+      "img": "https://nrk-od-world-81.akamaized.net/open/ps/nnfa/nnfa23120126/d300d8da-6.smil/thumb.jpg?t=189&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 233,
+      "title": "Kortere ventelister",
+      "img": "https://nrk-od-world-81.akamaized.net/open/ps/nnfa/nnfa23120126/d300d8da-6.smil/thumb.jpg?t=258&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 338,
+      "title": "Røykvarslerdagen",
+      "img": "https://nrk-od-world-81.akamaized.net/open/ps/nnfa/nnfa23120126/d300d8da-6.smil/thumb.jpg?t=364&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 452,
+      "title": "Oslo domkirke markerte verdensdagen for aids",
+      "img": "https://nrk-od-world-81.akamaized.net/open/ps/nnfa/nnfa23120126/d300d8da-6.smil/thumb.jpg?t=478&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 567,
+      "title": "VM-kvalifisering",
+      "img": "https://nrk-od-world-81.akamaized.net/open/ps/nnfa/nnfa23120126/d300d8da-6.smil/thumb.jpg?t=593&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 733,
+      "title": "Været Kveldsnytt",
+      "img": "https://nrk-od-world-81.akamaized.net/open/ps/nnfa/nnfa23120126/d300d8da-6.smil/thumb.jpg?t=758&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 796,
+      "title": "AVSLUTT",
+      "img": "https://nrk-od-world-81.akamaized.net/open/ps/nnfa/nnfa23120126/d300d8da-6.smil/thumb.jpg?t=815.48&scale=1920x1080&v=high"
+    }
+  ]
+}

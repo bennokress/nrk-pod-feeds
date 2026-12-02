@@ -1,0 +1,148 @@
+{
+  "version": "1.2.0",
+  "title": "Spørres ut i kveld",
+  "author": "NRK",
+  "podcastName": "Dagsrevyen",
+  "chapters": [
+    {
+      "startTime": 9,
+      "title": "Dagsrevyen",
+      "img": "https://nrk-od-world-55.akamaized.net/open/ps/nnfa/nnfa19120126/e6b6b6a3-5.smil/thumb.jpg?t=35&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 66,
+      "title": "Jensen Huang høring",
+      "img": "https://nrk-od-world-55.akamaized.net/open/ps/nnfa/nnfa19120126/e6b6b6a3-5.smil/thumb.jpg?t=92&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 97,
+      "title": "Direkte: Washington",
+      "img": "https://nrk-od-world-55.akamaized.net/open/ps/nnfa/nnfa19120126/e6b6b6a3-5.smil/thumb.jpg?t=123&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 173,
+      "title": "Jensen Huang høring",
+      "img": "https://nrk-od-world-55.akamaized.net/open/ps/nnfa/nnfa19120126/e6b6b6a3-5.smil/thumb.jpg?t=198&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 271,
+      "title": "Gjest Ketil Solvik-Olsen",
+      "img": "https://nrk-od-world-55.akamaized.net/open/ps/nnfa/nnfa19120126/e6b6b6a3-5.smil/thumb.jpg?t=297&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 426,
+      "title": "Direkte: Washington",
+      "img": "https://nrk-od-world-55.akamaized.net/open/ps/nnfa/nnfa19120126/e6b6b6a3-5.smil/thumb.jpg?t=452&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 482,
+      "title": "Razzia mot flybransjen",
+      "img": "https://nrk-od-world-55.akamaized.net/open/ps/nnfa/nnfa19120126/e6b6b6a3-5.smil/thumb.jpg?t=507&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 589,
+      "title": "Kraftunderskudd",
+      "img": "https://nrk-od-world-55.akamaized.net/open/ps/nnfa/nnfa19120126/e6b6b6a3-5.smil/thumb.jpg?t=614&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 707,
+      "title": "Nobelkomiteen",
+      "img": "https://nrk-od-world-55.akamaized.net/open/ps/nnfa/nnfa19120126/e6b6b6a3-5.smil/thumb.jpg?t=732&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 760,
+      "title": "KNM Thor Heyerdahl",
+      "img": "https://nrk-od-world-55.akamaized.net/open/ps/nnfa/nnfa19120126/e6b6b6a3-5.smil/thumb.jpg?t=786&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 919,
+      "title": "Resistente bakterier",
+      "img": "https://nrk-od-world-55.akamaized.net/open/ps/nnfa/nnfa19120126/e6b6b6a3-5.smil/thumb.jpg?t=945&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1046,
+      "title": "Michael Caine død",
+      "img": "https://nrk-od-world-55.akamaized.net/open/ps/nnfa/nnfa19120126/e6b6b6a3-5.smil/thumb.jpg?t=1071&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1134,
+      "title": "Israel",
+      "img": "https://nrk-od-world-55.akamaized.net/open/ps/nnfa/nnfa19120126/e6b6b6a3-5.smil/thumb.jpg?t=1159&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1249,
+      "title": "Direkte Istanbul",
+      "img": "https://nrk-od-world-55.akamaized.net/open/ps/nnfa/nnfa19120126/e6b6b6a3-5.smil/thumb.jpg?t=1275&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1399,
+      "title": "Kina og Nord-Korea",
+      "img": "https://nrk-od-world-55.akamaized.net/open/ps/nnfa/nnfa19120126/e6b6b6a3-5.smil/thumb.jpg?t=1424&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1503,
+      "title": "Gjest: Kjersti Strømmen",
+      "img": "https://nrk-od-world-55.akamaized.net/open/ps/nnfa/nnfa19120126/e6b6b6a3-5.smil/thumb.jpg?t=1528&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1607,
+      "title": "Skipshugging",
+      "img": "https://nrk-od-world-55.akamaized.net/open/ps/nnfa/nnfa19120126/e6b6b6a3-5.smil/thumb.jpg?t=1632&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1724,
+      "title": "Schumer valgt",
+      "img": "https://nrk-od-world-55.akamaized.net/open/ps/nnfa/nnfa19120126/e6b6b6a3-5.smil/thumb.jpg?t=1750&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1810,
+      "title": "Verdens Aids-dag",
+      "img": "https://nrk-od-world-55.akamaized.net/open/ps/nnfa/nnfa19120126/e6b6b6a3-5.smil/thumb.jpg?t=1835&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1837,
+      "title": "Direkte Oslo",
+      "img": "https://nrk-od-world-55.akamaized.net/open/ps/nnfa/nnfa19120126/e6b6b6a3-5.smil/thumb.jpg?t=1863&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1965,
+      "title": "Ny dirigent",
+      "img": "https://nrk-od-world-55.akamaized.net/open/ps/nnfa/nnfa19120126/e6b6b6a3-5.smil/thumb.jpg?t=1990&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2103,
+      "title": "Landslag kvinner",
+      "img": "https://nrk-od-world-55.akamaized.net/open/ps/nnfa/nnfa19120126/e6b6b6a3-5.smil/thumb.jpg?t=2128&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2128,
+      "title": "Direkte, Wales",
+      "img": "https://nrk-od-world-55.akamaized.net/open/ps/nnfa/nnfa19120126/e6b6b6a3-5.smil/thumb.jpg?t=2153&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2180,
+      "title": "Landslag kvinner",
+      "img": "https://nrk-od-world-55.akamaized.net/open/ps/nnfa/nnfa19120126/e6b6b6a3-5.smil/thumb.jpg?t=2205&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2189,
+      "title": "Gjest Carl Erik Torp",
+      "img": "https://nrk-od-world-55.akamaized.net/open/ps/nnfa/nnfa19120126/e6b6b6a3-5.smil/thumb.jpg?t=2214&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2287,
+      "title": "Fotball",
+      "img": "https://nrk-od-world-55.akamaized.net/open/ps/nnfa/nnfa19120126/e6b6b6a3-5.smil/thumb.jpg?t=2312&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2319,
+      "title": "Bryting",
+      "img": "https://nrk-od-world-55.akamaized.net/open/ps/nnfa/nnfa19120126/e6b6b6a3-5.smil/thumb.jpg?t=2345&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2426,
+      "title": "Værmelding",
+      "img": "https://nrk-od-world-55.akamaized.net/open/ps/nnfa/nnfa19120126/e6b6b6a3-5.smil/thumb.jpg?t=2452&scale=1920x1080&v=high"
+    }
+  ]
+}

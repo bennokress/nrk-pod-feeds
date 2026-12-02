@@ -1,0 +1,128 @@
+{
+  "version": "1.2.0",
+  "title": "Livsfarlig kjøring",
+  "author": "NRK",
+  "podcastName": "Dagsrevyen",
+  "chapters": [
+    {
+      "startTime": 9,
+      "title": "Dagsrevyen",
+      "img": "https://nrk-od-world-33.akamaized.net/open/ps/nnfa/nnfa19113026/e81f7ef0-11.smil/thumb.jpg?t=35&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 64,
+      "title": "Rederier misbrukt",
+      "img": "https://nrk-od-world-33.akamaized.net/open/ps/nnfa/nnfa19113026/e81f7ef0-11.smil/thumb.jpg?t=89&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 201,
+      "title": "Gjest Hareide",
+      "img": "https://nrk-od-world-33.akamaized.net/open/ps/nnfa/nnfa19113026/e81f7ef0-11.smil/thumb.jpg?t=226&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 313,
+      "title": "E6-tunnel",
+      "img": "https://nrk-od-world-33.akamaized.net/open/ps/nnfa/nnfa19113026/e81f7ef0-11.smil/thumb.jpg?t=338&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 441,
+      "title": "Budsjettinnstilling",
+      "img": "https://nrk-od-world-33.akamaized.net/open/ps/nnfa/nnfa19113026/e81f7ef0-11.smil/thumb.jpg?t=466&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 578,
+      "title": "Gjest: Sand",
+      "img": "https://nrk-od-world-33.akamaized.net/open/ps/nnfa/nnfa19113026/e81f7ef0-11.smil/thumb.jpg?t=603&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 677,
+      "title": "Fugleinfluensa",
+      "img": "https://nrk-od-world-33.akamaized.net/open/ps/nnfa/nnfa19113026/e81f7ef0-11.smil/thumb.jpg?t=703&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 794,
+      "title": "Nyhetsmeldinger",
+      "img": "https://nrk-od-world-33.akamaized.net/open/ps/nnfa/nnfa19113026/e81f7ef0-11.smil/thumb.jpg?t=819&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 919,
+      "title": "Utenriksnyheter",
+      "img": "https://nrk-od-world-33.akamaized.net/open/ps/nnfa/nnfa19113026/e81f7ef0-11.smil/thumb.jpg?t=945&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1027,
+      "title": "Direkte Stockholm",
+      "img": "https://nrk-od-world-33.akamaized.net/open/ps/nnfa/nnfa19113026/e81f7ef0-11.smil/thumb.jpg?t=1052&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1168,
+      "title": "Valg Spania",
+      "img": "https://nrk-od-world-33.akamaized.net/open/ps/nnfa/nnfa19113026/e81f7ef0-11.smil/thumb.jpg?t=1193&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1290,
+      "title": "Gjest: Sigurd F. Mikkelsen",
+      "img": "https://nrk-od-world-33.akamaized.net/open/ps/nnfa/nnfa19113026/e81f7ef0-11.smil/thumb.jpg?t=1315&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1453,
+      "title": "VGS-reform",
+      "img": "https://nrk-od-world-33.akamaized.net/open/ps/nnfa/nnfa19113026/e81f7ef0-11.smil/thumb.jpg?t=1479&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1563,
+      "title": "Isar åpning",
+      "img": "https://nrk-od-world-33.akamaized.net/open/ps/nnfa/nnfa19113026/e81f7ef0-11.smil/thumb.jpg?t=1588&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1672,
+      "title": "Julekalender",
+      "img": "https://nrk-od-world-33.akamaized.net/open/ps/nnfa/nnfa19113026/e81f7ef0-11.smil/thumb.jpg?t=1697&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1757,
+      "title": "Gjest Neby",
+      "img": "https://nrk-od-world-33.akamaized.net/open/ps/nnfa/nnfa19113026/e81f7ef0-11.smil/thumb.jpg?t=1783&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1940,
+      "title": "Julepynt i Washington",
+      "img": "https://nrk-od-world-33.akamaized.net/open/ps/nnfa/nnfa19113026/e81f7ef0-11.smil/thumb.jpg?t=1965&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2030,
+      "title": "Sporten",
+      "img": "https://nrk-od-world-33.akamaized.net/open/ps/nnfa/nnfa19113026/e81f7ef0-11.smil/thumb.jpg?t=2055&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2039,
+      "title": "Landslag",
+      "img": "https://nrk-od-world-33.akamaized.net/open/ps/nnfa/nnfa19113026/e81f7ef0-11.smil/thumb.jpg?t=2064&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2107,
+      "title": "Langrenn",
+      "img": "https://nrk-od-world-33.akamaized.net/open/ps/nnfa/nnfa19113026/e81f7ef0-11.smil/thumb.jpg?t=2132&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2237,
+      "title": "Skiskyting",
+      "img": "https://nrk-od-world-33.akamaized.net/open/ps/nnfa/nnfa19113026/e81f7ef0-11.smil/thumb.jpg?t=2262&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2257,
+      "title": "Trening",
+      "img": "https://nrk-od-world-33.akamaized.net/open/ps/nnfa/nnfa19113026/e81f7ef0-11.smil/thumb.jpg?t=2283&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2350,
+      "title": "Skøyter",
+      "img": "https://nrk-od-world-33.akamaized.net/open/ps/nnfa/nnfa19113026/e81f7ef0-11.smil/thumb.jpg?t=2375&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2443,
+      "title": "Værmelding",
+      "img": "https://nrk-od-world-33.akamaized.net/open/ps/nnfa/nnfa19113026/e81f7ef0-11.smil/thumb.jpg?t=2469&scale=1920x1080&v=high"
+    }
+  ]
+}

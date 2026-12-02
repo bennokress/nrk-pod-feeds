@@ -1,0 +1,73 @@
+{
+  "version": "1.2.0",
+  "title": "Høytid for julekonserter",
+  "author": "NRK",
+  "podcastName": "Kveldsnytt",
+  "chapters": [
+    {
+      "startTime": 0,
+      "title": "VIGNETT",
+      "img": "https://nrk-od-world-59.akamaized.net/open/ps/nnfa/nnfa23113026/0488107b-6.smil/thumb.jpg?t=26&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 35,
+      "title": "undefined",
+      "img": "https://nrk-od-world-59.akamaized.net/open/ps/nnfa/nnfa23113026/0488107b-6.smil/thumb.jpg?t=61&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 125,
+      "title": "Knivstikking Drammen",
+      "img": "https://nrk-od-world-59.akamaized.net/open/ps/nnfa/nnfa23113026/0488107b-6.smil/thumb.jpg?t=151&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 143,
+      "title": "Ran Østfold",
+      "img": "https://nrk-od-world-59.akamaized.net/open/ps/nnfa/nnfa23113026/0488107b-6.smil/thumb.jpg?t=168&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 161,
+      "title": "Brannførebygging før desember",
+      "img": "https://nrk-od-world-59.akamaized.net/open/ps/nnfa/nnfa23113026/0488107b-6.smil/thumb.jpg?t=186&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 273,
+      "title": "Nvidia-høring",
+      "img": "https://nrk-od-world-59.akamaized.net/open/ps/nnfa/nnfa23113026/0488107b-6.smil/thumb.jpg?t=298&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 326,
+      "title": "Julekonserter- en fast tradisjon for nordmenn",
+      "img": "https://nrk-od-world-59.akamaized.net/open/ps/nnfa/nnfa23113026/0488107b-6.smil/thumb.jpg?t=351&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 442,
+      "title": "Verdensledere pynter",
+      "img": "https://nrk-od-world-59.akamaized.net/open/ps/nnfa/nnfa23113026/0488107b-6.smil/thumb.jpg?t=467&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 481,
+      "title": "Eliteserien",
+      "img": "https://nrk-od-world-59.akamaized.net/open/ps/nnfa/nnfa23113026/0488107b-6.smil/thumb.jpg?t=506&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 570,
+      "title": "Johaug maraton",
+      "img": "https://nrk-od-world-59.akamaized.net/open/ps/nnfa/nnfa23113026/0488107b-6.smil/thumb.jpg?t=595&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 603,
+      "title": "Kvinnelandslaget",
+      "img": "https://nrk-od-world-59.akamaized.net/open/ps/nnfa/nnfa23113026/0488107b-6.smil/thumb.jpg?t=628&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 681,
+      "title": "Været Kveldsnytt",
+      "img": "https://nrk-od-world-59.akamaized.net/open/ps/nnfa/nnfa23113026/0488107b-6.smil/thumb.jpg?t=707&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 750,
+      "title": "AVSLUTT",
+      "img": "https://nrk-od-world-59.akamaized.net/open/ps/nnfa/nnfa23113026/0488107b-6.smil/thumb.jpg?t=769.64&scale=1920x1080&v=high"
+    }
+  ]
+}
