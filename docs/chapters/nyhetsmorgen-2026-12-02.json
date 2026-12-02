@@ -1,0 +1,278 @@
+{
+  "version": "1.2.0",
+  "title": "Hvem er rikest i landet her?",
+  "author": "NRK",
+  "podcastName": "Nyhetsmorgen",
+  "chapters": [
+    {
+      "startTime": 0,
+      "title": "Åpning 06:30",
+      "img": "https://nrk-od-world-40.akamaized.net/open/ps/nnfa/nnfa05120226/f79e7c9b-7.smil/thumb.jpg?t=25&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 71,
+      "title": "Skatt: Hvem er rikest i landet?",
+      "img": "https://nrk-od-world-40.akamaized.net/open/ps/nnfa/nnfa05120226/f79e7c9b-7.smil/thumb.jpg?t=96&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 294,
+      "title": "Kongresshøring Jensen Huang",
+      "img": "https://nrk-od-world-40.akamaized.net/open/ps/nnfa/nnfa05120226/f79e7c9b-7.smil/thumb.jpg?t=319&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 504,
+      "title": "Huang: anklages for å være naiv",
+      "img": "https://nrk-od-world-40.akamaized.net/open/ps/nnfa/nnfa05120226/f79e7c9b-7.smil/thumb.jpg?t=530&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 680,
+      "title": "Siste nytt",
+      "img": "https://nrk-od-world-40.akamaized.net/open/ps/nnfa/nnfa05120226/f79e7c9b-7.smil/thumb.jpg?t=706&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 763,
+      "title": "Norge ett steg nærmere fotball-VM",
+      "img": "https://nrk-od-world-40.akamaized.net/open/ps/nnfa/nnfa05120226/f79e7c9b-7.smil/thumb.jpg?t=788&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 858,
+      "title": "Overskrifter 06:45",
+      "img": "https://nrk-od-world-40.akamaized.net/open/ps/nnfa/nnfa05120226/f79e7c9b-7.smil/thumb.jpg?t=883&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 911,
+      "title": "Skattelistene for 2025",
+      "img": "https://nrk-od-world-40.akamaized.net/open/ps/nnfa/nnfa05120226/f79e7c9b-7.smil/thumb.jpg?t=937&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1188,
+      "title": "Datasentre for billige",
+      "img": "https://nrk-od-world-40.akamaized.net/open/ps/nnfa/nnfa05120226/f79e7c9b-7.smil/thumb.jpg?t=1214&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1390,
+      "title": "Norge støtter ICC",
+      "img": "https://nrk-od-world-40.akamaized.net/open/ps/nnfa/nnfa05120226/f79e7c9b-7.smil/thumb.jpg?t=1415&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1691,
+      "title": "Uheldige bilder blir til «stickers»",
+      "img": "https://nrk-od-world-40.akamaized.net/open/ps/nnfa/nnfa05120226/f79e7c9b-7.smil/thumb.jpg?t=1716&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1836,
+      "title": "Julesteming med Live og Ronny",
+      "img": "https://nrk-od-world-40.akamaized.net/open/ps/nnfa/nnfa05120226/f79e7c9b-7.smil/thumb.jpg?t=1862&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1876,
+      "title": "Åpning 07:00",
+      "img": "https://nrk-od-world-40.akamaized.net/open/ps/nnfa/nnfa05120226/f79e7c9b-7.smil/thumb.jpg?t=1901&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1945,
+      "title": "Forbruket av rødt kjøtt øker",
+      "img": "https://nrk-od-world-40.akamaized.net/open/ps/nnfa/nnfa05120226/f79e7c9b-7.smil/thumb.jpg?t=1970&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2113,
+      "title": "Fremsnakker rødt kjøtt",
+      "img": "https://nrk-od-world-40.akamaized.net/open/ps/nnfa/nnfa05120226/f79e7c9b-7.smil/thumb.jpg?t=2139&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2441,
+      "title": "Skatt: Hvem er rikest i landet?",
+      "img": "https://nrk-od-world-40.akamaized.net/open/ps/nnfa/nnfa05120226/f79e7c9b-7.smil/thumb.jpg?t=2466&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2689,
+      "title": "Folk har fått betre råd, eller?",
+      "img": "https://nrk-od-world-40.akamaized.net/open/ps/nnfa/nnfa05120226/f79e7c9b-7.smil/thumb.jpg?t=2715&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2919,
+      "title": "Overskrifter 07:15",
+      "img": "https://nrk-od-world-40.akamaized.net/open/ps/nnfa/nnfa05120226/f79e7c9b-7.smil/thumb.jpg?t=2944&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2950,
+      "title": "Politisk kvarter: Bråket om Nobel-komiteen",
+      "img": "https://nrk-od-world-40.akamaized.net/open/ps/nnfa/nnfa05120226/f79e7c9b-7.smil/thumb.jpg?t=2976&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 3133,
+      "title": "Forbereder på økt trafikk fra Russland",
+      "img": "https://nrk-od-world-40.akamaized.net/open/ps/nnfa/nnfa05120226/f79e7c9b-7.smil/thumb.jpg?t=3159&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 3349,
+      "title": "Pårørende av straffedømte savner tilbud",
+      "img": "https://nrk-od-world-40.akamaized.net/open/ps/nnfa/nnfa05120226/f79e7c9b-7.smil/thumb.jpg?t=3374&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 3564,
+      "title": "Bakemesterskapet – julespesial",
+      "img": "https://nrk-od-world-40.akamaized.net/open/ps/nnfa/nnfa05120226/f79e7c9b-7.smil/thumb.jpg?t=3590&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 3599,
+      "title": "Overskrifter 07:30",
+      "img": "https://nrk-od-world-40.akamaized.net/open/ps/nnfa/nnfa05120226/f79e7c9b-7.smil/thumb.jpg?t=3624&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 3642,
+      "title": "Forbruket av rødt kjøtt øker",
+      "img": "https://nrk-od-world-40.akamaized.net/open/ps/nnfa/nnfa05120226/f79e7c9b-7.smil/thumb.jpg?t=3668&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 3747,
+      "title": "Skattelistene er her",
+      "img": "https://nrk-od-world-40.akamaized.net/open/ps/nnfa/nnfa05120226/f79e7c9b-7.smil/thumb.jpg?t=3772&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 3862,
+      "title": "Folk har fått betre råd, eller?",
+      "img": "https://nrk-od-world-40.akamaized.net/open/ps/nnfa/nnfa05120226/f79e7c9b-7.smil/thumb.jpg?t=3887&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 3962,
+      "title": "Reiss-Andersen frykter for Nobelprisen",
+      "img": "https://nrk-od-world-40.akamaized.net/open/ps/nnfa/nnfa05120226/f79e7c9b-7.smil/thumb.jpg?t=3987&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 4043,
+      "title": "Kritiske til Huangs forklaring",
+      "img": "https://nrk-od-world-40.akamaized.net/open/ps/nnfa/nnfa05120226/f79e7c9b-7.smil/thumb.jpg?t=4069&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 4069,
+      "title": "Datasentre for billige",
+      "img": "https://nrk-od-world-40.akamaized.net/open/ps/nnfa/nnfa05120226/f79e7c9b-7.smil/thumb.jpg?t=4095&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 4241,
+      "title": "Åpning 07:40",
+      "img": "https://nrk-od-world-40.akamaized.net/open/ps/nnfa/nnfa05120226/f79e7c9b-7.smil/thumb.jpg?t=4266&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 4253,
+      "title": "Politihund drept av hjort",
+      "img": "https://nrk-od-world-40.akamaized.net/open/ps/nnfa/nnfa05120226/f79e7c9b-7.smil/thumb.jpg?t=4279&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 4469,
+      "title": "Topper 07:44",
+      "img": "https://nrk-od-world-40.akamaized.net/open/ps/nnfa/nnfa05120226/f79e7c9b-7.smil/thumb.jpg?t=4495&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 5400,
+      "title": "NRK Nyheter 08:00",
+      "img": "https://nrk-od-world-40.akamaized.net/open/ps/nnfa/nnfa05120226/f79e7c9b-7.smil/thumb.jpg?t=5425&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 5581,
+      "title": "Åpning 08:03",
+      "img": "https://nrk-od-world-40.akamaized.net/open/ps/nnfa/nnfa05120226/f79e7c9b-7.smil/thumb.jpg?t=5607&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 5641,
+      "title": "Ndivia-sjefen i Kongressen",
+      "img": "https://nrk-od-world-40.akamaized.net/open/ps/nnfa/nnfa05120226/f79e7c9b-7.smil/thumb.jpg?t=5666&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 5935,
+      "title": "Skattelistene for 2025",
+      "img": "https://nrk-od-world-40.akamaized.net/open/ps/nnfa/nnfa05120226/f79e7c9b-7.smil/thumb.jpg?t=5961&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 6095,
+      "title": "Skattelistene sier ikke alt",
+      "img": "https://nrk-od-world-40.akamaized.net/open/ps/nnfa/nnfa05120226/f79e7c9b-7.smil/thumb.jpg?t=6121&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 6323,
+      "title": "Overskrifter 08:15",
+      "img": "https://nrk-od-world-40.akamaized.net/open/ps/nnfa/nnfa05120226/f79e7c9b-7.smil/thumb.jpg?t=6348&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 6360,
+      "title": "Hvem skal lede Nobelkomitéen?",
+      "img": "https://nrk-od-world-40.akamaized.net/open/ps/nnfa/nnfa05120226/f79e7c9b-7.smil/thumb.jpg?t=6385&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 6620,
+      "title": "Utenriksministermøte i Nato",
+      "img": "https://nrk-od-world-40.akamaized.net/open/ps/nnfa/nnfa05120226/f79e7c9b-7.smil/thumb.jpg?t=6645&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 6896,
+      "title": "Armenia vil vestover: Russland skeptisk",
+      "img": "https://nrk-od-world-40.akamaized.net/open/ps/nnfa/nnfa05120226/f79e7c9b-7.smil/thumb.jpg?t=6922&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 7178,
+      "title": "Norge ett steg nærmere fotball-VM",
+      "img": "https://nrk-od-world-40.akamaized.net/open/ps/nnfa/nnfa05120226/f79e7c9b-7.smil/thumb.jpg?t=7204&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 7268,
+      "title": "Hør Ekko i NRK P2",
+      "img": "https://nrk-od-world-40.akamaized.net/open/ps/nnfa/nnfa05120226/f79e7c9b-7.smil/thumb.jpg?t=7294&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 7324,
+      "title": "Overskrifter 08:30",
+      "img": "https://nrk-od-world-40.akamaized.net/open/ps/nnfa/nnfa05120226/f79e7c9b-7.smil/thumb.jpg?t=7349&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 7391,
+      "title": "Forbruket av rødt kjøtt øker",
+      "img": "https://nrk-od-world-40.akamaized.net/open/ps/nnfa/nnfa05120226/f79e7c9b-7.smil/thumb.jpg?t=7417&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 7546,
+      "title": "Datasentre for billige",
+      "img": "https://nrk-od-world-40.akamaized.net/open/ps/nnfa/nnfa05120226/f79e7c9b-7.smil/thumb.jpg?t=7571&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 7742,
+      "title": "Folk har fått betre råd, eller?",
+      "img": "https://nrk-od-world-40.akamaized.net/open/ps/nnfa/nnfa05120226/f79e7c9b-7.smil/thumb.jpg?t=7767&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 7975,
+      "title": "Investorlegende Warren Buffett er død",
+      "img": "https://nrk-od-world-40.akamaized.net/open/ps/nnfa/nnfa05120226/f79e7c9b-7.smil/thumb.jpg?t=8000&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 8250,
+      "title": "Overskrifter 08:45",
+      "img": "https://nrk-od-world-40.akamaized.net/open/ps/nnfa/nnfa05120226/f79e7c9b-7.smil/thumb.jpg?t=8276&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 8264,
+      "title": "Reiss-Andersen advarer mot Nobelbråk",
+      "img": "https://nrk-od-world-40.akamaized.net/open/ps/nnfa/nnfa05120226/f79e7c9b-7.smil/thumb.jpg?t=8290&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 8494,
+      "title": "Kim og Xi i Kina",
+      "img": "https://nrk-od-world-40.akamaized.net/open/ps/nnfa/nnfa05120226/f79e7c9b-7.smil/thumb.jpg?t=8520&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 8730,
+      "title": "Pårørende av straffedømte savner tilbud",
+      "img": "https://nrk-od-world-40.akamaized.net/open/ps/nnfa/nnfa05120226/f79e7c9b-7.smil/thumb.jpg?t=8755&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 8862,
+      "title": "Været i dag",
+      "img": "https://nrk-od-world-40.akamaized.net/open/ps/nnfa/nnfa05120226/f79e7c9b-7.smil/thumb.jpg?t=8887&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 8990,
+      "title": "Avslutning",
+      "img": "https://nrk-od-world-40.akamaized.net/open/ps/nnfa/nnfa05120226/f79e7c9b-7.smil/thumb.jpg?t=9003.36&scale=1920x1080&v=high"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "version": "1.2.0",
+  "title": "KNM Thor Heyerdahl nær kollisjon",
+  "author": "NRK",
+  "podcastName": "Dagsrevyen 21",
+  "chapters": [
+    {
+      "startTime": 0,
+      "title": "Dagsrevyen 21",
+      "img": "https://nrk-od-world-18.akamaized.net/open/ps/nnfa/nnfa21120126/d9440335-7.smil/thumb.jpg?t=25&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 33,
+      "title": "Nvidia-høring",
+      "img": "https://nrk-od-world-18.akamaized.net/open/ps/nnfa/nnfa21120126/d9440335-7.smil/thumb.jpg?t=59&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 112,
+      "title": "Direkte:",
+      "img": "https://nrk-od-world-18.akamaized.net/open/ps/nnfa/nnfa21120126/d9440335-7.smil/thumb.jpg?t=137&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 230,
+      "title": "DAGSREVYPAKKE",
+      "img": "https://nrk-od-world-18.akamaized.net/open/ps/nnfa/nnfa21120126/d9440335-7.smil/thumb.jpg?t=255&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 377,
+      "title": "KNM Thor Heyerdahl",
+      "img": "https://nrk-od-world-18.akamaized.net/open/ps/nnfa/nnfa21120126/d9440335-7.smil/thumb.jpg?t=403&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 502,
+      "title": "Været",
+      "img": "https://nrk-od-world-18.akamaized.net/open/ps/nnfa/nnfa21120126/d9440335-7.smil/thumb.jpg?t=527&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 552,
+      "title": "AVSLUTT",
+      "img": "https://nrk-od-world-18.akamaized.net/open/ps/nnfa/nnfa21120126/d9440335-7.smil/thumb.jpg?t=570.88&scale=1920x1080&v=high"
+    }
+  ]
+}
