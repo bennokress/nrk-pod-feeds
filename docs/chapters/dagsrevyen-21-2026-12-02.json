@@ -1,0 +1,48 @@
+{
+  "version": "1.2.0",
+  "title": "Vil ha mer rødt kjøtt",
+  "author": "NRK",
+  "podcastName": "Dagsrevyen 21",
+  "chapters": [
+    {
+      "startTime": 0,
+      "title": "Dagsrevyen 21",
+      "img": "https://nrk-od-world-43.akamaized.net/open/ps/nnfa/nnfa21120226/9ecb05c8-5.smil/thumb.jpg?t=25&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 30,
+      "title": "Nobel bråk",
+      "img": "https://nrk-od-world-43.akamaized.net/open/ps/nnfa/nnfa21120226/9ecb05c8-5.smil/thumb.jpg?t=55&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 149,
+      "title": "Rødt kjøtt",
+      "img": "https://nrk-od-world-43.akamaized.net/open/ps/nnfa/nnfa21120226/9ecb05c8-5.smil/thumb.jpg?t=175&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 267,
+      "title": "Brann Haukeland",
+      "img": "https://nrk-od-world-43.akamaized.net/open/ps/nnfa/nnfa21120226/9ecb05c8-5.smil/thumb.jpg?t=292&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 289,
+      "title": "Direkte: Bergen",
+      "img": "https://nrk-od-world-43.akamaized.net/open/ps/nnfa/nnfa21120226/9ecb05c8-5.smil/thumb.jpg?t=314&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 379,
+      "title": "Mildvær i Nord",
+      "img": "https://nrk-od-world-43.akamaized.net/open/ps/nnfa/nnfa21120226/9ecb05c8-5.smil/thumb.jpg?t=404&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 481,
+      "title": "Nusa-show",
+      "img": "https://nrk-od-world-43.akamaized.net/open/ps/nnfa/nnfa21120226/9ecb05c8-5.smil/thumb.jpg?t=507&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 512,
+      "title": "Værmelding",
+      "img": "https://nrk-od-world-43.akamaized.net/open/ps/nnfa/nnfa21120226/9ecb05c8-5.smil/thumb.jpg?t=538&scale=1920x1080&v=high"
+    }
+  ]
+}
