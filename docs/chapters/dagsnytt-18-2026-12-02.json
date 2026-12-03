@@ -1,0 +1,53 @@
+{
+  "version": "1.2.0",
+  "title": "AP vraker Nobelkomiteens leder",
+  "author": "NRK",
+  "podcastName": "Dagsnytt 18",
+  "chapters": [
+    {
+      "startTime": 1,
+      "title": "Dagsnytt atten",
+      "img": "https://nrk-od-world-42.akamaized.net/open/ps/nnfa/nnfa56120226/64cf0e24-6.smil/thumb.jpg?t=27&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 68,
+      "title": "Nobelkomiteen uavhengighet",
+      "img": "https://nrk-od-world-42.akamaized.net/open/ps/nnfa/nnfa56120226/64cf0e24-6.smil/thumb.jpg?t=94&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1303,
+      "title": "Kjønnsnøytral likestillingslov",
+      "img": "https://nrk-od-world-42.akamaized.net/open/ps/nnfa/nnfa56120226/64cf0e24-6.smil/thumb.jpg?t=1329&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1768,
+      "title": "Nato-toppmøte",
+      "img": "https://nrk-od-world-42.akamaized.net/open/ps/nnfa/nnfa56120226/64cf0e24-6.smil/thumb.jpg?t=1794&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2020,
+      "title": "Warren Buffett er død",
+      "img": "https://nrk-od-world-42.akamaized.net/open/ps/nnfa/nnfa56120226/64cf0e24-6.smil/thumb.jpg?t=2046&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2651,
+      "title": "Ulvejakt utsatt",
+      "img": "https://nrk-od-world-42.akamaized.net/open/ps/nnfa/nnfa56120226/64cf0e24-6.smil/thumb.jpg?t=2677&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 3059,
+      "title": "Uenighet om VAR",
+      "img": "https://nrk-od-world-42.akamaized.net/open/ps/nnfa/nnfa56120226/64cf0e24-6.smil/thumb.jpg?t=3084&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 3531,
+      "title": "AVSLUTNING",
+      "img": "https://nrk-od-world-42.akamaized.net/open/ps/nnfa/nnfa56120226/64cf0e24-6.smil/thumb.jpg?t=3543.84&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 3535,
+      "title": "SLUTTKJENNING",
+      "img": "https://nrk-od-world-42.akamaized.net/open/ps/nnfa/nnfa56120226/64cf0e24-6.smil/thumb.jpg?t=3543.84&scale=1920x1080&v=high"
+    }
+  ]
+}

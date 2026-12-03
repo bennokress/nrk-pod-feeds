@@ -1,0 +1,83 @@
+{
+  "version": "1.2.0",
+  "title": "Nobel-strid i Arbeiderpartiet",
+  "author": "NRK",
+  "podcastName": "Dagsnytt 18",
+  "chapters": [
+    {
+      "startTime": 1,
+      "title": "Dagsnytt atten",
+      "img": "https://nrk-od-world-18.akamaized.net/open/ps/nnfa/nnfa56120126/b15d379d-6.smil/thumb.jpg?t=27&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 52,
+      "title": "Jenta i barneboligen",
+      "img": "https://nrk-od-world-18.akamaized.net/open/ps/nnfa/nnfa56120126/b15d379d-6.smil/thumb.jpg?t=78&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 805,
+      "title": "JINGLE",
+      "img": "https://nrk-od-world-18.akamaized.net/open/ps/nnfa/nnfa56120126/b15d379d-6.smil/thumb.jpg?t=830&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 816,
+      "title": "Lederskifte i Nobelkomiteen",
+      "img": "https://nrk-od-world-18.akamaized.net/open/ps/nnfa/nnfa56120126/b15d379d-6.smil/thumb.jpg?t=841&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1316,
+      "title": "JINGLE",
+      "img": "https://nrk-od-world-18.akamaized.net/open/ps/nnfa/nnfa56120126/b15d379d-6.smil/thumb.jpg?t=1341&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1326,
+      "title": "Kommer senere",
+      "img": "https://nrk-od-world-18.akamaized.net/open/ps/nnfa/nnfa56120126/b15d379d-6.smil/thumb.jpg?t=1352&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1343,
+      "title": "Datasentre og krypto",
+      "img": "https://nrk-od-world-18.akamaized.net/open/ps/nnfa/nnfa56120126/b15d379d-6.smil/thumb.jpg?t=1369&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2108,
+      "title": "JINGLE",
+      "img": "https://nrk-od-world-18.akamaized.net/open/ps/nnfa/nnfa56120126/b15d379d-6.smil/thumb.jpg?t=2133&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2118,
+      "title": "Nvidia-sjefen i høring",
+      "img": "https://nrk-od-world-18.akamaized.net/open/ps/nnfa/nnfa56120126/b15d379d-6.smil/thumb.jpg?t=2143&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2560,
+      "title": "JINGLE",
+      "img": "https://nrk-od-world-18.akamaized.net/open/ps/nnfa/nnfa56120126/b15d379d-6.smil/thumb.jpg?t=2586&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2571,
+      "title": "Grendeskoler og selvstyre",
+      "img": "https://nrk-od-world-18.akamaized.net/open/ps/nnfa/nnfa56120126/b15d379d-6.smil/thumb.jpg?t=2596&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2998,
+      "title": "JINGLE",
+      "img": "https://nrk-od-world-18.akamaized.net/open/ps/nnfa/nnfa56120126/b15d379d-6.smil/thumb.jpg?t=3023&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 3008,
+      "title": "Kjøpepress før jul",
+      "img": "https://nrk-od-world-18.akamaized.net/open/ps/nnfa/nnfa56120126/b15d379d-6.smil/thumb.jpg?t=3033&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 3512,
+      "title": "AVSLUTNING",
+      "img": "https://nrk-od-world-18.akamaized.net/open/ps/nnfa/nnfa56120126/b15d379d-6.smil/thumb.jpg?t=3537&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 3524,
+      "title": "SLUTTKJENNING",
+      "img": "https://nrk-od-world-18.akamaized.net/open/ps/nnfa/nnfa56120126/b15d379d-6.smil/thumb.jpg?t=3543.12&scale=1920x1080&v=high"
+    }
+  ]
+}

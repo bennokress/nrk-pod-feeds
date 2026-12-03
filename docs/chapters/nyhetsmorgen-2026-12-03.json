@@ -1,0 +1,273 @@
+{
+  "version": "1.2.0",
+  "title": "Datasentre kan bruke opp all fornybar energi",
+  "author": "NRK",
+  "podcastName": "Nyhetsmorgen",
+  "chapters": [
+    {
+      "startTime": 0,
+      "title": "Åpning 06:30",
+      "img": "https://nrk-od-world-64.akamaized.net/open/ps/nnfa/nnfa05120326/f14234ab-5.smil/thumb.jpg?t=26&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 86,
+      "title": "Mener Clemet bør bli ny leder",
+      "img": "https://nrk-od-world-64.akamaized.net/open/ps/nnfa/nnfa05120326/f14234ab-5.smil/thumb.jpg?t=111&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 301,
+      "title": "Krigsforbrytersak senator bortført",
+      "img": "https://nrk-od-world-64.akamaized.net/open/ps/nnfa/nnfa05120326/f14234ab-5.smil/thumb.jpg?t=326&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 522,
+      "title": "Siste nytt",
+      "img": "https://nrk-od-world-64.akamaized.net/open/ps/nnfa/nnfa05120326/f14234ab-5.smil/thumb.jpg?t=548&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 595,
+      "title": "Verdens matvareprogram og Ukraina",
+      "img": "https://nrk-od-world-64.akamaized.net/open/ps/nnfa/nnfa05120326/f14234ab-5.smil/thumb.jpg?t=620&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 896,
+      "title": "Fredrik Møller har tatt støvel-grep",
+      "img": "https://nrk-od-world-64.akamaized.net/open/ps/nnfa/nnfa05120326/f14234ab-5.smil/thumb.jpg?t=922&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1023,
+      "title": "Overskrifter 06:45",
+      "img": "https://nrk-od-world-64.akamaized.net/open/ps/nnfa/nnfa05120326/f14234ab-5.smil/thumb.jpg?t=1049&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1058,
+      "title": "Nvidia-høring fortsetter",
+      "img": "https://nrk-od-world-64.akamaized.net/open/ps/nnfa/nnfa05120326/f14234ab-5.smil/thumb.jpg?t=1083&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1278,
+      "title": "Stalket av elev",
+      "img": "https://nrk-od-world-64.akamaized.net/open/ps/nnfa/nnfa05120326/f14234ab-5.smil/thumb.jpg?t=1304&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1618,
+      "title": "Ønsker vannforbedring på Svalbard",
+      "img": "https://nrk-od-world-64.akamaized.net/open/ps/nnfa/nnfa05120326/f14234ab-5.smil/thumb.jpg?t=1644&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1744,
+      "title": "Trailer - Bakemesterskapet julespesial",
+      "img": "https://nrk-od-world-64.akamaized.net/open/ps/nnfa/nnfa05120326/f14234ab-5.smil/thumb.jpg?t=1769&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1775,
+      "title": "Åpning 07:00",
+      "img": "https://nrk-od-world-64.akamaized.net/open/ps/nnfa/nnfa05120326/f14234ab-5.smil/thumb.jpg?t=1800&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1860,
+      "title": "Datasentrene sluker fornybar kraft",
+      "img": "https://nrk-od-world-64.akamaized.net/open/ps/nnfa/nnfa05120326/f14234ab-5.smil/thumb.jpg?t=1885&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2325,
+      "title": "Mener Clemet bør bli ny leder",
+      "img": "https://nrk-od-world-64.akamaized.net/open/ps/nnfa/nnfa05120326/f14234ab-5.smil/thumb.jpg?t=2350&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2379,
+      "title": "Uroen rundt Nobelkomiteen",
+      "img": "https://nrk-od-world-64.akamaized.net/open/ps/nnfa/nnfa05120326/f14234ab-5.smil/thumb.jpg?t=2404&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2657,
+      "title": "Før Politisk kvarter",
+      "img": "https://nrk-od-world-64.akamaized.net/open/ps/nnfa/nnfa05120326/f14234ab-5.smil/thumb.jpg?t=2683&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2751,
+      "title": "Overskrifter 07:15",
+      "img": "https://nrk-od-world-64.akamaized.net/open/ps/nnfa/nnfa05120326/f14234ab-5.smil/thumb.jpg?t=2777&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2759,
+      "title": "Jenta i barneboligen",
+      "img": "https://nrk-od-world-64.akamaized.net/open/ps/nnfa/nnfa05120326/f14234ab-5.smil/thumb.jpg?t=2784&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2939,
+      "title": "Tilsyn med barneboliger",
+      "img": "https://nrk-od-world-64.akamaized.net/open/ps/nnfa/nnfa05120326/f14234ab-5.smil/thumb.jpg?t=2965&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 3248,
+      "title": "Tysk bilindustri i krise",
+      "img": "https://nrk-od-world-64.akamaized.net/open/ps/nnfa/nnfa05120326/f14234ab-5.smil/thumb.jpg?t=3273&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 3442,
+      "title": "Rusmiljøet synger jula inn",
+      "img": "https://nrk-od-world-64.akamaized.net/open/ps/nnfa/nnfa05120326/f14234ab-5.smil/thumb.jpg?t=3468&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 3600,
+      "title": "Overskrifter 07:30",
+      "img": "https://nrk-od-world-64.akamaized.net/open/ps/nnfa/nnfa05120326/f14234ab-5.smil/thumb.jpg?t=3625&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 3636,
+      "title": "Datasentrene sluker fornybar kraft",
+      "img": "https://nrk-od-world-64.akamaized.net/open/ps/nnfa/nnfa05120326/f14234ab-5.smil/thumb.jpg?t=3662&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 3763,
+      "title": "Norge attraktivt for datasentre",
+      "img": "https://nrk-od-world-64.akamaized.net/open/ps/nnfa/nnfa05120326/f14234ab-5.smil/thumb.jpg?t=3789&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 3811,
+      "title": "Mener Clemet bør bli ny leder",
+      "img": "https://nrk-od-world-64.akamaized.net/open/ps/nnfa/nnfa05120326/f14234ab-5.smil/thumb.jpg?t=3837&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 3937,
+      "title": "Uroen rundt nobelkomiteen",
+      "img": "https://nrk-od-world-64.akamaized.net/open/ps/nnfa/nnfa05120326/f14234ab-5.smil/thumb.jpg?t=3962&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 4057,
+      "title": "Krigsforbrytersak senator bortført",
+      "img": "https://nrk-od-world-64.akamaized.net/open/ps/nnfa/nnfa05120326/f14234ab-5.smil/thumb.jpg?t=4083&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 4173,
+      "title": "Færre dør for tidlig av sykdom",
+      "img": "https://nrk-od-world-64.akamaized.net/open/ps/nnfa/nnfa05120326/f14234ab-5.smil/thumb.jpg?t=4199&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 4200,
+      "title": "Åpning 07:40",
+      "img": "https://nrk-od-world-64.akamaized.net/open/ps/nnfa/nnfa05120326/f14234ab-5.smil/thumb.jpg?t=4225&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 4212,
+      "title": "Ett år siden storflommen",
+      "img": "https://nrk-od-world-64.akamaized.net/open/ps/nnfa/nnfa05120326/f14234ab-5.smil/thumb.jpg?t=4238&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 4493,
+      "title": "Topper 07:44",
+      "img": "https://nrk-od-world-64.akamaized.net/open/ps/nnfa/nnfa05120326/f14234ab-5.smil/thumb.jpg?t=4519&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 5399,
+      "title": "NRK Nyheter 08:00",
+      "img": "https://nrk-od-world-64.akamaized.net/open/ps/nnfa/nnfa05120326/f14234ab-5.smil/thumb.jpg?t=5425&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 5579,
+      "title": "Åpning 08:03",
+      "img": "https://nrk-od-world-64.akamaized.net/open/ps/nnfa/nnfa05120326/f14234ab-5.smil/thumb.jpg?t=5605&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 5640,
+      "title": "Mange døde etter flommen i Nepal",
+      "img": "https://nrk-od-world-64.akamaized.net/open/ps/nnfa/nnfa05120326/f14234ab-5.smil/thumb.jpg?t=5665&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 5867,
+      "title": "Datasentrene sluker fornybar kraft",
+      "img": "https://nrk-od-world-64.akamaized.net/open/ps/nnfa/nnfa05120326/f14234ab-5.smil/thumb.jpg?t=5892&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 6144,
+      "title": "Huang i Kongress-høring",
+      "img": "https://nrk-od-world-64.akamaized.net/open/ps/nnfa/nnfa05120326/f14234ab-5.smil/thumb.jpg?t=6169&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 6342,
+      "title": "Overskrifter 08:15",
+      "img": "https://nrk-od-world-64.akamaized.net/open/ps/nnfa/nnfa05120326/f14234ab-5.smil/thumb.jpg?t=6368&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 6384,
+      "title": "Nyhetsmorgen i Nytt på nytt",
+      "img": "https://nrk-od-world-64.akamaized.net/open/ps/nnfa/nnfa05120326/f14234ab-5.smil/thumb.jpg?t=6409&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 6507,
+      "title": "Bård Tufte Johansens siste sending",
+      "img": "https://nrk-od-world-64.akamaized.net/open/ps/nnfa/nnfa05120326/f14234ab-5.smil/thumb.jpg?t=6532&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 6824,
+      "title": "Stalket av elev",
+      "img": "https://nrk-od-world-64.akamaized.net/open/ps/nnfa/nnfa05120326/f14234ab-5.smil/thumb.jpg?t=6850&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 7150,
+      "title": "Anmeldelse: Wild Horse Nine",
+      "img": "https://nrk-od-world-64.akamaized.net/open/ps/nnfa/nnfa05120326/f14234ab-5.smil/thumb.jpg?t=7176&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 7351,
+      "title": "Hør Ekko i NRK P2",
+      "img": "https://nrk-od-world-64.akamaized.net/open/ps/nnfa/nnfa05120326/f14234ab-5.smil/thumb.jpg?t=7377&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 7447,
+      "title": "Mener Clemet bør bli ny leder",
+      "img": "https://nrk-od-world-64.akamaized.net/open/ps/nnfa/nnfa05120326/f14234ab-5.smil/thumb.jpg?t=7472&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 7580,
+      "title": "Aglen om Nobelkomiteen",
+      "img": "https://nrk-od-world-64.akamaized.net/open/ps/nnfa/nnfa05120326/f14234ab-5.smil/thumb.jpg?t=7606&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 7852,
+      "title": "Overskrifter 08:45",
+      "img": "https://nrk-od-world-64.akamaized.net/open/ps/nnfa/nnfa05120326/f14234ab-5.smil/thumb.jpg?t=7877&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 7857,
+      "title": "Håndball-EM starter",
+      "img": "https://nrk-od-world-64.akamaized.net/open/ps/nnfa/nnfa05120326/f14234ab-5.smil/thumb.jpg?t=7883&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 8093,
+      "title": "Overskrifter 08:45",
+      "img": "https://nrk-od-world-64.akamaized.net/open/ps/nnfa/nnfa05120326/f14234ab-5.smil/thumb.jpg?t=8118&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 8138,
+      "title": "Verdens matvareprogram",
+      "img": "https://nrk-od-world-64.akamaized.net/open/ps/nnfa/nnfa05120326/f14234ab-5.smil/thumb.jpg?t=8164&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 8354,
+      "title": "Krigsforbrytersak senator bortført",
+      "img": "https://nrk-od-world-64.akamaized.net/open/ps/nnfa/nnfa05120326/f14234ab-5.smil/thumb.jpg?t=8379&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 8474,
+      "title": "Nominerte til Lytternes romanpris",
+      "img": "https://nrk-od-world-64.akamaized.net/open/ps/nnfa/nnfa05120326/f14234ab-5.smil/thumb.jpg?t=8500&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 8726,
+      "title": "Rusmiljøet synger jula inn",
+      "img": "https://nrk-od-world-64.akamaized.net/open/ps/nnfa/nnfa05120326/f14234ab-5.smil/thumb.jpg?t=8751&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 8865,
+      "title": "Været",
+      "img": "https://nrk-od-world-64.akamaized.net/open/ps/nnfa/nnfa05120326/f14234ab-5.smil/thumb.jpg?t=8890&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 8990,
+      "title": "Avslutning",
+      "img": "https://nrk-od-world-64.akamaized.net/open/ps/nnfa/nnfa05120326/f14234ab-5.smil/thumb.jpg?t=9003.32&scale=1920x1080&v=high"
+    }
+  ]
+}
