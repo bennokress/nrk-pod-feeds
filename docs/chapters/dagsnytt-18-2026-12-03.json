@@ -1,0 +1,53 @@
+{
+  "version": "1.2.0",
+  "title": "Trump mener Nobelbråket er en stor flause for Norge",
+  "author": "NRK",
+  "podcastName": "Dagsnytt 18",
+  "chapters": [
+    {
+      "startTime": 2,
+      "title": "Dagsnytt atten",
+      "img": "https://nrk-od-world-66.akamaized.net/open/ps/nnfa/nnfa56120326/16880090-5.smil/thumb.jpg?t=27&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 65,
+      "title": "Trump om Nobelkomiteen",
+      "img": "https://nrk-od-world-66.akamaized.net/open/ps/nnfa/nnfa56120326/16880090-5.smil/thumb.jpg?t=90&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 346,
+      "title": "Stålsett inn i Nobelkomiteen",
+      "img": "https://nrk-od-world-66.akamaized.net/open/ps/nnfa/nnfa56120326/16880090-5.smil/thumb.jpg?t=372&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 749,
+      "title": "PST advarer mot Russland",
+      "img": "https://nrk-od-world-66.akamaized.net/open/ps/nnfa/nnfa56120326/16880090-5.smil/thumb.jpg?t=774&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1714,
+      "title": "Datasenterforlik i Stortinget",
+      "img": "https://nrk-od-world-66.akamaized.net/open/ps/nnfa/nnfa56120326/16880090-5.smil/thumb.jpg?t=1739&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2430,
+      "title": "Nvidia-høring",
+      "img": "https://nrk-od-world-66.akamaized.net/open/ps/nnfa/nnfa56120326/16880090-5.smil/thumb.jpg?t=2455&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2659,
+      "title": "Olje og gass i statsbudsjettet",
+      "img": "https://nrk-od-world-66.akamaized.net/open/ps/nnfa/nnfa56120326/16880090-5.smil/thumb.jpg?t=2684&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 3108,
+      "title": "Spotify wrapped",
+      "img": "https://nrk-od-world-66.akamaized.net/open/ps/nnfa/nnfa56120326/16880090-5.smil/thumb.jpg?t=3133&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 3524,
+      "title": "AVSLUTNING",
+      "img": "https://nrk-od-world-66.akamaized.net/open/ps/nnfa/nnfa56120326/16880090-5.smil/thumb.jpg?t=3543.88&scale=1920x1080&v=high"
+    }
+  ]
+}
