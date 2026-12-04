@@ -1,0 +1,113 @@
+{
+  "version": "1.2.0",
+  "title": "En massiv flause for Norge",
+  "author": "NRK",
+  "podcastName": "Dagsrevyen",
+  "chapters": [
+    {
+      "startTime": 6,
+      "title": "Dagsrevyen",
+      "img": "https://nrk-od-world-04.akamaized.net/open/ps/nnfa/nnfa19120326/c1eb424c-7.smil/thumb.jpg?t=32&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 77,
+      "title": "Nobelkomiteen",
+      "img": "https://nrk-od-world-04.akamaized.net/open/ps/nnfa/nnfa19120326/c1eb424c-7.smil/thumb.jpg?t=103&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 238,
+      "title": "Gjest: Gro Holm",
+      "img": "https://nrk-od-world-04.akamaized.net/open/ps/nnfa/nnfa19120326/c1eb424c-7.smil/thumb.jpg?t=263&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 371,
+      "title": "Jensen Huang",
+      "img": "https://nrk-od-world-04.akamaized.net/open/ps/nnfa/nnfa19120326/c1eb424c-7.smil/thumb.jpg?t=397&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 497,
+      "title": "Direkte: Washington",
+      "img": "https://nrk-od-world-04.akamaized.net/open/ps/nnfa/nnfa19120326/c1eb424c-7.smil/thumb.jpg?t=523&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 647,
+      "title": "Russland og Europa",
+      "img": "https://nrk-od-world-04.akamaized.net/open/ps/nnfa/nnfa19120326/c1eb424c-7.smil/thumb.jpg?t=672&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 908,
+      "title": "Nyhetsmeldinger",
+      "img": "https://nrk-od-world-04.akamaized.net/open/ps/nnfa/nnfa19120326/c1eb424c-7.smil/thumb.jpg?t=934&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1012,
+      "title": "Datasentre",
+      "img": "https://nrk-od-world-04.akamaized.net/open/ps/nnfa/nnfa19120326/c1eb424c-7.smil/thumb.jpg?t=1037&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1215,
+      "title": "Kokevarsel Stavanger",
+      "img": "https://nrk-od-world-04.akamaized.net/open/ps/nnfa/nnfa19120326/c1eb424c-7.smil/thumb.jpg?t=1240&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1319,
+      "title": "Direkte Stavanger",
+      "img": "https://nrk-od-world-04.akamaized.net/open/ps/nnfa/nnfa19120326/c1eb424c-7.smil/thumb.jpg?t=1345&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1442,
+      "title": "Mange tyr til spleis",
+      "img": "https://nrk-od-world-04.akamaized.net/open/ps/nnfa/nnfa19120326/c1eb424c-7.smil/thumb.jpg?t=1468&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1581,
+      "title": "Brann Haukeland",
+      "img": "https://nrk-od-world-04.akamaized.net/open/ps/nnfa/nnfa19120326/c1eb424c-7.smil/thumb.jpg?t=1606&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1689,
+      "title": "40 år med håndballjentene",
+      "img": "https://nrk-od-world-04.akamaized.net/open/ps/nnfa/nnfa19120326/c1eb424c-7.smil/thumb.jpg?t=1714&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1798,
+      "title": "Gjest: K.D. Breivang",
+      "img": "https://nrk-od-world-04.akamaized.net/open/ps/nnfa/nnfa19120326/c1eb424c-7.smil/thumb.jpg?t=1824&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2013,
+      "title": "Direkte: Cluj-Napoca",
+      "img": "https://nrk-od-world-04.akamaized.net/open/ps/nnfa/nnfa19120326/c1eb424c-7.smil/thumb.jpg?t=2038&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2127,
+      "title": "Ingebrigtsen brudd",
+      "img": "https://nrk-od-world-04.akamaized.net/open/ps/nnfa/nnfa19120326/c1eb424c-7.smil/thumb.jpg?t=2153&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2154,
+      "title": "Ada Hegerberg besøk",
+      "img": "https://nrk-od-world-04.akamaized.net/open/ps/nnfa/nnfa19120326/c1eb424c-7.smil/thumb.jpg?t=2180&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2235,
+      "title": "Hedegart svenskestikk",
+      "img": "https://nrk-od-world-04.akamaized.net/open/ps/nnfa/nnfa19120326/c1eb424c-7.smil/thumb.jpg?t=2261&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2299,
+      "title": "Even Solem plager",
+      "img": "https://nrk-od-world-04.akamaized.net/open/ps/nnfa/nnfa19120326/c1eb424c-7.smil/thumb.jpg?t=2324&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2392,
+      "title": "Heidi Weng Granåsen",
+      "img": "https://nrk-od-world-04.akamaized.net/open/ps/nnfa/nnfa19120326/c1eb424c-7.smil/thumb.jpg?t=2417&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2465,
+      "title": "Værmelding",
+      "img": "https://nrk-od-world-04.akamaized.net/open/ps/nnfa/nnfa19120326/c1eb424c-7.smil/thumb.jpg?t=2490&scale=1920x1080&v=high"
+    }
+  ]
+}
