@@ -1,0 +1,43 @@
+{
+  "version": "1.2.0",
+  "title": "Nvidia-sjefen grillet i Senatet",
+  "author": "NRK",
+  "podcastName": "Dagsrevyen 21",
+  "chapters": [
+    {
+      "startTime": 0,
+      "title": "Dagsrevyen 21",
+      "img": "https://nrk-od-world-67.akamaized.net/open/ps/nnfa/nnfa21120326/f916015e-7.smil/thumb.jpg?t=25&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 29,
+      "title": "Nvidia-høring",
+      "img": "https://nrk-od-world-67.akamaized.net/open/ps/nnfa/nnfa21120326/f916015e-7.smil/thumb.jpg?t=54&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 103,
+      "title": "Direkte:",
+      "img": "https://nrk-od-world-67.akamaized.net/open/ps/nnfa/nnfa21120326/f916015e-7.smil/thumb.jpg?t=129&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 207,
+      "title": "DAGSREVYPAKKE",
+      "img": "https://nrk-od-world-67.akamaized.net/open/ps/nnfa/nnfa21120326/f916015e-7.smil/thumb.jpg?t=233&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 338,
+      "title": "Aker Solutions",
+      "img": "https://nrk-od-world-67.akamaized.net/open/ps/nnfa/nnfa21120326/f916015e-7.smil/thumb.jpg?t=363&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 442,
+      "title": "Været",
+      "img": "https://nrk-od-world-67.akamaized.net/open/ps/nnfa/nnfa21120326/f916015e-7.smil/thumb.jpg?t=468&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 495,
+      "title": "AVSLUTT",
+      "img": "https://nrk-od-world-67.akamaized.net/open/ps/nnfa/nnfa21120326/f916015e-7.smil/thumb.jpg?t=513.4&scale=1920x1080&v=high"
+    }
+  ]
+}
