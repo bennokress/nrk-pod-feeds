@@ -1,0 +1,63 @@
+{
+  "version": "1.2.0",
+  "title": "Ingen budsjettenighet i kveld",
+  "author": "NRK",
+  "podcastName": "Kveldsnytt",
+  "chapters": [
+    {
+      "startTime": 0,
+      "title": "VIGNETT",
+      "img": "https://nrk-od-world-54.akamaized.net/open/ps/nnfa/nnfa23120426/41ad42e1-7.smil/thumb.jpg?t=26&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 39,
+      "title": "Direkte:",
+      "img": "https://nrk-od-world-54.akamaized.net/open/ps/nnfa/nnfa23120426/41ad42e1-7.smil/thumb.jpg?t=64&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 104,
+      "title": "Statsbudsjettet",
+      "img": "https://nrk-od-world-54.akamaized.net/open/ps/nnfa/nnfa23120426/41ad42e1-7.smil/thumb.jpg?t=130&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 166,
+      "title": "Utenriks",
+      "img": "https://nrk-od-world-54.akamaized.net/open/ps/nnfa/nnfa23120426/41ad42e1-7.smil/thumb.jpg?t=191&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 259,
+      "title": "Angrep Kyiv",
+      "img": "https://nrk-od-world-54.akamaized.net/open/ps/nnfa/nnfa23120426/41ad42e1-7.smil/thumb.jpg?t=285&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 278,
+      "title": "Tannhelsereform",
+      "img": "https://nrk-od-world-54.akamaized.net/open/ps/nnfa/nnfa23120426/41ad42e1-7.smil/thumb.jpg?t=304&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 385,
+      "title": "EM håndball",
+      "img": "https://nrk-od-world-54.akamaized.net/open/ps/nnfa/nnfa23120426/41ad42e1-7.smil/thumb.jpg?t=410&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 481,
+      "title": "Eliteserien",
+      "img": "https://nrk-od-world-54.akamaized.net/open/ps/nnfa/nnfa23120426/41ad42e1-7.smil/thumb.jpg?t=507&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 580,
+      "title": "Skøyter, Heerenveen",
+      "img": "https://nrk-od-world-54.akamaized.net/open/ps/nnfa/nnfa23120426/41ad42e1-7.smil/thumb.jpg?t=606&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 654,
+      "title": "Været Kveldsnytt",
+      "img": "https://nrk-od-world-54.akamaized.net/open/ps/nnfa/nnfa23120426/41ad42e1-7.smil/thumb.jpg?t=680&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 724,
+      "title": "AVSLUTT",
+      "img": "https://nrk-od-world-54.akamaized.net/open/ps/nnfa/nnfa23120426/41ad42e1-7.smil/thumb.jpg?t=744.72&scale=1920x1080&v=high"
+    }
+  ]
+}
