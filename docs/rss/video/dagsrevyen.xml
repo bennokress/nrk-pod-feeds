@@ -8,18 +8,18 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Fri, 04 Dec 2026 18:07:32 +0000</lastBuildDate>
-    <pubDate>Fri, 04 Dec 2026 18:59:50 +0100</pubDate>
+    <lastBuildDate>Sat, 05 Dec 2026 18:09:38 +0000</lastBuildDate>
+    <pubDate>Fri, 04 Dec 2026 18:59:54 +0100</pubDate>
     <itunes:image href="https://bennokress.github.io/nrk-pod-feeds/assets/images/dagsrevyen-square.png" />
     <item>
       <title>Budsjettdrama</title>
       <description>Statsministeren innrømmer store utfordringer med å bli enige om neste års statsbudsjett.</description>
-      <guid isPermaLink="false">https://nrk-live-world.akamaized.net/nrk1-aaxCjeWkkSTrfjkMcmv8Sa6cHE2usxoSj!world/muxed.m3u8?adap=small&amp;aco=aac</guid>
-      <enclosure url="https://nrk-live-world.akamaized.net/nrk1-aaxCjeWkkSTrfjkMcmv8Sa6cHE2usxoSj!world/muxed.m3u8?adap=small&amp;aco=aac" length="0" type="application/vnd.apple.mpegurl" />
+      <guid isPermaLink="false">https://nrk-live-world.akamaized.net/nrk1-aaxCjeWkkSTrfjkMcmv8Sa3oGE2s_hXLY!world/muxed.m3u8?adap=small&amp;aco=aac</guid>
+      <enclosure url="https://nrk-live-world.akamaized.net/nrk1-aaxCjeWkkSTrfjkMcmv8Sa3oGE2s_hXLY!world/muxed.m3u8?adap=small&amp;aco=aac" length="0" type="application/vnd.apple.mpegurl" />
       <itunes:duration>29:00</itunes:duration>
-      <pubDate>Fri, 04 Dec 2026 18:59:50 +0100</pubDate>
+      <pubDate>Fri, 04 Dec 2026 18:59:54 +0100</pubDate>
       <itunes:image href="https://gfx.nrk.no/biS7mI_sYeHGA8Q2QLvVLwifib5zgQoAd0UFt7b1qveg" />
-    <podcast:alternateEnclosure type="application/x-mpegURL" length="0" default="true" title="HLS Video Stream"><podcast:source uri="https://nrk-live-world.akamaized.net/nrk1-aaxCjeWkkSTrfjkMcmv8Sa6cHE2usxoSj!world/muxed.m3u8?adap=small&amp;aco=aac" /></podcast:alternateEnclosure><podcast:person role="host" href="https://www.nrk.no">NRK</podcast:person></item>
+    <podcast:alternateEnclosure type="application/x-mpegURL" length="0" default="true" title="HLS Video Stream"><podcast:source uri="https://nrk-live-world.akamaized.net/nrk1-aaxCjeWkkSTrfjkMcmv8Sa3oGE2s_hXLY!world/muxed.m3u8?adap=small&amp;aco=aac" /></podcast:alternateEnclosure><podcast:person role="host" href="https://www.nrk.no">NRK</podcast:person></item>
     <item>
       <title>En massiv flause for Norge</title>
       <description>Donald Trump reagerer på vrakinga av Nobelkomiteens leder.</description>
