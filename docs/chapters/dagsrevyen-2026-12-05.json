@@ -1,0 +1,133 @@
+{
+  "version": "1.2.0",
+  "title": "Svindelalarm hos BankID",
+  "author": "NRK",
+  "podcastName": "Dagsrevyen",
+  "chapters": [
+    {
+      "startTime": 11,
+      "title": "Dagsrevyen",
+      "img": "https://nrk-od-world-52.akamaized.net/open/ps/nnfa/nnfa19120526/3a5bf4fa-13.smil/thumb.jpg?t=37&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 73,
+      "title": "VM-kval",
+      "img": "https://nrk-od-world-52.akamaized.net/open/ps/nnfa/nnfa19120526/3a5bf4fa-13.smil/thumb.jpg?t=98&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 180,
+      "title": "Direkte",
+      "img": "https://nrk-od-world-52.akamaized.net/open/ps/nnfa/nnfa19120526/3a5bf4fa-13.smil/thumb.jpg?t=206&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 244,
+      "title": "Bank-ID",
+      "img": "https://nrk-od-world-52.akamaized.net/open/ps/nnfa/nnfa19120526/3a5bf4fa-13.smil/thumb.jpg?t=270&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 358,
+      "title": "Budsjett",
+      "img": "https://nrk-od-world-52.akamaized.net/open/ps/nnfa/nnfa19120526/3a5bf4fa-13.smil/thumb.jpg?t=384&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 458,
+      "title": "Direkte Oslo",
+      "img": "https://nrk-od-world-52.akamaized.net/open/ps/nnfa/nnfa19120526/3a5bf4fa-13.smil/thumb.jpg?t=483&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 515,
+      "title": "Fort Hood-skytteren",
+      "img": "https://nrk-od-world-52.akamaized.net/open/ps/nnfa/nnfa19120526/3a5bf4fa-13.smil/thumb.jpg?t=540&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 550,
+      "title": "Direkte: Washington D.C.",
+      "img": "https://nrk-od-world-52.akamaized.net/open/ps/nnfa/nnfa19120526/3a5bf4fa-13.smil/thumb.jpg?t=576&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 640,
+      "title": "Ukraina",
+      "img": "https://nrk-od-world-52.akamaized.net/open/ps/nnfa/nnfa19120526/3a5bf4fa-13.smil/thumb.jpg?t=666&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 759,
+      "title": "Direkte: Ukraina",
+      "img": "https://nrk-od-world-52.akamaized.net/open/ps/nnfa/nnfa19120526/3a5bf4fa-13.smil/thumb.jpg?t=784&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 872,
+      "title": "The Bausa",
+      "img": "https://nrk-od-world-52.akamaized.net/open/ps/nnfa/nnfa19120526/3a5bf4fa-13.smil/thumb.jpg?t=898&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1007,
+      "title": "Anders Danielsen Lie",
+      "img": "https://nrk-od-world-52.akamaized.net/open/ps/nnfa/nnfa19120526/3a5bf4fa-13.smil/thumb.jpg?t=1032&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1443,
+      "title": "Søppelbranner",
+      "img": "https://nrk-od-world-52.akamaized.net/open/ps/nnfa/nnfa19120526/3a5bf4fa-13.smil/thumb.jpg?t=1469&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1743,
+      "title": "Frikjører",
+      "img": "https://nrk-od-world-52.akamaized.net/open/ps/nnfa/nnfa19120526/3a5bf4fa-13.smil/thumb.jpg?t=1768&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2068,
+      "title": "Sporten",
+      "img": "https://nrk-od-world-52.akamaized.net/open/ps/nnfa/nnfa19120526/3a5bf4fa-13.smil/thumb.jpg?t=2094&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2076,
+      "title": "Norge-Wales",
+      "img": "https://nrk-od-world-52.akamaized.net/open/ps/nnfa/nnfa19120526/3a5bf4fa-13.smil/thumb.jpg?t=2101&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2091,
+      "title": "Direkte",
+      "img": "https://nrk-od-world-52.akamaized.net/open/ps/nnfa/nnfa19120526/3a5bf4fa-13.smil/thumb.jpg?t=2117&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2166,
+      "title": "Eliteserien",
+      "img": "https://nrk-od-world-52.akamaized.net/open/ps/nnfa/nnfa19120526/3a5bf4fa-13.smil/thumb.jpg?t=2192&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2209,
+      "title": "Manchester United",
+      "img": "https://nrk-od-world-52.akamaized.net/open/ps/nnfa/nnfa19120526/3a5bf4fa-13.smil/thumb.jpg?t=2235&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2281,
+      "title": "Langrenn",
+      "img": "https://nrk-od-world-52.akamaized.net/open/ps/nnfa/nnfa19120526/3a5bf4fa-13.smil/thumb.jpg?t=2306&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2349,
+      "title": "Hopp",
+      "img": "https://nrk-od-world-52.akamaized.net/open/ps/nnfa/nnfa19120526/3a5bf4fa-13.smil/thumb.jpg?t=2374&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2369,
+      "title": "Skiskyting",
+      "img": "https://nrk-od-world-52.akamaized.net/open/ps/nnfa/nnfa19120526/3a5bf4fa-13.smil/thumb.jpg?t=2394&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2419,
+      "title": "Skøyter",
+      "img": "https://nrk-od-world-52.akamaized.net/open/ps/nnfa/nnfa19120526/3a5bf4fa-13.smil/thumb.jpg?t=2444&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2448,
+      "title": "Maraton",
+      "img": "https://nrk-od-world-52.akamaized.net/open/ps/nnfa/nnfa19120526/3a5bf4fa-13.smil/thumb.jpg?t=2474&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2493,
+      "title": "Værmelding",
+      "img": "https://nrk-od-world-52.akamaized.net/open/ps/nnfa/nnfa19120526/3a5bf4fa-13.smil/thumb.jpg?t=2519&scale=1920x1080&v=high"
+    }
+  ]
+}
