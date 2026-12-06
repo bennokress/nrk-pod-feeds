@@ -1,0 +1,53 @@
+{
+  "version": "1.2.0",
+  "title": "Nye samtaler i kveld",
+  "author": "NRK",
+  "podcastName": "Dagsrevyen 21",
+  "chapters": [
+    {
+      "startTime": 0,
+      "title": "Dagsrevyen 21",
+      "img": "https://nrk-od-world-40.akamaized.net/open/ps/nnfa/nnfa21120626/d66efe88-5.smil/thumb.jpg?t=26&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 40,
+      "title": "Direkte:",
+      "img": "https://nrk-od-world-40.akamaized.net/open/ps/nnfa/nnfa21120626/d66efe88-5.smil/thumb.jpg?t=65&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 116,
+      "title": "Statsbudsjettet",
+      "img": "https://nrk-od-world-40.akamaized.net/open/ps/nnfa/nnfa21120626/d66efe88-5.smil/thumb.jpg?t=141&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 193,
+      "title": "Direkte:",
+      "img": "https://nrk-od-world-40.akamaized.net/open/ps/nnfa/nnfa21120626/d66efe88-5.smil/thumb.jpg?t=218&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 278,
+      "title": "Israel",
+      "img": "https://nrk-od-world-40.akamaized.net/open/ps/nnfa/nnfa21120626/d66efe88-5.smil/thumb.jpg?t=303&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 303,
+      "title": "Direkte:",
+      "img": "https://nrk-od-world-40.akamaized.net/open/ps/nnfa/nnfa21120626/d66efe88-5.smil/thumb.jpg?t=328&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 388,
+      "title": "Premier league",
+      "img": "https://nrk-od-world-40.akamaized.net/open/ps/nnfa/nnfa21120626/d66efe88-5.smil/thumb.jpg?t=414&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 457,
+      "title": "Været",
+      "img": "https://nrk-od-world-40.akamaized.net/open/ps/nnfa/nnfa21120626/d66efe88-5.smil/thumb.jpg?t=483&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 512,
+      "title": "AVSLUTT",
+      "img": "https://nrk-od-world-40.akamaized.net/open/ps/nnfa/nnfa21120626/d66efe88-5.smil/thumb.jpg?t=537&scale=1920x1080&v=high"
+    }
+  ]
+}

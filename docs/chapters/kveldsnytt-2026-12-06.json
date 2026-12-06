@@ -1,0 +1,68 @@
+{
+  "version": "1.2.0",
+  "title": "Frustrasjonen vokser",
+  "author": "NRK",
+  "podcastName": "Kveldsnytt",
+  "chapters": [
+    {
+      "startTime": 0,
+      "title": "VIGNETT",
+      "img": "https://nrk-od-world-02.akamaized.net/open/ps/nnfa/nnfa23120626/23deebfc-6.smil/thumb.jpg?t=25&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 44,
+      "title": "Budsjettdramaet",
+      "img": "https://nrk-od-world-02.akamaized.net/open/ps/nnfa/nnfa23120626/23deebfc-6.smil/thumb.jpg?t=69&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 69,
+      "title": "Direkte:",
+      "img": "https://nrk-od-world-02.akamaized.net/open/ps/nnfa/nnfa23120626/23deebfc-6.smil/thumb.jpg?t=95&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 167,
+      "title": "Budsjettdramaet",
+      "img": "https://nrk-od-world-02.akamaized.net/open/ps/nnfa/nnfa23120626/23deebfc-6.smil/thumb.jpg?t=193&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 224,
+      "title": "Direkte:",
+      "img": "https://nrk-od-world-02.akamaized.net/open/ps/nnfa/nnfa23120626/23deebfc-6.smil/thumb.jpg?t=249&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 333,
+      "title": "EISENKOT-REGJERING",
+      "img": "https://nrk-od-world-02.akamaized.net/open/ps/nnfa/nnfa23120626/23deebfc-6.smil/thumb.jpg?t=358&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 430,
+      "title": "undefined",
+      "img": "https://nrk-od-world-02.akamaized.net/open/ps/nnfa/nnfa23120626/23deebfc-6.smil/thumb.jpg?t=456&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 507,
+      "title": "EM-trekning",
+      "img": "https://nrk-od-world-02.akamaized.net/open/ps/nnfa/nnfa23120626/23deebfc-6.smil/thumb.jpg?t=533&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 595,
+      "title": "Eliteserien",
+      "img": "https://nrk-od-world-02.akamaized.net/open/ps/nnfa/nnfa23120626/23deebfc-6.smil/thumb.jpg?t=621&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 661,
+      "title": "Alpint, storslalåm",
+      "img": "https://nrk-od-world-02.akamaized.net/open/ps/nnfa/nnfa23120626/23deebfc-6.smil/thumb.jpg?t=687&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 702,
+      "title": "Været Kveldsnytt",
+      "img": "https://nrk-od-world-02.akamaized.net/open/ps/nnfa/nnfa23120626/23deebfc-6.smil/thumb.jpg?t=727&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 768,
+      "title": "AVSLUTT",
+      "img": "https://nrk-od-world-02.akamaized.net/open/ps/nnfa/nnfa23120626/23deebfc-6.smil/thumb.jpg?t=794&scale=1920x1080&v=high"
+    }
+  ]
+}

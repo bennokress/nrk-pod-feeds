@@ -1,0 +1,98 @@
+{
+  "version": "1.2.0",
+  "title": "Budsjettdrama",
+  "author": "NRK",
+  "podcastName": "Dagsrevyen",
+  "chapters": [
+    {
+      "startTime": 6,
+      "title": "Dagsrevyen",
+      "img": "https://nrk-od-world-28.akamaized.net/open/ps/nnfa/nnfa19120426/e5485db4-5.smil/thumb.jpg?t=32&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 61,
+      "title": "Direkte: Oslo",
+      "img": "https://nrk-od-world-28.akamaized.net/open/ps/nnfa/nnfa19120426/e5485db4-5.smil/thumb.jpg?t=87&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 130,
+      "title": "Statsbudsjett",
+      "img": "https://nrk-od-world-28.akamaized.net/open/ps/nnfa/nnfa19120426/e5485db4-5.smil/thumb.jpg?t=156&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 299,
+      "title": "Gjest: Kommentator",
+      "img": "https://nrk-od-world-28.akamaized.net/open/ps/nnfa/nnfa19120426/e5485db4-5.smil/thumb.jpg?t=325&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 402,
+      "title": "Masseslagsmål",
+      "img": "https://nrk-od-world-28.akamaized.net/open/ps/nnfa/nnfa19120426/e5485db4-5.smil/thumb.jpg?t=428&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 510,
+      "title": "KNM Thor Heyerdahl",
+      "img": "https://nrk-od-world-28.akamaized.net/open/ps/nnfa/nnfa19120426/e5485db4-5.smil/thumb.jpg?t=536&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 627,
+      "title": "Nyhetsmeldinger",
+      "img": "https://nrk-od-world-28.akamaized.net/open/ps/nnfa/nnfa19120426/e5485db4-5.smil/thumb.jpg?t=652&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 705,
+      "title": "Datasentre",
+      "img": "https://nrk-od-world-28.akamaized.net/open/ps/nnfa/nnfa19120426/e5485db4-5.smil/thumb.jpg?t=730&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 813,
+      "title": "Utenriksnyheter",
+      "img": "https://nrk-od-world-28.akamaized.net/open/ps/nnfa/nnfa19120426/e5485db4-5.smil/thumb.jpg?t=838&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 927,
+      "title": "Direkte: Stockholm",
+      "img": "https://nrk-od-world-28.akamaized.net/open/ps/nnfa/nnfa19120426/e5485db4-5.smil/thumb.jpg?t=953&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1030,
+      "title": "Andøya",
+      "img": "https://nrk-od-world-28.akamaized.net/open/ps/nnfa/nnfa19120426/e5485db4-5.smil/thumb.jpg?t=1056&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1150,
+      "title": "Julegavetrend",
+      "img": "https://nrk-od-world-28.akamaized.net/open/ps/nnfa/nnfa19120426/e5485db4-5.smil/thumb.jpg?t=1176&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1261,
+      "title": "Sporten",
+      "img": "https://nrk-od-world-28.akamaized.net/open/ps/nnfa/nnfa19120426/e5485db4-5.smil/thumb.jpg?t=1287&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1267,
+      "title": "Skiskyting",
+      "img": "https://nrk-od-world-28.akamaized.net/open/ps/nnfa/nnfa19120426/e5485db4-5.smil/thumb.jpg?t=1293&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1382,
+      "title": "Langrenn",
+      "img": "https://nrk-od-world-28.akamaized.net/open/ps/nnfa/nnfa19120426/e5485db4-5.smil/thumb.jpg?t=1408&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1459,
+      "title": "Kombinert",
+      "img": "https://nrk-od-world-28.akamaized.net/open/ps/nnfa/nnfa19120426/e5485db4-5.smil/thumb.jpg?t=1484&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1476,
+      "title": "EM håndball",
+      "img": "https://nrk-od-world-28.akamaized.net/open/ps/nnfa/nnfa19120426/e5485db4-5.smil/thumb.jpg?t=1501&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1549,
+      "title": "Værmelding",
+      "img": "https://nrk-od-world-28.akamaized.net/open/ps/nnfa/nnfa19120426/e5485db4-5.smil/thumb.jpg?t=1575&scale=1920x1080&v=high"
+    }
+  ]
+}
