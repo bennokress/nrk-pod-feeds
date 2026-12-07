@@ -1,0 +1,53 @@
+{
+  "version": "1.2.0",
+  "title": "Kraftig kritikk",
+  "author": "NRK",
+  "podcastName": "Dagsnytt 18",
+  "chapters": [
+    {
+      "startTime": 73,
+      "title": "Budsjett og styring",
+      "img": "https://nrk-od-world-63.akamaized.net/open/ps/nnfa/nnfa56120726/f2031809-7.smil/thumb.jpg?t=98&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1001,
+      "title": "JINGLE",
+      "img": "https://nrk-od-world-63.akamaized.net/open/ps/nnfa/nnfa56120726/f2031809-7.smil/thumb.jpg?t=1027&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1012,
+      "title": "Budsjett og samarbeid",
+      "img": "https://nrk-od-world-63.akamaized.net/open/ps/nnfa/nnfa56120726/f2031809-7.smil/thumb.jpg?t=1037&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1986,
+      "title": "JINGLE",
+      "img": "https://nrk-od-world-63.akamaized.net/open/ps/nnfa/nnfa56120726/f2031809-7.smil/thumb.jpg?t=2012&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2003,
+      "title": "Oljenæring og iskant",
+      "img": "https://nrk-od-world-63.akamaized.net/open/ps/nnfa/nnfa56120726/f2031809-7.smil/thumb.jpg?t=2028&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 3053,
+      "title": "JINGLE",
+      "img": "https://nrk-od-world-63.akamaized.net/open/ps/nnfa/nnfa56120726/f2031809-7.smil/thumb.jpg?t=3079&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 3065,
+      "title": "Budsjett-analyse",
+      "img": "https://nrk-od-world-63.akamaized.net/open/ps/nnfa/nnfa56120726/f2031809-7.smil/thumb.jpg?t=3091&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 3501,
+      "title": "AVSLUTNING",
+      "img": "https://nrk-od-world-63.akamaized.net/open/ps/nnfa/nnfa56120726/f2031809-7.smil/thumb.jpg?t=3526&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 3534,
+      "title": "SLUTTKJENNING",
+      "img": "https://nrk-od-world-63.akamaized.net/open/ps/nnfa/nnfa56120726/f2031809-7.smil/thumb.jpg?t=3543.84&scale=1920x1080&v=high"
+    }
+  ]
+}

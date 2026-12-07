@@ -1,0 +1,118 @@
+{
+  "version": "1.2.0",
+  "title": "Kan miste jobben mandag",
+  "author": "NRK",
+  "podcastName": "Dagsrevyen",
+  "chapters": [
+    {
+      "startTime": 11,
+      "title": "Dagsrevyen",
+      "img": "https://nrk-od-world-77.akamaized.net/open/ps/nnfa/nnfa19120626/b4644935-12.smil/thumb.jpg?t=37&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 69,
+      "title": "Budsjett",
+      "img": "https://nrk-od-world-77.akamaized.net/open/ps/nnfa/nnfa19120626/b4644935-12.smil/thumb.jpg?t=95&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 225,
+      "title": "Direkte: Budsjett",
+      "img": "https://nrk-od-world-77.akamaized.net/open/ps/nnfa/nnfa19120626/b4644935-12.smil/thumb.jpg?t=251&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 323,
+      "title": "Budsjett",
+      "img": "https://nrk-od-world-77.akamaized.net/open/ps/nnfa/nnfa19120626/b4644935-12.smil/thumb.jpg?t=348&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 365,
+      "title": "Direkte: Budsjett",
+      "img": "https://nrk-od-world-77.akamaized.net/open/ps/nnfa/nnfa19120626/b4644935-12.smil/thumb.jpg?t=390&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 518,
+      "title": "Nye narkotikaregler",
+      "img": "https://nrk-od-world-77.akamaized.net/open/ps/nnfa/nnfa19120626/b4644935-12.smil/thumb.jpg?t=544&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 656,
+      "title": "Skyting Oslo",
+      "img": "https://nrk-od-world-77.akamaized.net/open/ps/nnfa/nnfa19120626/b4644935-12.smil/thumb.jpg?t=682&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 696,
+      "title": "Utenriks",
+      "img": "https://nrk-od-world-77.akamaized.net/open/ps/nnfa/nnfa19120626/b4644935-12.smil/thumb.jpg?t=722&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 800,
+      "title": "Østerrike",
+      "img": "https://nrk-od-world-77.akamaized.net/open/ps/nnfa/nnfa19120626/b4644935-12.smil/thumb.jpg?t=825&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 925,
+      "title": "Oppspark Wenche Myhre",
+      "img": "https://nrk-od-world-77.akamaized.net/open/ps/nnfa/nnfa19120626/b4644935-12.smil/thumb.jpg?t=951&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1008,
+      "title": "Gjest: Wenche Myhre",
+      "img": "https://nrk-od-world-77.akamaized.net/open/ps/nnfa/nnfa19120626/b4644935-12.smil/thumb.jpg?t=1033&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1301,
+      "title": "Kaliningrad",
+      "img": "https://nrk-od-world-77.akamaized.net/open/ps/nnfa/nnfa19120626/b4644935-12.smil/thumb.jpg?t=1327&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1716,
+      "title": "Gjest: Gro Holm",
+      "img": "https://nrk-od-world-77.akamaized.net/open/ps/nnfa/nnfa19120626/b4644935-12.smil/thumb.jpg?t=1742&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1860,
+      "title": "Tsjekkia",
+      "img": "https://nrk-od-world-77.akamaized.net/open/ps/nnfa/nnfa19120626/b4644935-12.smil/thumb.jpg?t=1886&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2219,
+      "title": "KVAL EM 2028",
+      "img": "https://nrk-od-world-77.akamaized.net/open/ps/nnfa/nnfa19120626/b4644935-12.smil/thumb.jpg?t=2245&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2242,
+      "title": "KVAL EM",
+      "img": "https://nrk-od-world-77.akamaized.net/open/ps/nnfa/nnfa19120626/b4644935-12.smil/thumb.jpg?t=2267&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2304,
+      "title": "Langrenn",
+      "img": "https://nrk-od-world-77.akamaized.net/open/ps/nnfa/nnfa19120626/b4644935-12.smil/thumb.jpg?t=2329&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2383,
+      "title": "Skiskyting",
+      "img": "https://nrk-od-world-77.akamaized.net/open/ps/nnfa/nnfa19120626/b4644935-12.smil/thumb.jpg?t=2408&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2475,
+      "title": "Skøyter",
+      "img": "https://nrk-od-world-77.akamaized.net/open/ps/nnfa/nnfa19120626/b4644935-12.smil/thumb.jpg?t=2500&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2497,
+      "title": "Eliteserien",
+      "img": "https://nrk-od-world-77.akamaized.net/open/ps/nnfa/nnfa19120626/b4644935-12.smil/thumb.jpg?t=2522&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2638,
+      "title": "Friidrett",
+      "img": "https://nrk-od-world-77.akamaized.net/open/ps/nnfa/nnfa19120626/b4644935-12.smil/thumb.jpg?t=2663&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2771,
+      "title": "Værmelding",
+      "img": "https://nrk-od-world-77.akamaized.net/open/ps/nnfa/nnfa19120626/b4644935-12.smil/thumb.jpg?t=2797&scale=1920x1080&v=high"
+    }
+  ]
+}

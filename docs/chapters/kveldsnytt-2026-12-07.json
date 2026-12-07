@@ -1,0 +1,73 @@
+{
+  "version": "1.2.0",
+  "title": "Parfymeproblemer i kollektivtrafikken",
+  "author": "NRK",
+  "podcastName": "Kveldsnytt",
+  "chapters": [
+    {
+      "startTime": 0,
+      "title": "VIGNETT",
+      "img": "https://nrk-od-world-27.akamaized.net/open/ps/nnfa/nnfa23120726/a09780af-5.smil/thumb.jpg?t=25&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 35,
+      "title": "Budsjett",
+      "img": "https://nrk-od-world-27.akamaized.net/open/ps/nnfa/nnfa23120726/a09780af-5.smil/thumb.jpg?t=60&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 161,
+      "title": "Mekling barnehager",
+      "img": "https://nrk-od-world-27.akamaized.net/open/ps/nnfa/nnfa23120726/a09780af-5.smil/thumb.jpg?t=187&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 193,
+      "title": "Døde soldater",
+      "img": "https://nrk-od-world-27.akamaized.net/open/ps/nnfa/nnfa23120726/a09780af-5.smil/thumb.jpg?t=219&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 226,
+      "title": "Allergisk mot parfyme",
+      "img": "https://nrk-od-world-27.akamaized.net/open/ps/nnfa/nnfa23120726/a09780af-5.smil/thumb.jpg?t=251&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 333,
+      "title": "Nasa teleskop",
+      "img": "https://nrk-od-world-27.akamaized.net/open/ps/nnfa/nnfa23120726/a09780af-5.smil/thumb.jpg?t=359&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 368,
+      "title": "Wenche Myhre",
+      "img": "https://nrk-od-world-27.akamaized.net/open/ps/nnfa/nnfa23120726/a09780af-5.smil/thumb.jpg?t=394&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 463,
+      "title": "Bansky - Cain",
+      "img": "https://nrk-od-world-27.akamaized.net/open/ps/nnfa/nnfa23120726/a09780af-5.smil/thumb.jpg?t=488&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 501,
+      "title": "Håndball-EM",
+      "img": "https://nrk-od-world-27.akamaized.net/open/ps/nnfa/nnfa23120726/a09780af-5.smil/thumb.jpg?t=526&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 564,
+      "title": "KBK bunnstrid",
+      "img": "https://nrk-od-world-27.akamaized.net/open/ps/nnfa/nnfa23120726/a09780af-5.smil/thumb.jpg?t=589&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 643,
+      "title": "Feyenoord hyller Norge",
+      "img": "https://nrk-od-world-27.akamaized.net/open/ps/nnfa/nnfa23120726/a09780af-5.smil/thumb.jpg?t=669&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 712,
+      "title": "Været Kveldsnytt",
+      "img": "https://nrk-od-world-27.akamaized.net/open/ps/nnfa/nnfa23120726/a09780af-5.smil/thumb.jpg?t=738&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 783,
+      "title": "AVSLUTT",
+      "img": "https://nrk-od-world-27.akamaized.net/open/ps/nnfa/nnfa23120726/a09780af-5.smil/thumb.jpg?t=802.55&scale=1920x1080&v=high"
+    }
+  ]
+}
