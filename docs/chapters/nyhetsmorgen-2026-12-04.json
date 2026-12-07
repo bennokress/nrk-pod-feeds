@@ -1,0 +1,283 @@
+{
+  "version": "1.2.0",
+  "title": "Forbrukerrådet ut mot bruken av chatbot",
+  "author": "NRK",
+  "podcastName": "Nyhetsmorgen",
+  "chapters": [
+    {
+      "startTime": 0,
+      "title": "Åpning 06:30",
+      "img": "https://nrk-od-world-88.akamaized.net/open/ps/nnfa/nnfa05120426/5387e3ae-5.smil/thumb.jpg?t=26&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 85,
+      "title": "Vil ha fagpersoner i Nobelkomiteen",
+      "img": "https://nrk-od-world-88.akamaized.net/open/ps/nnfa/nnfa05120426/5387e3ae-5.smil/thumb.jpg?t=111&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 263,
+      "title": "Bekymret for tannhelsereform",
+      "img": "https://nrk-od-world-88.akamaized.net/open/ps/nnfa/nnfa05120426/5387e3ae-5.smil/thumb.jpg?t=288&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 382,
+      "title": "Opposisjonsleder tilbake i Venezuela",
+      "img": "https://nrk-od-world-88.akamaized.net/open/ps/nnfa/nnfa05120426/5387e3ae-5.smil/thumb.jpg?t=408&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 586,
+      "title": "Siste nytt",
+      "img": "https://nrk-od-world-88.akamaized.net/open/ps/nnfa/nnfa05120426/5387e3ae-5.smil/thumb.jpg?t=611&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 708,
+      "title": "Færre unge gir kutt for fylkeskommunen",
+      "img": "https://nrk-od-world-88.akamaized.net/open/ps/nnfa/nnfa05120426/5387e3ae-5.smil/thumb.jpg?t=733&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 882,
+      "title": "Strøgrus får nytt liv",
+      "img": "https://nrk-od-world-88.akamaized.net/open/ps/nnfa/nnfa05120426/5387e3ae-5.smil/thumb.jpg?t=907&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 989,
+      "title": "Overskrifter 06:45",
+      "img": "https://nrk-od-world-88.akamaized.net/open/ps/nnfa/nnfa05120426/5387e3ae-5.smil/thumb.jpg?t=1014&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1022,
+      "title": "KI påvirker eksamen",
+      "img": "https://nrk-od-world-88.akamaized.net/open/ps/nnfa/nnfa05120426/5387e3ae-5.smil/thumb.jpg?t=1048&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1115,
+      "title": "Flere skoleeksamener til jul",
+      "img": "https://nrk-od-world-88.akamaized.net/open/ps/nnfa/nnfa05120426/5387e3ae-5.smil/thumb.jpg?t=1140&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1360,
+      "title": "Berisha om skademarerittet",
+      "img": "https://nrk-od-world-88.akamaized.net/open/ps/nnfa/nnfa05120426/5387e3ae-5.smil/thumb.jpg?t=1385&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1583,
+      "title": "Julegåvepapir til gjenvinning",
+      "img": "https://nrk-od-world-88.akamaized.net/open/ps/nnfa/nnfa05120426/5387e3ae-5.smil/thumb.jpg?t=1608&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1778,
+      "title": "Historier fra virkeligheten: Kim blir vanlig",
+      "img": "https://nrk-od-world-88.akamaized.net/open/ps/nnfa/nnfa05120426/5387e3ae-5.smil/thumb.jpg?t=1804&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1810,
+      "title": "Åpning 07:00",
+      "img": "https://nrk-od-world-88.akamaized.net/open/ps/nnfa/nnfa05120426/5387e3ae-5.smil/thumb.jpg?t=1835&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1870,
+      "title": "Bekymret for tannhelsereform",
+      "img": "https://nrk-od-world-88.akamaized.net/open/ps/nnfa/nnfa05120426/5387e3ae-5.smil/thumb.jpg?t=1896&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2055,
+      "title": "KS om tannhelsereform",
+      "img": "https://nrk-od-world-88.akamaized.net/open/ps/nnfa/nnfa05120426/5387e3ae-5.smil/thumb.jpg?t=2081&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2326,
+      "title": "Før politisk kvarter",
+      "img": "https://nrk-od-world-88.akamaized.net/open/ps/nnfa/nnfa05120426/5387e3ae-5.smil/thumb.jpg?t=2352&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2369,
+      "title": "Vil straffe bedriftar som berre har chatbot",
+      "img": "https://nrk-od-world-88.akamaized.net/open/ps/nnfa/nnfa05120426/5387e3ae-5.smil/thumb.jpg?t=2394&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2545,
+      "title": "Nvidia-høring i Senatet",
+      "img": "https://nrk-od-world-88.akamaized.net/open/ps/nnfa/nnfa05120426/5387e3ae-5.smil/thumb.jpg?t=2571&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2797,
+      "title": "Overskrifter 07:15",
+      "img": "https://nrk-od-world-88.akamaized.net/open/ps/nnfa/nnfa05120426/5387e3ae-5.smil/thumb.jpg?t=2822&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2855,
+      "title": "Korrupsjon i Ukraina",
+      "img": "https://nrk-od-world-88.akamaized.net/open/ps/nnfa/nnfa05120426/5387e3ae-5.smil/thumb.jpg?t=2881&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 3066,
+      "title": "Håndball-EM starter",
+      "img": "https://nrk-od-world-88.akamaized.net/open/ps/nnfa/nnfa05120426/5387e3ae-5.smil/thumb.jpg?t=3091&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 3370,
+      "title": "Den store beredskapsjula",
+      "img": "https://nrk-od-world-88.akamaized.net/open/ps/nnfa/nnfa05120426/5387e3ae-5.smil/thumb.jpg?t=3395&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 3554,
+      "title": "Der ingen skulle tru at nokon kunne bu - se nå",
+      "img": "https://nrk-od-world-88.akamaized.net/open/ps/nnfa/nnfa05120426/5387e3ae-5.smil/thumb.jpg?t=3580&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 3600,
+      "title": "Overskrifter 07:30",
+      "img": "https://nrk-od-world-88.akamaized.net/open/ps/nnfa/nnfa05120426/5387e3ae-5.smil/thumb.jpg?t=3625&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 3626,
+      "title": "Vil straffe bedriftar som berre har chatbot",
+      "img": "https://nrk-od-world-88.akamaized.net/open/ps/nnfa/nnfa05120426/5387e3ae-5.smil/thumb.jpg?t=3652&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 3741,
+      "title": "Bekymret for tannhelsereform",
+      "img": "https://nrk-od-world-88.akamaized.net/open/ps/nnfa/nnfa05120426/5387e3ae-5.smil/thumb.jpg?t=3767&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 3856,
+      "title": "Nvidia-høring",
+      "img": "https://nrk-od-world-88.akamaized.net/open/ps/nnfa/nnfa05120426/5387e3ae-5.smil/thumb.jpg?t=3882&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 4013,
+      "title": "Vil ha fagpersoner i Nobelkomiteen",
+      "img": "https://nrk-od-world-88.akamaized.net/open/ps/nnfa/nnfa05120426/5387e3ae-5.smil/thumb.jpg?t=4038&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 4124,
+      "title": "Avslutning",
+      "img": "https://nrk-od-world-88.akamaized.net/open/ps/nnfa/nnfa05120426/5387e3ae-5.smil/thumb.jpg?t=4150&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 4197,
+      "title": "Åpning 07:40",
+      "img": "https://nrk-od-world-88.akamaized.net/open/ps/nnfa/nnfa05120426/5387e3ae-5.smil/thumb.jpg?t=4223&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 4213,
+      "title": "KI påvirker eksamen",
+      "img": "https://nrk-od-world-88.akamaized.net/open/ps/nnfa/nnfa05120426/5387e3ae-5.smil/thumb.jpg?t=4238&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 4299,
+      "title": "Flere skoleeksamener til jul",
+      "img": "https://nrk-od-world-88.akamaized.net/open/ps/nnfa/nnfa05120426/5387e3ae-5.smil/thumb.jpg?t=4324&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 4454,
+      "title": "Topper 07:44",
+      "img": "https://nrk-od-world-88.akamaized.net/open/ps/nnfa/nnfa05120426/5387e3ae-5.smil/thumb.jpg?t=4479&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 5400,
+      "title": "NRK Nyheter 08:00",
+      "img": "https://nrk-od-world-88.akamaized.net/open/ps/nnfa/nnfa05120426/5387e3ae-5.smil/thumb.jpg?t=5426&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 5580,
+      "title": "Åpning 08:03",
+      "img": "https://nrk-od-world-88.akamaized.net/open/ps/nnfa/nnfa05120426/5387e3ae-5.smil/thumb.jpg?t=5606&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 5639,
+      "title": "SP kan se til FRP",
+      "img": "https://nrk-od-world-88.akamaized.net/open/ps/nnfa/nnfa05120426/5387e3ae-5.smil/thumb.jpg?t=5664&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 5772,
+      "title": "Vil straffe bedriftar som berre har chatbot",
+      "img": "https://nrk-od-world-88.akamaized.net/open/ps/nnfa/nnfa05120426/5387e3ae-5.smil/thumb.jpg?t=5798&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 5888,
+      "title": "Forskar om chatbotar",
+      "img": "https://nrk-od-world-88.akamaized.net/open/ps/nnfa/nnfa05120426/5387e3ae-5.smil/thumb.jpg?t=5913&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 6048,
+      "title": "Flom og kulde truer mennesker på Gaza",
+      "img": "https://nrk-od-world-88.akamaized.net/open/ps/nnfa/nnfa05120426/5387e3ae-5.smil/thumb.jpg?t=6074&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 6253,
+      "title": "Overskrifter 08:15",
+      "img": "https://nrk-od-world-88.akamaized.net/open/ps/nnfa/nnfa05120426/5387e3ae-5.smil/thumb.jpg?t=6279&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 6296,
+      "title": "Strøgrus får nytt liv",
+      "img": "https://nrk-od-world-88.akamaized.net/open/ps/nnfa/nnfa05120426/5387e3ae-5.smil/thumb.jpg?t=6322&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 6397,
+      "title": "Fredagspanelet",
+      "img": "https://nrk-od-world-88.akamaized.net/open/ps/nnfa/nnfa05120426/5387e3ae-5.smil/thumb.jpg?t=6423&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 7246,
+      "title": "Overskrifter 08:30",
+      "img": "https://nrk-od-world-88.akamaized.net/open/ps/nnfa/nnfa05120426/5387e3ae-5.smil/thumb.jpg?t=7272&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 7332,
+      "title": "Bekymret for tannhelsereform",
+      "img": "https://nrk-od-world-88.akamaized.net/open/ps/nnfa/nnfa05120426/5387e3ae-5.smil/thumb.jpg?t=7358&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 7449,
+      "title": "KS om tannhelsereformen",
+      "img": "https://nrk-od-world-88.akamaized.net/open/ps/nnfa/nnfa05120426/5387e3ae-5.smil/thumb.jpg?t=7475&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 7710,
+      "title": "Vil ha fagpersoner i Nobelkomiteen",
+      "img": "https://nrk-od-world-88.akamaized.net/open/ps/nnfa/nnfa05120426/5387e3ae-5.smil/thumb.jpg?t=7735&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 7834,
+      "title": "Norge møter Wales",
+      "img": "https://nrk-od-world-88.akamaized.net/open/ps/nnfa/nnfa05120426/5387e3ae-5.smil/thumb.jpg?t=7859&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 8068,
+      "title": "Overskrifter 08:45",
+      "img": "https://nrk-od-world-88.akamaized.net/open/ps/nnfa/nnfa05120426/5387e3ae-5.smil/thumb.jpg?t=8093&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 8127,
+      "title": "Politisk kvarter",
+      "img": "https://nrk-od-world-88.akamaized.net/open/ps/nnfa/nnfa05120426/5387e3ae-5.smil/thumb.jpg?t=8153&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 8282,
+      "title": "Eldre jakter kjærligheten i ny TV-serie",
+      "img": "https://nrk-od-world-88.akamaized.net/open/ps/nnfa/nnfa05120426/5387e3ae-5.smil/thumb.jpg?t=8308&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 8694,
+      "title": "Den store beredskapsjula",
+      "img": "https://nrk-od-world-88.akamaized.net/open/ps/nnfa/nnfa05120426/5387e3ae-5.smil/thumb.jpg?t=8719&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 8798,
+      "title": "Før Abels tårn i NRK P2",
+      "img": "https://nrk-od-world-88.akamaized.net/open/ps/nnfa/nnfa05120426/5387e3ae-5.smil/thumb.jpg?t=8823&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 8870,
+      "title": "Været i dag",
+      "img": "https://nrk-od-world-88.akamaized.net/open/ps/nnfa/nnfa05120426/5387e3ae-5.smil/thumb.jpg?t=8896&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 8992,
+      "title": "Avslutning",
+      "img": "https://nrk-od-world-88.akamaized.net/open/ps/nnfa/nnfa05120426/5387e3ae-5.smil/thumb.jpg?t=9003.36&scale=1920x1080&v=high"
+    }
+  ]
+}
