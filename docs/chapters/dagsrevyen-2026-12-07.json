@@ -1,0 +1,123 @@
+{
+  "version": "1.2.0",
+  "title": "Regjeringskrise avverget",
+  "author": "NRK",
+  "podcastName": "Dagsrevyen",
+  "chapters": [
+    {
+      "startTime": 8,
+      "title": "Dagsrevyen",
+      "img": "https://nrk-od-world-01.akamaized.net/open/ps/nnfa/nnfa19120726/6c12faae-5.smil/thumb.jpg?t=33&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 62,
+      "title": "Direkte Stortinget",
+      "img": "https://nrk-od-world-01.akamaized.net/open/ps/nnfa/nnfa19120726/6c12faae-5.smil/thumb.jpg?t=88&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 199,
+      "title": "Budsjett enighet",
+      "img": "https://nrk-od-world-01.akamaized.net/open/ps/nnfa/nnfa19120726/6c12faae-5.smil/thumb.jpg?t=225&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 413,
+      "title": "Gjest Liland",
+      "img": "https://nrk-od-world-01.akamaized.net/open/ps/nnfa/nnfa19120726/6c12faae-5.smil/thumb.jpg?t=439&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 568,
+      "title": "Budsjett enighet",
+      "img": "https://nrk-od-world-01.akamaized.net/open/ps/nnfa/nnfa19120726/6c12faae-5.smil/thumb.jpg?t=594&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 735,
+      "title": "Duell budsjett",
+      "img": "https://nrk-od-world-01.akamaized.net/open/ps/nnfa/nnfa19120726/6c12faae-5.smil/thumb.jpg?t=761&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1122,
+      "title": "Budsjett enighet",
+      "img": "https://nrk-od-world-01.akamaized.net/open/ps/nnfa/nnfa19120726/6c12faae-5.smil/thumb.jpg?t=1147&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1243,
+      "title": "Algen og Isaksen",
+      "img": "https://nrk-od-world-01.akamaized.net/open/ps/nnfa/nnfa19120726/6c12faae-5.smil/thumb.jpg?t=1269&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1493,
+      "title": "Nyhetsmeldinger",
+      "img": "https://nrk-od-world-01.akamaized.net/open/ps/nnfa/nnfa19120726/6c12faae-5.smil/thumb.jpg?t=1519&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1540,
+      "title": "Utenriksnyheter",
+      "img": "https://nrk-od-world-01.akamaized.net/open/ps/nnfa/nnfa19120726/6c12faae-5.smil/thumb.jpg?t=1566&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1645,
+      "title": "Malaysia fly",
+      "img": "https://nrk-od-world-01.akamaized.net/open/ps/nnfa/nnfa19120726/6c12faae-5.smil/thumb.jpg?t=1670&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1779,
+      "title": "Kongen i Bodø",
+      "img": "https://nrk-od-world-01.akamaized.net/open/ps/nnfa/nnfa19120726/6c12faae-5.smil/thumb.jpg?t=1805&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1884,
+      "title": "AfD Tyskland",
+      "img": "https://nrk-od-world-01.akamaized.net/open/ps/nnfa/nnfa19120726/6c12faae-5.smil/thumb.jpg?t=1910&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2054,
+      "title": "Syria retur",
+      "img": "https://nrk-od-world-01.akamaized.net/open/ps/nnfa/nnfa19120726/6c12faae-5.smil/thumb.jpg?t=2080&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2300,
+      "title": "Golden Globe",
+      "img": "https://nrk-od-world-01.akamaized.net/open/ps/nnfa/nnfa19120726/6c12faae-5.smil/thumb.jpg?t=2326&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2380,
+      "title": "Sporten",
+      "img": "https://nrk-od-world-01.akamaized.net/open/ps/nnfa/nnfa19120726/6c12faae-5.smil/thumb.jpg?t=2406&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2386,
+      "title": "Ullevaal",
+      "img": "https://nrk-od-world-01.akamaized.net/open/ps/nnfa/nnfa19120726/6c12faae-5.smil/thumb.jpg?t=2412&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2483,
+      "title": "Viking PK",
+      "img": "https://nrk-od-world-01.akamaized.net/open/ps/nnfa/nnfa19120726/6c12faae-5.smil/thumb.jpg?t=2509&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2569,
+      "title": "Feyenord PK",
+      "img": "https://nrk-od-world-01.akamaized.net/open/ps/nnfa/nnfa19120726/6c12faae-5.smil/thumb.jpg?t=2595&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2591,
+      "title": "Håndball PK",
+      "img": "https://nrk-od-world-01.akamaized.net/open/ps/nnfa/nnfa19120726/6c12faae-5.smil/thumb.jpg?t=2616&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2680,
+      "title": "Skitvær Trøndelag",
+      "img": "https://nrk-od-world-01.akamaized.net/open/ps/nnfa/nnfa19120726/6c12faae-5.smil/thumb.jpg?t=2705&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2769,
+      "title": "Værmelding",
+      "img": "https://nrk-od-world-01.akamaized.net/open/ps/nnfa/nnfa19120726/6c12faae-5.smil/thumb.jpg?t=2794&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2990,
+      "title": "Direkte Stortinget",
+      "img": "https://nrk-od-world-01.akamaized.net/open/ps/nnfa/nnfa19120726/6c12faae-5.smil/thumb.jpg?t=3015&scale=1920x1080&v=high"
+    }
+  ]
+}

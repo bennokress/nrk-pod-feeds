@@ -1,0 +1,58 @@
+{
+  "version": "1.2.0",
+  "title": "Gaza trygler om hjelp",
+  "author": "NRK",
+  "podcastName": "Dagsrevyen 21",
+  "chapters": [
+    {
+      "startTime": 0,
+      "title": "Dagsrevyen 21",
+      "img": "https://nrk-od-world-64.akamaized.net/open/ps/nnfa/nnfa21120726/c6ba56ec-5.smil/thumb.jpg?t=26&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 27,
+      "title": "Direkte:",
+      "img": "https://nrk-od-world-64.akamaized.net/open/ps/nnfa/nnfa21120726/c6ba56ec-5.smil/thumb.jpg?t=52&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 89,
+      "title": "Budsjettet",
+      "img": "https://nrk-od-world-64.akamaized.net/open/ps/nnfa/nnfa21120726/c6ba56ec-5.smil/thumb.jpg?t=114&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 182,
+      "title": "Gaza flom",
+      "img": "https://nrk-od-world-64.akamaized.net/open/ps/nnfa/nnfa21120726/c6ba56ec-5.smil/thumb.jpg?t=207&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 286,
+      "title": "Ukraina angrep",
+      "img": "https://nrk-od-world-64.akamaized.net/open/ps/nnfa/nnfa21120726/c6ba56ec-5.smil/thumb.jpg?t=312&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 312,
+      "title": "Cuba reiseadvarsel",
+      "img": "https://nrk-od-world-64.akamaized.net/open/ps/nnfa/nnfa21120726/c6ba56ec-5.smil/thumb.jpg?t=338&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 339,
+      "title": "Dusør kunsttyveri",
+      "img": "https://nrk-od-world-64.akamaized.net/open/ps/nnfa/nnfa21120726/c6ba56ec-5.smil/thumb.jpg?t=364&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 398,
+      "title": "Golden globe",
+      "img": "https://nrk-od-world-64.akamaized.net/open/ps/nnfa/nnfa21120726/c6ba56ec-5.smil/thumb.jpg?t=424&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 419,
+      "title": "Været",
+      "img": "https://nrk-od-world-64.akamaized.net/open/ps/nnfa/nnfa21120726/c6ba56ec-5.smil/thumb.jpg?t=445&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 478,
+      "title": "AVSLUTT",
+      "img": "https://nrk-od-world-64.akamaized.net/open/ps/nnfa/nnfa21120726/c6ba56ec-5.smil/thumb.jpg?t=497.44&scale=1920x1080&v=high"
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "version": "1.2.0",
+  "title": "Kan ende i regjeringskrise",
+  "author": "NRK",
+  "podcastName": "Dagsnytt 18",
+  "chapters": [
+    {
+      "startTime": 1,
+      "title": "Dagsnytt atten",
+      "img": "https://nrk-od-world-91.akamaized.net/open/ps/nnfa/nnfa56120426/93b21bfe-5.smil/thumb.jpg?t=27&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 51,
+      "title": "Budsjettforhandlinger",
+      "img": "https://nrk-od-world-91.akamaized.net/open/ps/nnfa/nnfa56120426/93b21bfe-5.smil/thumb.jpg?t=77&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 631,
+      "title": "JINGLE",
+      "img": "https://nrk-od-world-91.akamaized.net/open/ps/nnfa/nnfa56120426/93b21bfe-5.smil/thumb.jpg?t=656&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 698,
+      "title": "Budsjettforhandlinger",
+      "img": "https://nrk-od-world-91.akamaized.net/open/ps/nnfa/nnfa56120426/93b21bfe-5.smil/thumb.jpg?t=724&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1303,
+      "title": "JINGLE",
+      "img": "https://nrk-od-world-91.akamaized.net/open/ps/nnfa/nnfa56120426/93b21bfe-5.smil/thumb.jpg?t=1329&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1314,
+      "title": "Ulykke ved atomforskningssenter",
+      "img": "https://nrk-od-world-91.akamaized.net/open/ps/nnfa/nnfa56120426/93b21bfe-5.smil/thumb.jpg?t=1339&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1884,
+      "title": "JINGLE",
+      "img": "https://nrk-od-world-91.akamaized.net/open/ps/nnfa/nnfa56120426/93b21bfe-5.smil/thumb.jpg?t=1909&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1894,
+      "title": "NSM advarer om kryptografi",
+      "img": "https://nrk-od-world-91.akamaized.net/open/ps/nnfa/nnfa56120426/93b21bfe-5.smil/thumb.jpg?t=1920&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2557,
+      "title": "JINGLE",
+      "img": "https://nrk-od-world-91.akamaized.net/open/ps/nnfa/nnfa56120426/93b21bfe-5.smil/thumb.jpg?t=2583&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2567,
+      "title": "Influensere som designere",
+      "img": "https://nrk-od-world-91.akamaized.net/open/ps/nnfa/nnfa56120426/93b21bfe-5.smil/thumb.jpg?t=2593&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 3085,
+      "title": "JINGLE",
+      "img": "https://nrk-od-world-91.akamaized.net/open/ps/nnfa/nnfa56120426/93b21bfe-5.smil/thumb.jpg?t=3110&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 3094,
+      "title": "Det franske presidentvalget",
+      "img": "https://nrk-od-world-91.akamaized.net/open/ps/nnfa/nnfa56120426/93b21bfe-5.smil/thumb.jpg?t=3119&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 3525,
+      "title": "AVSLUTNING",
+      "img": "https://nrk-od-world-91.akamaized.net/open/ps/nnfa/nnfa56120426/93b21bfe-5.smil/thumb.jpg?t=3542.8&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 3533,
+      "title": "SLUTTKJENNING",
+      "img": "https://nrk-od-world-91.akamaized.net/open/ps/nnfa/nnfa56120426/93b21bfe-5.smil/thumb.jpg?t=3542.8&scale=1920x1080&v=high"
+    }
+  ]
+}
