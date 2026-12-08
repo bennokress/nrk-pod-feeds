@@ -1,0 +1,53 @@
+{
+  "version": "1.2.0",
+  "title": "Funnet død med stikkskader",
+  "author": "NRK",
+  "podcastName": "Dagsrevyen 21",
+  "chapters": [
+    {
+      "startTime": 0,
+      "title": "Dagsrevyen 21",
+      "img": "https://nrk-od-world-88.akamaized.net/open/ps/nnfa/nnfa21120826/975cfda4-5.smil/thumb.jpg?t=25&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 23,
+      "title": "Viking Feyenoord",
+      "img": "https://nrk-od-world-88.akamaized.net/open/ps/nnfa/nnfa21120826/975cfda4-5.smil/thumb.jpg?t=49&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 96,
+      "title": "Direkte:",
+      "img": "https://nrk-od-world-88.akamaized.net/open/ps/nnfa/nnfa21120826/975cfda4-5.smil/thumb.jpg?t=121&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 190,
+      "title": "Mistenkelig dødsfall",
+      "img": "https://nrk-od-world-88.akamaized.net/open/ps/nnfa/nnfa21120826/975cfda4-5.smil/thumb.jpg?t=215&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 286,
+      "title": "Døde ulykke",
+      "img": "https://nrk-od-world-88.akamaized.net/open/ps/nnfa/nnfa21120826/975cfda4-5.smil/thumb.jpg?t=311&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 303,
+      "title": "AfD",
+      "img": "https://nrk-od-world-88.akamaized.net/open/ps/nnfa/nnfa21120826/975cfda4-5.smil/thumb.jpg?t=329&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 422,
+      "title": "EU iskanten",
+      "img": "https://nrk-od-world-88.akamaized.net/open/ps/nnfa/nnfa21120826/975cfda4-5.smil/thumb.jpg?t=447&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 449,
+      "title": "Været",
+      "img": "https://nrk-od-world-88.akamaized.net/open/ps/nnfa/nnfa21120826/975cfda4-5.smil/thumb.jpg?t=475&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 507,
+      "title": "AVSLUTT",
+      "img": "https://nrk-od-world-88.akamaized.net/open/ps/nnfa/nnfa21120826/975cfda4-5.smil/thumb.jpg?t=527.67&scale=1920x1080&v=high"
+    }
+  ]
+}
