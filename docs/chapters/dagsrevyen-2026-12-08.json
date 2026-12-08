@@ -1,0 +1,133 @@
+{
+  "version": "1.2.0",
+  "title": "Brakseier for ytre-høyre",
+  "author": "NRK",
+  "podcastName": "Dagsrevyen",
+  "chapters": [
+    {
+      "startTime": 9,
+      "title": "Dagsrevyen",
+      "img": "https://nrk-od-world-25.akamaized.net/open/ps/nnfa/nnfa19120826/3c7dcac0-5.smil/thumb.jpg?t=35&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 83,
+      "title": "AfD Tyskland",
+      "img": "https://nrk-od-world-25.akamaized.net/open/ps/nnfa/nnfa19120826/3c7dcac0-5.smil/thumb.jpg?t=108&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 189,
+      "title": "Direkte: Magdeburg",
+      "img": "https://nrk-od-world-25.akamaized.net/open/ps/nnfa/nnfa19120826/3c7dcac0-5.smil/thumb.jpg?t=215&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 285,
+      "title": "Gjest AfD",
+      "img": "https://nrk-od-world-25.akamaized.net/open/ps/nnfa/nnfa19120826/3c7dcac0-5.smil/thumb.jpg?t=311&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 415,
+      "title": "Vape beslag",
+      "img": "https://nrk-od-world-25.akamaized.net/open/ps/nnfa/nnfa19120826/3c7dcac0-5.smil/thumb.jpg?t=441&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 527,
+      "title": "Fødselsomsorg",
+      "img": "https://nrk-od-world-25.akamaized.net/open/ps/nnfa/nnfa19120826/3c7dcac0-5.smil/thumb.jpg?t=553&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 685,
+      "title": "Gjest fødselsomsorg",
+      "img": "https://nrk-od-world-25.akamaized.net/open/ps/nnfa/nnfa19120826/3c7dcac0-5.smil/thumb.jpg?t=710&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 790,
+      "title": "Krigen i Ukraina",
+      "img": "https://nrk-od-world-25.akamaized.net/open/ps/nnfa/nnfa19120826/3c7dcac0-5.smil/thumb.jpg?t=816&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 903,
+      "title": "Direkte: Kyiv",
+      "img": "https://nrk-od-world-25.akamaized.net/open/ps/nnfa/nnfa19120826/3c7dcac0-5.smil/thumb.jpg?t=928&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1017,
+      "title": "Direkte: Washington",
+      "img": "https://nrk-od-world-25.akamaized.net/open/ps/nnfa/nnfa19120826/3c7dcac0-5.smil/thumb.jpg?t=1042&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1104,
+      "title": "Nyhetsmeldinger",
+      "img": "https://nrk-od-world-25.akamaized.net/open/ps/nnfa/nnfa19120826/3c7dcac0-5.smil/thumb.jpg?t=1130&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1195,
+      "title": "Barnehagestreik",
+      "img": "https://nrk-od-world-25.akamaized.net/open/ps/nnfa/nnfa19120826/3c7dcac0-5.smil/thumb.jpg?t=1221&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1297,
+      "title": "Aksjonister Hurum",
+      "img": "https://nrk-od-world-25.akamaized.net/open/ps/nnfa/nnfa19120826/3c7dcac0-5.smil/thumb.jpg?t=1322&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1435,
+      "title": "Nobels fredspris",
+      "img": "https://nrk-od-world-25.akamaized.net/open/ps/nnfa/nnfa19120826/3c7dcac0-5.smil/thumb.jpg?t=1460&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1541,
+      "title": "Narges Mohammadi",
+      "img": "https://nrk-od-world-25.akamaized.net/open/ps/nnfa/nnfa19120826/3c7dcac0-5.smil/thumb.jpg?t=1567&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1706,
+      "title": "Skipstrafikk",
+      "img": "https://nrk-od-world-25.akamaized.net/open/ps/nnfa/nnfa19120826/3c7dcac0-5.smil/thumb.jpg?t=1731&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1824,
+      "title": "Fehnsfeltet",
+      "img": "https://nrk-od-world-25.akamaized.net/open/ps/nnfa/nnfa19120826/3c7dcac0-5.smil/thumb.jpg?t=1849&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1898,
+      "title": "Lesehunder",
+      "img": "https://nrk-od-world-25.akamaized.net/open/ps/nnfa/nnfa19120826/3c7dcac0-5.smil/thumb.jpg?t=1923&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2016,
+      "title": "Julenissen",
+      "img": "https://nrk-od-world-25.akamaized.net/open/ps/nnfa/nnfa19120826/3c7dcac0-5.smil/thumb.jpg?t=2042&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2158,
+      "title": "Sporten",
+      "img": "https://nrk-od-world-25.akamaized.net/open/ps/nnfa/nnfa19120826/3c7dcac0-5.smil/thumb.jpg?t=2184&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2166,
+      "title": "Mesterliga",
+      "img": "https://nrk-od-world-25.akamaized.net/open/ps/nnfa/nnfa19120826/3c7dcac0-5.smil/thumb.jpg?t=2191&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2317,
+      "title": "VM 2027",
+      "img": "https://nrk-od-world-25.akamaized.net/open/ps/nnfa/nnfa19120826/3c7dcac0-5.smil/thumb.jpg?t=2342&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2347,
+      "title": "LSK halve tribuner",
+      "img": "https://nrk-od-world-25.akamaized.net/open/ps/nnfa/nnfa19120826/3c7dcac0-5.smil/thumb.jpg?t=2372&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2374,
+      "title": "Håndball-EM",
+      "img": "https://nrk-od-world-25.akamaized.net/open/ps/nnfa/nnfa19120826/3c7dcac0-5.smil/thumb.jpg?t=2399&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2460,
+      "title": "Værmelding",
+      "img": "https://nrk-od-world-25.akamaized.net/open/ps/nnfa/nnfa19120826/3c7dcac0-5.smil/thumb.jpg?t=2485&scale=1920x1080&v=high"
+    }
+  ]
+}
