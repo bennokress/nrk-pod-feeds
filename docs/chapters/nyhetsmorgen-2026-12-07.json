@@ -1,0 +1,273 @@
+{
+  "version": "1.2.0",
+  "title": "Enighet eller regjeringskrise?",
+  "author": "NRK",
+  "podcastName": "Nyhetsmorgen",
+  "chapters": [
+    {
+      "startTime": 0,
+      "title": "Åpning 06:30",
+      "img": "https://nrk-od-world-61.akamaized.net/open/ps/nnfa/nnfa05120726/9599370c-5.smil/thumb.jpg?t=26&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 136,
+      "title": "Siste fra budsjettkrisen",
+      "img": "https://nrk-od-world-61.akamaized.net/open/ps/nnfa/nnfa05120726/9599370c-5.smil/thumb.jpg?t=162&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 473,
+      "title": "Siste nytt",
+      "img": "https://nrk-od-world-61.akamaized.net/open/ps/nnfa/nnfa05120726/9599370c-5.smil/thumb.jpg?t=498&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 580,
+      "title": "Returstøtte til Syria",
+      "img": "https://nrk-od-world-61.akamaized.net/open/ps/nnfa/nnfa05120726/9599370c-5.smil/thumb.jpg?t=606&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 653,
+      "title": "Mot slutten for Netanyahu",
+      "img": "https://nrk-od-world-61.akamaized.net/open/ps/nnfa/nnfa05120726/9599370c-5.smil/thumb.jpg?t=679&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 792,
+      "title": "Norsk storseier i håndball-EM",
+      "img": "https://nrk-od-world-61.akamaized.net/open/ps/nnfa/nnfa05120726/9599370c-5.smil/thumb.jpg?t=818&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 919,
+      "title": "Overskrifter 06:45",
+      "img": "https://nrk-od-world-61.akamaized.net/open/ps/nnfa/nnfa05120726/9599370c-5.smil/thumb.jpg?t=945&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 944,
+      "title": "I feil familie",
+      "img": "https://nrk-od-world-61.akamaized.net/open/ps/nnfa/nnfa05120726/9599370c-5.smil/thumb.jpg?t=969&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1434,
+      "title": "Siste fra budsjettkrisen",
+      "img": "https://nrk-od-world-61.akamaized.net/open/ps/nnfa/nnfa05120726/9599370c-5.smil/thumb.jpg?t=1459&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1558,
+      "title": "Åtvarar mot rustsjokk",
+      "img": "https://nrk-od-world-61.akamaized.net/open/ps/nnfa/nnfa05120726/9599370c-5.smil/thumb.jpg?t=1583&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1743,
+      "title": "Julesteming med Live og Ronny - hør nå",
+      "img": "https://nrk-od-world-61.akamaized.net/open/ps/nnfa/nnfa05120726/9599370c-5.smil/thumb.jpg?t=1768&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1780,
+      "title": "Åpning 07:00",
+      "img": "https://nrk-od-world-61.akamaized.net/open/ps/nnfa/nnfa05120726/9599370c-5.smil/thumb.jpg?t=1806&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1874,
+      "title": "Fortsatt ingen enighet om statsbudsjett",
+      "img": "https://nrk-od-world-61.akamaized.net/open/ps/nnfa/nnfa05120726/9599370c-5.smil/thumb.jpg?t=1900&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2392,
+      "title": "Returstøtte til Syria",
+      "img": "https://nrk-od-world-61.akamaized.net/open/ps/nnfa/nnfa05120726/9599370c-5.smil/thumb.jpg?t=2418&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2641,
+      "title": "Syrere og returstøtte",
+      "img": "https://nrk-od-world-61.akamaized.net/open/ps/nnfa/nnfa05120726/9599370c-5.smil/thumb.jpg?t=2667&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2916,
+      "title": "Overskrifter 07:15",
+      "img": "https://nrk-od-world-61.akamaized.net/open/ps/nnfa/nnfa05120726/9599370c-5.smil/thumb.jpg?t=2942&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2968,
+      "title": "Siste fra budsjettkrisen",
+      "img": "https://nrk-od-world-61.akamaized.net/open/ps/nnfa/nnfa05120726/9599370c-5.smil/thumb.jpg?t=2993&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 3228,
+      "title": "Regjering uten Netanyahu klar i Israel",
+      "img": "https://nrk-od-world-61.akamaized.net/open/ps/nnfa/nnfa05120726/9599370c-5.smil/thumb.jpg?t=3253&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 3452,
+      "title": "El-tilsyn hvert 20. år",
+      "img": "https://nrk-od-world-61.akamaized.net/open/ps/nnfa/nnfa05120726/9599370c-5.smil/thumb.jpg?t=3478&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 3572,
+      "title": "24-stjernes julekalender - se nå i NRK TV",
+      "img": "https://nrk-od-world-61.akamaized.net/open/ps/nnfa/nnfa05120726/9599370c-5.smil/thumb.jpg?t=3597&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 3602,
+      "title": "Overskrifter 07:30",
+      "img": "https://nrk-od-world-61.akamaized.net/open/ps/nnfa/nnfa05120726/9599370c-5.smil/thumb.jpg?t=3627&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 3634,
+      "title": "Statsbudsjettdramaet",
+      "img": "https://nrk-od-world-61.akamaized.net/open/ps/nnfa/nnfa05120726/9599370c-5.smil/thumb.jpg?t=3659&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 3741,
+      "title": "Kommentator om statsbudsjettet",
+      "img": "https://nrk-od-world-61.akamaized.net/open/ps/nnfa/nnfa05120726/9599370c-5.smil/thumb.jpg?t=3766&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 3849,
+      "title": "Returstøtte til Syria",
+      "img": "https://nrk-od-world-61.akamaized.net/open/ps/nnfa/nnfa05120726/9599370c-5.smil/thumb.jpg?t=3875&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 3986,
+      "title": "– Israel får ny regjering",
+      "img": "https://nrk-od-world-61.akamaized.net/open/ps/nnfa/nnfa05120726/9599370c-5.smil/thumb.jpg?t=4011&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 4055,
+      "title": "Angrep i Ukraina",
+      "img": "https://nrk-od-world-61.akamaized.net/open/ps/nnfa/nnfa05120726/9599370c-5.smil/thumb.jpg?t=4081&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 4078,
+      "title": "Norsk storseier i håndball-EM",
+      "img": "https://nrk-od-world-61.akamaized.net/open/ps/nnfa/nnfa05120726/9599370c-5.smil/thumb.jpg?t=4104&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 4200,
+      "title": "Åpning 07:40",
+      "img": "https://nrk-od-world-61.akamaized.net/open/ps/nnfa/nnfa05120726/9599370c-5.smil/thumb.jpg?t=4225&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 4236,
+      "title": "Gatelag virker",
+      "img": "https://nrk-od-world-61.akamaized.net/open/ps/nnfa/nnfa05120726/9599370c-5.smil/thumb.jpg?t=4262&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 4478,
+      "title": "Topper 07:44",
+      "img": "https://nrk-od-world-61.akamaized.net/open/ps/nnfa/nnfa05120726/9599370c-5.smil/thumb.jpg?t=4504&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 4497,
+      "title": "Overgang til Politisk kvarter",
+      "img": "https://nrk-od-world-61.akamaized.net/open/ps/nnfa/nnfa05120726/9599370c-5.smil/thumb.jpg?t=4523&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 5400,
+      "title": "NRK Nyheter 08:00",
+      "img": "https://nrk-od-world-61.akamaized.net/open/ps/nnfa/nnfa05120726/9599370c-5.smil/thumb.jpg?t=5426&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 5582,
+      "title": "Åpning 08:03",
+      "img": "https://nrk-od-world-61.akamaized.net/open/ps/nnfa/nnfa05120726/9599370c-5.smil/thumb.jpg?t=5607&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 5643,
+      "title": "Status statsbudsjettdramaet",
+      "img": "https://nrk-od-world-61.akamaized.net/open/ps/nnfa/nnfa05120726/9599370c-5.smil/thumb.jpg?t=5669&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 5805,
+      "title": "Toppmøte mellom ytre høyre i Europa",
+      "img": "https://nrk-od-world-61.akamaized.net/open/ps/nnfa/nnfa05120726/9599370c-5.smil/thumb.jpg?t=5831&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 6160,
+      "title": "I feil familie",
+      "img": "https://nrk-od-world-61.akamaized.net/open/ps/nnfa/nnfa05120726/9599370c-5.smil/thumb.jpg?t=6185&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 6211,
+      "title": "Forbyttet på fødestua",
+      "img": "https://nrk-od-world-61.akamaized.net/open/ps/nnfa/nnfa05120726/9599370c-5.smil/thumb.jpg?t=6237&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 6311,
+      "title": "Overskrifter 08:15",
+      "img": "https://nrk-od-world-61.akamaized.net/open/ps/nnfa/nnfa05120726/9599370c-5.smil/thumb.jpg?t=6337&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 6435,
+      "title": "Fortsatt ingen enighet om statsbudsjett",
+      "img": "https://nrk-od-world-61.akamaized.net/open/ps/nnfa/nnfa05120726/9599370c-5.smil/thumb.jpg?t=6461&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 6657,
+      "title": "Mandagspanel",
+      "img": "https://nrk-od-world-61.akamaized.net/open/ps/nnfa/nnfa05120726/9599370c-5.smil/thumb.jpg?t=6683&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 7210,
+      "title": "Hør Ekko i NRK P2",
+      "img": "https://nrk-od-world-61.akamaized.net/open/ps/nnfa/nnfa05120726/9599370c-5.smil/thumb.jpg?t=7235&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 7261,
+      "title": "Overskrifter 08:30",
+      "img": "https://nrk-od-world-61.akamaized.net/open/ps/nnfa/nnfa05120726/9599370c-5.smil/thumb.jpg?t=7287&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 7312,
+      "title": "Nærmer seg fristen for budsjettet",
+      "img": "https://nrk-od-world-61.akamaized.net/open/ps/nnfa/nnfa05120726/9599370c-5.smil/thumb.jpg?t=7337&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 7476,
+      "title": "Prøver å hindre Afd i å komme til makten",
+      "img": "https://nrk-od-world-61.akamaized.net/open/ps/nnfa/nnfa05120726/9599370c-5.smil/thumb.jpg?t=7501&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 7759,
+      "title": "Returstøtte til Syria",
+      "img": "https://nrk-od-world-61.akamaized.net/open/ps/nnfa/nnfa05120726/9599370c-5.smil/thumb.jpg?t=7785&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 7893,
+      "title": "Syrere og returstøtte",
+      "img": "https://nrk-od-world-61.akamaized.net/open/ps/nnfa/nnfa05120726/9599370c-5.smil/thumb.jpg?t=7918&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 8057,
+      "title": "Mot slutten for Netanyahu",
+      "img": "https://nrk-od-world-61.akamaized.net/open/ps/nnfa/nnfa05120726/9599370c-5.smil/thumb.jpg?t=8082&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 8188,
+      "title": "Overskrifter 08:45",
+      "img": "https://nrk-od-world-61.akamaized.net/open/ps/nnfa/nnfa05120726/9599370c-5.smil/thumb.jpg?t=8213&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 8225,
+      "title": "Fortsatt ingen enighet om statsbudsjettet",
+      "img": "https://nrk-od-world-61.akamaized.net/open/ps/nnfa/nnfa05120726/9599370c-5.smil/thumb.jpg?t=8250&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 8472,
+      "title": "Kong Haakon besøker Bodø",
+      "img": "https://nrk-od-world-61.akamaized.net/open/ps/nnfa/nnfa05120726/9599370c-5.smil/thumb.jpg?t=8498&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 8692,
+      "title": "Åtvarar mot rustsjokk",
+      "img": "https://nrk-od-world-61.akamaized.net/open/ps/nnfa/nnfa05120726/9599370c-5.smil/thumb.jpg?t=8718&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 8899,
+      "title": "Været i dag",
+      "img": "https://nrk-od-world-61.akamaized.net/open/ps/nnfa/nnfa05120726/9599370c-5.smil/thumb.jpg?t=8924&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 8992,
+      "title": "Avslutning",
+      "img": "https://nrk-od-world-61.akamaized.net/open/ps/nnfa/nnfa05120726/9599370c-5.smil/thumb.jpg?t=9003.2&scale=1920x1080&v=high"
+    }
+  ]
+}
