@@ -1,0 +1,63 @@
+{
+  "version": "1.2.0",
+  "title": "Truer med Ukrainakutt",
+  "author": "NRK",
+  "podcastName": "Kveldsnytt",
+  "chapters": [
+    {
+      "startTime": 1,
+      "title": "VIGNETT",
+      "img": "https://nrk-od-world-51.akamaized.net/open/ps/nnfa/nnfa23120826/b88949cd-5.smil/thumb.jpg?t=26&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 35,
+      "title": "Trump Ukrainatrusler",
+      "img": "https://nrk-od-world-51.akamaized.net/open/ps/nnfa/nnfa23120826/b88949cd-5.smil/thumb.jpg?t=60&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 126,
+      "title": "Direkte:",
+      "img": "https://nrk-od-world-51.akamaized.net/open/ps/nnfa/nnfa23120826/b88949cd-5.smil/thumb.jpg?t=151&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 257,
+      "title": "AOC",
+      "img": "https://nrk-od-world-51.akamaized.net/open/ps/nnfa/nnfa23120826/b88949cd-5.smil/thumb.jpg?t=282&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 365,
+      "title": "Afghanistan Pakistan",
+      "img": "https://nrk-od-world-51.akamaized.net/open/ps/nnfa/nnfa23120826/b88949cd-5.smil/thumb.jpg?t=391&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 390,
+      "title": "Meiner han vart ME-sjuk etter koronavaksine",
+      "img": "https://nrk-od-world-51.akamaized.net/open/ps/nnfa/nnfa23120826/b88949cd-5.smil/thumb.jpg?t=415&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 501,
+      "title": "Nord-Makedonia - Norge",
+      "img": "https://nrk-od-world-51.akamaized.net/open/ps/nnfa/nnfa23120826/b88949cd-5.smil/thumb.jpg?t=526&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 570,
+      "title": "Viking - Feyenoord",
+      "img": "https://nrk-od-world-51.akamaized.net/open/ps/nnfa/nnfa23120826/b88949cd-5.smil/thumb.jpg?t=595&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 667,
+      "title": "Mesterligapakke",
+      "img": "https://nrk-od-world-51.akamaized.net/open/ps/nnfa/nnfa23120826/b88949cd-5.smil/thumb.jpg?t=692&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 707,
+      "title": "Været Kveldsnytt",
+      "img": "https://nrk-od-world-51.akamaized.net/open/ps/nnfa/nnfa23120826/b88949cd-5.smil/thumb.jpg?t=732&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 780,
+      "title": "AVSLUTT",
+      "img": "https://nrk-od-world-51.akamaized.net/open/ps/nnfa/nnfa23120826/b88949cd-5.smil/thumb.jpg?t=798.6&scale=1920x1080&v=high"
+    }
+  ]
+}
