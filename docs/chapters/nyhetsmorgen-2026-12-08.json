@@ -1,0 +1,298 @@
+{
+  "version": "1.2.0",
+  "title": "Svikt i oppfølgingen av nybakte mødre",
+  "author": "NRK",
+  "podcastName": "Nyhetsmorgen",
+  "chapters": [
+    {
+      "startTime": 0,
+      "title": "Åpning 06:30",
+      "img": "https://nrk-od-world-85.akamaized.net/open/ps/nnfa/nnfa05120826/a44db23f-5.smil/thumb.jpg?t=25&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 61,
+      "title": "Svikt i barselomsorg",
+      "img": "https://nrk-od-world-85.akamaized.net/open/ps/nnfa/nnfa05120826/a44db23f-5.smil/thumb.jpg?t=87&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 190,
+      "title": "Trump truer med å trekke Ukraina-støtte",
+      "img": "https://nrk-od-world-85.akamaized.net/open/ps/nnfa/nnfa05120826/a44db23f-5.smil/thumb.jpg?t=215&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 418,
+      "title": "Siste nytt",
+      "img": "https://nrk-od-world-85.akamaized.net/open/ps/nnfa/nnfa05120826/a44db23f-5.smil/thumb.jpg?t=444&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 537,
+      "title": "Mangel på prester",
+      "img": "https://nrk-od-world-85.akamaized.net/open/ps/nnfa/nnfa05120826/a44db23f-5.smil/thumb.jpg?t=563&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 642,
+      "title": "ME etter koronavaksine",
+      "img": "https://nrk-od-world-85.akamaized.net/open/ps/nnfa/nnfa05120826/a44db23f-5.smil/thumb.jpg?t=667&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 848,
+      "title": "Overskrifter 06:45",
+      "img": "https://nrk-od-world-85.akamaized.net/open/ps/nnfa/nnfa05120826/a44db23f-5.smil/thumb.jpg?t=873&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 880,
+      "title": "Streik i 26 private barnehager",
+      "img": "https://nrk-od-world-85.akamaized.net/open/ps/nnfa/nnfa05120826/a44db23f-5.smil/thumb.jpg?t=905&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1022,
+      "title": "Flere unge satser som gründere",
+      "img": "https://nrk-od-world-85.akamaized.net/open/ps/nnfa/nnfa05120826/a44db23f-5.smil/thumb.jpg?t=1047&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1174,
+      "title": "Unge gründere",
+      "img": "https://nrk-od-world-85.akamaized.net/open/ps/nnfa/nnfa05120826/a44db23f-5.smil/thumb.jpg?t=1200&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1379,
+      "title": "Debutantene roser kulturen på landslaget",
+      "img": "https://nrk-od-world-85.akamaized.net/open/ps/nnfa/nnfa05120826/a44db23f-5.smil/thumb.jpg?t=1405&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1510,
+      "title": "Går om kapp med døden",
+      "img": "https://nrk-od-world-85.akamaized.net/open/ps/nnfa/nnfa05120826/a44db23f-5.smil/thumb.jpg?t=1536&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1540,
+      "title": "Debutantene roser kulturen på landslaget",
+      "img": "https://nrk-od-world-85.akamaized.net/open/ps/nnfa/nnfa05120826/a44db23f-5.smil/thumb.jpg?t=1565&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1578,
+      "title": "Går om kapp med døden",
+      "img": "https://nrk-od-world-85.akamaized.net/open/ps/nnfa/nnfa05120826/a44db23f-5.smil/thumb.jpg?t=1603&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1752,
+      "title": "Bakemesterskapet - julespesial - Se nå i NRK TV",
+      "img": "https://nrk-od-world-85.akamaized.net/open/ps/nnfa/nnfa05120826/a44db23f-5.smil/thumb.jpg?t=1778&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1785,
+      "title": "Åpning 07:00",
+      "img": "https://nrk-od-world-85.akamaized.net/open/ps/nnfa/nnfa05120826/a44db23f-5.smil/thumb.jpg?t=1811&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1877,
+      "title": "Svikt i barselomsorg",
+      "img": "https://nrk-od-world-85.akamaized.net/open/ps/nnfa/nnfa05120826/a44db23f-5.smil/thumb.jpg?t=1902&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2070,
+      "title": "Dårlig oppfølgning av nybakte mødre",
+      "img": "https://nrk-od-world-85.akamaized.net/open/ps/nnfa/nnfa05120826/a44db23f-5.smil/thumb.jpg?t=2096&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2433,
+      "title": "USAs støtte til Ukraina",
+      "img": "https://nrk-od-world-85.akamaized.net/open/ps/nnfa/nnfa05120826/a44db23f-5.smil/thumb.jpg?t=2458&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2653,
+      "title": "Overskrifter 07:15",
+      "img": "https://nrk-od-world-85.akamaized.net/open/ps/nnfa/nnfa05120826/a44db23f-5.smil/thumb.jpg?t=2679&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2704,
+      "title": "Deling av nakenbilder",
+      "img": "https://nrk-od-world-85.akamaized.net/open/ps/nnfa/nnfa05120826/a44db23f-5.smil/thumb.jpg?t=2730&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2919,
+      "title": "Protester mot Afd i Magdeburg",
+      "img": "https://nrk-od-world-85.akamaized.net/open/ps/nnfa/nnfa05120826/a44db23f-5.smil/thumb.jpg?t=2945&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 3155,
+      "title": "Sur tone mellom MDG og SP",
+      "img": "https://nrk-od-world-85.akamaized.net/open/ps/nnfa/nnfa05120826/a44db23f-5.smil/thumb.jpg?t=3181&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 3300,
+      "title": "Før Politisk kvarter",
+      "img": "https://nrk-od-world-85.akamaized.net/open/ps/nnfa/nnfa05120826/a44db23f-5.smil/thumb.jpg?t=3326&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 3365,
+      "title": "Lesehund gir leseglede",
+      "img": "https://nrk-od-world-85.akamaized.net/open/ps/nnfa/nnfa05120826/a44db23f-5.smil/thumb.jpg?t=3390&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 3545,
+      "title": "Viking - Feyenoord i kveld",
+      "img": "https://nrk-od-world-85.akamaized.net/open/ps/nnfa/nnfa05120826/a44db23f-5.smil/thumb.jpg?t=3570&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 3567,
+      "title": "Julesteming med Live og Ronny - hør nå",
+      "img": "https://nrk-od-world-85.akamaized.net/open/ps/nnfa/nnfa05120826/a44db23f-5.smil/thumb.jpg?t=3593&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 3599,
+      "title": "Overskrifter 07:30",
+      "img": "https://nrk-od-world-85.akamaized.net/open/ps/nnfa/nnfa05120826/a44db23f-5.smil/thumb.jpg?t=3625&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 3628,
+      "title": "Deling av nakenbilder",
+      "img": "https://nrk-od-world-85.akamaized.net/open/ps/nnfa/nnfa05120826/a44db23f-5.smil/thumb.jpg?t=3653&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 3739,
+      "title": "Vanskelig vinter i Ukraina",
+      "img": "https://nrk-od-world-85.akamaized.net/open/ps/nnfa/nnfa05120826/a44db23f-5.smil/thumb.jpg?t=3764&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 3853,
+      "title": "Svikt i barselomsorg",
+      "img": "https://nrk-od-world-85.akamaized.net/open/ps/nnfa/nnfa05120826/a44db23f-5.smil/thumb.jpg?t=3879&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 3976,
+      "title": "Sur tone mellom MDG og SP",
+      "img": "https://nrk-od-world-85.akamaized.net/open/ps/nnfa/nnfa05120826/a44db23f-5.smil/thumb.jpg?t=4001&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 4083,
+      "title": "Streik i private barnehager",
+      "img": "https://nrk-od-world-85.akamaized.net/open/ps/nnfa/nnfa05120826/a44db23f-5.smil/thumb.jpg?t=4109&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 4099,
+      "title": "Går om kapp med døden",
+      "img": "https://nrk-od-world-85.akamaized.net/open/ps/nnfa/nnfa05120826/a44db23f-5.smil/thumb.jpg?t=4124&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 4199,
+      "title": "Åpning 07:40",
+      "img": "https://nrk-od-world-85.akamaized.net/open/ps/nnfa/nnfa05120826/a44db23f-5.smil/thumb.jpg?t=4224&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 4215,
+      "title": "Viktig for barn å lære om krig",
+      "img": "https://nrk-od-world-85.akamaized.net/open/ps/nnfa/nnfa05120826/a44db23f-5.smil/thumb.jpg?t=4240&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 4457,
+      "title": "Topper 07:44",
+      "img": "https://nrk-od-world-85.akamaized.net/open/ps/nnfa/nnfa05120826/a44db23f-5.smil/thumb.jpg?t=4483&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 5401,
+      "title": "NRK Nyheter 08:00",
+      "img": "https://nrk-od-world-85.akamaized.net/open/ps/nnfa/nnfa05120826/a44db23f-5.smil/thumb.jpg?t=5426&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 5580,
+      "title": "Åpning 08:03",
+      "img": "https://nrk-od-world-85.akamaized.net/open/ps/nnfa/nnfa05120826/a44db23f-5.smil/thumb.jpg?t=5606&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 5654,
+      "title": "USAs støtte til Ukraina",
+      "img": "https://nrk-od-world-85.akamaized.net/open/ps/nnfa/nnfa05120826/a44db23f-5.smil/thumb.jpg?t=5680&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 5867,
+      "title": "Svikt i barselomsorg",
+      "img": "https://nrk-od-world-85.akamaized.net/open/ps/nnfa/nnfa05120826/a44db23f-5.smil/thumb.jpg?t=5893&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 6072,
+      "title": "To år siden maktskiftet i Syria",
+      "img": "https://nrk-od-world-85.akamaized.net/open/ps/nnfa/nnfa05120826/a44db23f-5.smil/thumb.jpg?t=6098&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 6364,
+      "title": "Overskrifter 08:15",
+      "img": "https://nrk-od-world-85.akamaized.net/open/ps/nnfa/nnfa05120826/a44db23f-5.smil/thumb.jpg?t=6390&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 6410,
+      "title": "Tett på intervjuobjektet",
+      "img": "https://nrk-od-world-85.akamaized.net/open/ps/nnfa/nnfa05120826/a44db23f-5.smil/thumb.jpg?t=6435&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 6969,
+      "title": "Debutantene roser kulturen på landslaget",
+      "img": "https://nrk-od-world-85.akamaized.net/open/ps/nnfa/nnfa05120826/a44db23f-5.smil/thumb.jpg?t=6995&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 7100,
+      "title": "Hør Ekko i NRK P2",
+      "img": "https://nrk-od-world-85.akamaized.net/open/ps/nnfa/nnfa05120826/a44db23f-5.smil/thumb.jpg?t=7125&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 7175,
+      "title": "Mariah Carey på Super Bowl",
+      "img": "https://nrk-od-world-85.akamaized.net/open/ps/nnfa/nnfa05120826/a44db23f-5.smil/thumb.jpg?t=7201&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 7347,
+      "title": "Overskrifter 08:30",
+      "img": "https://nrk-od-world-85.akamaized.net/open/ps/nnfa/nnfa05120826/a44db23f-5.smil/thumb.jpg?t=7372&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 7384,
+      "title": "Deling av nakenbilder",
+      "img": "https://nrk-od-world-85.akamaized.net/open/ps/nnfa/nnfa05120826/a44db23f-5.smil/thumb.jpg?t=7409&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 7609,
+      "title": "Sur tone mellom MDG og SP",
+      "img": "https://nrk-od-world-85.akamaized.net/open/ps/nnfa/nnfa05120826/a44db23f-5.smil/thumb.jpg?t=7635&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 7721,
+      "title": "Flere unge satser som gründere",
+      "img": "https://nrk-od-world-85.akamaized.net/open/ps/nnfa/nnfa05120826/a44db23f-5.smil/thumb.jpg?t=7746&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 7966,
+      "title": "Byttet plass med mor i fengsel",
+      "img": "https://nrk-od-world-85.akamaized.net/open/ps/nnfa/nnfa05120826/a44db23f-5.smil/thumb.jpg?t=7992&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 8125,
+      "title": "Overskrifter 08:45",
+      "img": "https://nrk-od-world-85.akamaized.net/open/ps/nnfa/nnfa05120826/a44db23f-5.smil/thumb.jpg?t=8150&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 8164,
+      "title": "Protester mot Afd i Magdeburg",
+      "img": "https://nrk-od-world-85.akamaized.net/open/ps/nnfa/nnfa05120826/a44db23f-5.smil/thumb.jpg?t=8189&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 8372,
+      "title": "Årets beste bøker",
+      "img": "https://nrk-od-world-85.akamaized.net/open/ps/nnfa/nnfa05120826/a44db23f-5.smil/thumb.jpg?t=8397&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 8767,
+      "title": "Lesehund gir leseglede",
+      "img": "https://nrk-od-world-85.akamaized.net/open/ps/nnfa/nnfa05120826/a44db23f-5.smil/thumb.jpg?t=8793&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 8863,
+      "title": "Været i dag",
+      "img": "https://nrk-od-world-85.akamaized.net/open/ps/nnfa/nnfa05120826/a44db23f-5.smil/thumb.jpg?t=8889&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 8987,
+      "title": "Avslutning",
+      "img": "https://nrk-od-world-85.akamaized.net/open/ps/nnfa/nnfa05120826/a44db23f-5.smil/thumb.jpg?t=9003.32&scale=1920x1080&v=high"
+    }
+  ]
+}
