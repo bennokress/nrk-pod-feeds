@@ -1,0 +1,53 @@
+{
+  "version": "1.2.0",
+  "title": "Trump raser",
+  "author": "NRK",
+  "podcastName": "Kveldsnytt",
+  "chapters": [
+    {
+      "startTime": 0,
+      "title": "Kveldsnytt",
+      "img": "https://nrk-od-world-75.akamaized.net/open/ps/nnfa/nnfa23120926/04b87e94-5.smil/thumb.jpg?t=26&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 29,
+      "title": "Rente USA",
+      "img": "https://nrk-od-world-75.akamaized.net/open/ps/nnfa/nnfa23120926/04b87e94-5.smil/thumb.jpg?t=54&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 137,
+      "title": "Nvidia lønn",
+      "img": "https://nrk-od-world-75.akamaized.net/open/ps/nnfa/nnfa23120926/04b87e94-5.smil/thumb.jpg?t=163&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 175,
+      "title": "Andøya planer",
+      "img": "https://nrk-od-world-75.akamaized.net/open/ps/nnfa/nnfa23120926/04b87e94-5.smil/thumb.jpg?t=200&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 299,
+      "title": "Israel regjering",
+      "img": "https://nrk-od-world-75.akamaized.net/open/ps/nnfa/nnfa23120926/04b87e94-5.smil/thumb.jpg?t=325&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 400,
+      "title": "Dronning Sonja",
+      "img": "https://nrk-od-world-75.akamaized.net/open/ps/nnfa/nnfa23120926/04b87e94-5.smil/thumb.jpg?t=425&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 422,
+      "title": "Mesterliga",
+      "img": "https://nrk-od-world-75.akamaized.net/open/ps/nnfa/nnfa23120926/04b87e94-5.smil/thumb.jpg?t=448&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 560,
+      "title": "Skøyter",
+      "img": "https://nrk-od-world-75.akamaized.net/open/ps/nnfa/nnfa23120926/04b87e94-5.smil/thumb.jpg?t=585&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 643,
+      "title": "Værmelding",
+      "img": "https://nrk-od-world-75.akamaized.net/open/ps/nnfa/nnfa23120926/04b87e94-5.smil/thumb.jpg?t=669&scale=1920x1080&v=high"
+    }
+  ]
+}
