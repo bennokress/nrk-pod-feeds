@@ -1,0 +1,308 @@
+{
+  "version": "1.2.0",
+  "title": "Apartheid motiverte til kamp",
+  "author": "NRK",
+  "podcastName": "Nyhetsmorgen",
+  "chapters": [
+    {
+      "startTime": 1,
+      "title": "Åpning 06:30",
+      "img": "https://nrk-od-world-34.akamaized.net/open/ps/nnfa/nnfa05121026/beea95ac-5.smil/thumb.jpg?t=27&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 109,
+      "title": "Renta hevet i USA",
+      "img": "https://nrk-od-world-34.akamaized.net/open/ps/nnfa/nnfa05121026/beea95ac-5.smil/thumb.jpg?t=134&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 274,
+      "title": "USAs renteheving kan påvirke renta i Norge",
+      "img": "https://nrk-od-world-34.akamaized.net/open/ps/nnfa/nnfa05121026/beea95ac-5.smil/thumb.jpg?t=300&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 341,
+      "title": "Siste nytt",
+      "img": "https://nrk-od-world-34.akamaized.net/open/ps/nnfa/nnfa05121026/beea95ac-5.smil/thumb.jpg?t=366&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 479,
+      "title": "Israel stemmer over ny regjering",
+      "img": "https://nrk-od-world-34.akamaized.net/open/ps/nnfa/nnfa05121026/beea95ac-5.smil/thumb.jpg?t=504&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 670,
+      "title": "Advarer mot utenlandsk bygging av krigsskip",
+      "img": "https://nrk-od-world-34.akamaized.net/open/ps/nnfa/nnfa05121026/beea95ac-5.smil/thumb.jpg?t=696&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 799,
+      "title": "Sander Higraff til EM i styrkeløft",
+      "img": "https://nrk-od-world-34.akamaized.net/open/ps/nnfa/nnfa05121026/beea95ac-5.smil/thumb.jpg?t=825&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 980,
+      "title": "Overskrifter 06:45",
+      "img": "https://nrk-od-world-34.akamaized.net/open/ps/nnfa/nnfa05121026/beea95ac-5.smil/thumb.jpg?t=1005&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1045,
+      "title": "Unge setter lønn høyest når de skal vel",
+      "img": "https://nrk-od-world-34.akamaized.net/open/ps/nnfa/nnfa05121026/beea95ac-5.smil/thumb.jpg?t=1070&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1211,
+      "title": "Frykter skalldyrsykdom",
+      "img": "https://nrk-od-world-34.akamaized.net/open/ps/nnfa/nnfa05121026/beea95ac-5.smil/thumb.jpg?t=1236&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1399,
+      "title": "Filmanmeldelse: «Dune: Part Three»",
+      "img": "https://nrk-od-world-34.akamaized.net/open/ps/nnfa/nnfa05121026/beea95ac-5.smil/thumb.jpg?t=1425&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1616,
+      "title": "Bodø Glimt tapte mot Lens",
+      "img": "https://nrk-od-world-34.akamaized.net/open/ps/nnfa/nnfa05121026/beea95ac-5.smil/thumb.jpg?t=1642&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1785,
+      "title": "Der ingen skulle tru",
+      "img": "https://nrk-od-world-34.akamaized.net/open/ps/nnfa/nnfa05121026/beea95ac-5.smil/thumb.jpg?t=1810&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1824,
+      "title": "Åpning 07:00",
+      "img": "https://nrk-od-world-34.akamaized.net/open/ps/nnfa/nnfa05121026/beea95ac-5.smil/thumb.jpg?t=1849&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1898,
+      "title": "Navi Pillay mottar Nobels fredspris",
+      "img": "https://nrk-od-world-34.akamaized.net/open/ps/nnfa/nnfa05121026/beea95ac-5.smil/thumb.jpg?t=1924&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2148,
+      "title": "Utdelingen av årets fredspris",
+      "img": "https://nrk-od-world-34.akamaized.net/open/ps/nnfa/nnfa05121026/beea95ac-5.smil/thumb.jpg?t=2174&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2484,
+      "title": "Før Politisk kvarter",
+      "img": "https://nrk-od-world-34.akamaized.net/open/ps/nnfa/nnfa05121026/beea95ac-5.smil/thumb.jpg?t=2510&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2523,
+      "title": "USAs renteheving kan påvirke renta i Norge",
+      "img": "https://nrk-od-world-34.akamaized.net/open/ps/nnfa/nnfa05121026/beea95ac-5.smil/thumb.jpg?t=2548&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2678,
+      "title": "Rubio mener Ukraina er «utakknemlig»",
+      "img": "https://nrk-od-world-34.akamaized.net/open/ps/nnfa/nnfa05121026/beea95ac-5.smil/thumb.jpg?t=2703&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2685,
+      "title": "Overskrifter 07:15",
+      "img": "https://nrk-od-world-34.akamaized.net/open/ps/nnfa/nnfa05121026/beea95ac-5.smil/thumb.jpg?t=2710&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2748,
+      "title": "Rubio mener Ukraina er «utakknemlig»",
+      "img": "https://nrk-od-world-34.akamaized.net/open/ps/nnfa/nnfa05121026/beea95ac-5.smil/thumb.jpg?t=2773&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2880,
+      "title": "Folkeskikk i førjulstida",
+      "img": "https://nrk-od-world-34.akamaized.net/open/ps/nnfa/nnfa05121026/beea95ac-5.smil/thumb.jpg?t=2906&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2995,
+      "title": "Ungdommer i julejobb",
+      "img": "https://nrk-od-world-34.akamaized.net/open/ps/nnfa/nnfa05121026/beea95ac-5.smil/thumb.jpg?t=3020&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 3213,
+      "title": "Varmerekord i november",
+      "img": "https://nrk-od-world-34.akamaized.net/open/ps/nnfa/nnfa05121026/beea95ac-5.smil/thumb.jpg?t=3238&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 3339,
+      "title": "Reiselivet jubler for fotballturisme",
+      "img": "https://nrk-od-world-34.akamaized.net/open/ps/nnfa/nnfa05121026/beea95ac-5.smil/thumb.jpg?t=3364&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 3569,
+      "title": "Historier fra virkeligheten: I feil familie",
+      "img": "https://nrk-od-world-34.akamaized.net/open/ps/nnfa/nnfa05121026/beea95ac-5.smil/thumb.jpg?t=3595&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 3602,
+      "title": "Overskrifter 07:30",
+      "img": "https://nrk-od-world-34.akamaized.net/open/ps/nnfa/nnfa05121026/beea95ac-5.smil/thumb.jpg?t=3627&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 3629,
+      "title": "Nobelintervjuet",
+      "img": "https://nrk-od-world-34.akamaized.net/open/ps/nnfa/nnfa05121026/beea95ac-5.smil/thumb.jpg?t=3654&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 3752,
+      "title": "Harpviken om fredsprisen",
+      "img": "https://nrk-od-world-34.akamaized.net/open/ps/nnfa/nnfa05121026/beea95ac-5.smil/thumb.jpg?t=3777&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 3806,
+      "title": "USAs renteheving kan påvirke renta i Norge",
+      "img": "https://nrk-od-world-34.akamaized.net/open/ps/nnfa/nnfa05121026/beea95ac-5.smil/thumb.jpg?t=3831&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 3922,
+      "title": "Israel stemmer over ny regjering",
+      "img": "https://nrk-od-world-34.akamaized.net/open/ps/nnfa/nnfa05121026/beea95ac-5.smil/thumb.jpg?t=3947&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 4028,
+      "title": "Unge setter lønn høyest",
+      "img": "https://nrk-od-world-34.akamaized.net/open/ps/nnfa/nnfa05121026/beea95ac-5.smil/thumb.jpg?t=4053&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 4124,
+      "title": "Bodø Glimt tapte mot Lens",
+      "img": "https://nrk-od-world-34.akamaized.net/open/ps/nnfa/nnfa05121026/beea95ac-5.smil/thumb.jpg?t=4150&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 4200,
+      "title": "Åpning 07:40",
+      "img": "https://nrk-od-world-34.akamaized.net/open/ps/nnfa/nnfa05121026/beea95ac-5.smil/thumb.jpg?t=4225&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 4211,
+      "title": "Stoltenberg til Brussel",
+      "img": "https://nrk-od-world-34.akamaized.net/open/ps/nnfa/nnfa05121026/beea95ac-5.smil/thumb.jpg?t=4237&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 4458,
+      "title": "Topper 07:44",
+      "img": "https://nrk-od-world-34.akamaized.net/open/ps/nnfa/nnfa05121026/beea95ac-5.smil/thumb.jpg?t=4483&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 5399,
+      "title": "NRK Nyheter 08:00",
+      "img": "https://nrk-od-world-34.akamaized.net/open/ps/nnfa/nnfa05121026/beea95ac-5.smil/thumb.jpg?t=5424&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 5579,
+      "title": "Åpning 08:03",
+      "img": "https://nrk-od-world-34.akamaized.net/open/ps/nnfa/nnfa05121026/beea95ac-5.smil/thumb.jpg?t=5605&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 5644,
+      "title": "Renta hevet i USA",
+      "img": "https://nrk-od-world-34.akamaized.net/open/ps/nnfa/nnfa05121026/beea95ac-5.smil/thumb.jpg?t=5669&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 5712,
+      "title": "Prisvekst på 3,3 prosent",
+      "img": "https://nrk-od-world-34.akamaized.net/open/ps/nnfa/nnfa05121026/beea95ac-5.smil/thumb.jpg?t=5737&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 5717,
+      "title": "Renta hevet i USA",
+      "img": "https://nrk-od-world-34.akamaized.net/open/ps/nnfa/nnfa05121026/beea95ac-5.smil/thumb.jpg?t=5742&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 5809,
+      "title": "Prisvekst på 3,3 prosent",
+      "img": "https://nrk-od-world-34.akamaized.net/open/ps/nnfa/nnfa05121026/beea95ac-5.smil/thumb.jpg?t=5835&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 6080,
+      "title": "Israel stemmer over ny regjering",
+      "img": "https://nrk-od-world-34.akamaized.net/open/ps/nnfa/nnfa05121026/beea95ac-5.smil/thumb.jpg?t=6105&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 6273,
+      "title": "Overskrifter 08:15",
+      "img": "https://nrk-od-world-34.akamaized.net/open/ps/nnfa/nnfa05121026/beea95ac-5.smil/thumb.jpg?t=6299&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 6416,
+      "title": "Navi Pillay mottar årets fredspris",
+      "img": "https://nrk-od-world-34.akamaized.net/open/ps/nnfa/nnfa05121026/beea95ac-5.smil/thumb.jpg?t=6441&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 6681,
+      "title": "Nobel og folkeretten",
+      "img": "https://nrk-od-world-34.akamaized.net/open/ps/nnfa/nnfa05121026/beea95ac-5.smil/thumb.jpg?t=6706&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 6927,
+      "title": "Nytt sosialt medium i Danmark",
+      "img": "https://nrk-od-world-34.akamaized.net/open/ps/nnfa/nnfa05121026/beea95ac-5.smil/thumb.jpg?t=6952&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 7200,
+      "title": "Hør Ekko i NRK P2",
+      "img": "https://nrk-od-world-34.akamaized.net/open/ps/nnfa/nnfa05121026/beea95ac-5.smil/thumb.jpg?t=7226&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 7244,
+      "title": "Overskrifter 08:30",
+      "img": "https://nrk-od-world-34.akamaized.net/open/ps/nnfa/nnfa05121026/beea95ac-5.smil/thumb.jpg?t=7270&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 7281,
+      "title": "Rubio mener Ukraina er «utakknemlig»",
+      "img": "https://nrk-od-world-34.akamaized.net/open/ps/nnfa/nnfa05121026/beea95ac-5.smil/thumb.jpg?t=7306&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 7405,
+      "title": "USAs renteheving kan påvirke renta i Norge",
+      "img": "https://nrk-od-world-34.akamaized.net/open/ps/nnfa/nnfa05121026/beea95ac-5.smil/thumb.jpg?t=7430&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 7551,
+      "title": "De andre Nobel-prisene",
+      "img": "https://nrk-od-world-34.akamaized.net/open/ps/nnfa/nnfa05121026/beea95ac-5.smil/thumb.jpg?t=7576&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 7800,
+      "title": "Byrådskrise i Trondheim",
+      "img": "https://nrk-od-world-34.akamaized.net/open/ps/nnfa/nnfa05121026/beea95ac-5.smil/thumb.jpg?t=7826&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 7975,
+      "title": "Mobbetallene synker for tredje år på rad",
+      "img": "https://nrk-od-world-34.akamaized.net/open/ps/nnfa/nnfa05121026/beea95ac-5.smil/thumb.jpg?t=8001&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 8044,
+      "title": "Overskrifter 08:45",
+      "img": "https://nrk-od-world-34.akamaized.net/open/ps/nnfa/nnfa05121026/beea95ac-5.smil/thumb.jpg?t=8069&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 8092,
+      "title": "Forbereder Nobel-dagen",
+      "img": "https://nrk-od-world-34.akamaized.net/open/ps/nnfa/nnfa05121026/beea95ac-5.smil/thumb.jpg?t=8118&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 8288,
+      "title": "Unge prioriterer lønn i studievalg",
+      "img": "https://nrk-od-world-34.akamaized.net/open/ps/nnfa/nnfa05121026/beea95ac-5.smil/thumb.jpg?t=8313&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 8446,
+      "title": "Filmanmeldelse: «Dune: Part Three»",
+      "img": "https://nrk-od-world-34.akamaized.net/open/ps/nnfa/nnfa05121026/beea95ac-5.smil/thumb.jpg?t=8472&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 8709,
+      "title": "Nobels fredspris til Navi Pillay",
+      "img": "https://nrk-od-world-34.akamaized.net/open/ps/nnfa/nnfa05121026/beea95ac-5.smil/thumb.jpg?t=8734&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 8862,
+      "title": "Været i dag",
+      "img": "https://nrk-od-world-34.akamaized.net/open/ps/nnfa/nnfa05121026/beea95ac-5.smil/thumb.jpg?t=8887&scale=1920x1080&v=high"
+    }
+  ]
+}
