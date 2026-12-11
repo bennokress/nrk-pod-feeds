@@ -1,0 +1,283 @@
+{
+  "version": "1.2.0",
+  "title": "Stor brann i Trondheim Spektrum",
+  "author": "NRK",
+  "podcastName": "Nyhetsmorgen",
+  "chapters": [
+    {
+      "startTime": 8,
+      "title": "Åpning 06:30",
+      "img": "https://nrk-od-world-58.akamaized.net/open/ps/nnfa/nnfa05121126/b140b98c-6.smil/thumb.jpg?t=34&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 78,
+      "title": "Brann i Trondheim Spektrum",
+      "img": "https://nrk-od-world-58.akamaized.net/open/ps/nnfa/nnfa05121126/b140b98c-6.smil/thumb.jpg?t=104&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 146,
+      "title": "Siste om brannen i Trondheim",
+      "img": "https://nrk-od-world-58.akamaized.net/open/ps/nnfa/nnfa05121126/b140b98c-6.smil/thumb.jpg?t=171&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 340,
+      "title": "Tiltak mot togkaos kjem klokka 7",
+      "img": "https://nrk-od-world-58.akamaized.net/open/ps/nnfa/nnfa05121126/b140b98c-6.smil/thumb.jpg?t=366&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 423,
+      "title": "Siste nytt",
+      "img": "https://nrk-od-world-58.akamaized.net/open/ps/nnfa/nnfa05121126/b140b98c-6.smil/thumb.jpg?t=449&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 579,
+      "title": "Pårørende i eldreomsorg",
+      "img": "https://nrk-od-world-58.akamaized.net/open/ps/nnfa/nnfa05121126/b140b98c-6.smil/thumb.jpg?t=605&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 793,
+      "title": "Spillbransjens Oscar",
+      "img": "https://nrk-od-world-58.akamaized.net/open/ps/nnfa/nnfa05121126/b140b98c-6.smil/thumb.jpg?t=819&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1004,
+      "title": "Overskrifter 06:45",
+      "img": "https://nrk-od-world-58.akamaized.net/open/ps/nnfa/nnfa05121126/b140b98c-6.smil/thumb.jpg?t=1030&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1059,
+      "title": "Dom etter Økern-drapet i dag",
+      "img": "https://nrk-od-world-58.akamaized.net/open/ps/nnfa/nnfa05121126/b140b98c-6.smil/thumb.jpg?t=1085&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1243,
+      "title": "Anmeldelse: Fredsprisutstillingen",
+      "img": "https://nrk-od-world-58.akamaized.net/open/ps/nnfa/nnfa05121126/b140b98c-6.smil/thumb.jpg?t=1268&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1441,
+      "title": "– Henny Reistad er komplett",
+      "img": "https://nrk-od-world-58.akamaized.net/open/ps/nnfa/nnfa05121126/b140b98c-6.smil/thumb.jpg?t=1466&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1505,
+      "title": "Trente verdens beste håndballspiller",
+      "img": "https://nrk-od-world-58.akamaized.net/open/ps/nnfa/nnfa05121126/b140b98c-6.smil/thumb.jpg?t=1530&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1773,
+      "title": "Julestemning med Live og Ronny",
+      "img": "https://nrk-od-world-58.akamaized.net/open/ps/nnfa/nnfa05121126/b140b98c-6.smil/thumb.jpg?t=1798&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1802,
+      "title": "Åpning 07:00",
+      "img": "https://nrk-od-world-58.akamaized.net/open/ps/nnfa/nnfa05121126/b140b98c-6.smil/thumb.jpg?t=1828&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1889,
+      "title": "Togtrøbbel på Østlandet",
+      "img": "https://nrk-od-world-58.akamaized.net/open/ps/nnfa/nnfa05121126/b140b98c-6.smil/thumb.jpg?t=1914&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1995,
+      "title": "Strakstiltak for bedre togtilbud",
+      "img": "https://nrk-od-world-58.akamaized.net/open/ps/nnfa/nnfa05121126/b140b98c-6.smil/thumb.jpg?t=2020&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2326,
+      "title": "Brann i Trondheim",
+      "img": "https://nrk-od-world-58.akamaized.net/open/ps/nnfa/nnfa05121126/b140b98c-6.smil/thumb.jpg?t=2351&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2336,
+      "title": "Brannen i Trondheim – direkte",
+      "img": "https://nrk-od-world-58.akamaized.net/open/ps/nnfa/nnfa05121126/b140b98c-6.smil/thumb.jpg?t=2361&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2738,
+      "title": "Overskrifter 07:15",
+      "img": "https://nrk-od-world-58.akamaized.net/open/ps/nnfa/nnfa05121126/b140b98c-6.smil/thumb.jpg?t=2763&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2789,
+      "title": "Ny regjering i Israel",
+      "img": "https://nrk-od-world-58.akamaized.net/open/ps/nnfa/nnfa05121126/b140b98c-6.smil/thumb.jpg?t=2814&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2929,
+      "title": "Pårørende i eldreomsorg",
+      "img": "https://nrk-od-world-58.akamaized.net/open/ps/nnfa/nnfa05121126/b140b98c-6.smil/thumb.jpg?t=2954&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2982,
+      "title": "Senior Norge om pårørende",
+      "img": "https://nrk-od-world-58.akamaized.net/open/ps/nnfa/nnfa05121126/b140b98c-6.smil/thumb.jpg?t=3008&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 3185,
+      "title": "Hør politisk kvarter kl. 07:45",
+      "img": "https://nrk-od-world-58.akamaized.net/open/ps/nnfa/nnfa05121126/b140b98c-6.smil/thumb.jpg?t=3211&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 3226,
+      "title": "Ny KI-bok fra Inga Strümke",
+      "img": "https://nrk-od-world-58.akamaized.net/open/ps/nnfa/nnfa05121126/b140b98c-6.smil/thumb.jpg?t=3252&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 3604,
+      "title": "Overskrifter 07:30",
+      "img": "https://nrk-od-world-58.akamaized.net/open/ps/nnfa/nnfa05121126/b140b98c-6.smil/thumb.jpg?t=3629&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 3632,
+      "title": "Brann i Trondheim Spektrum",
+      "img": "https://nrk-od-world-58.akamaized.net/open/ps/nnfa/nnfa05121126/b140b98c-6.smil/thumb.jpg?t=3657&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 3753,
+      "title": "Siste om brannen i Trondheim",
+      "img": "https://nrk-od-world-58.akamaized.net/open/ps/nnfa/nnfa05121126/b140b98c-6.smil/thumb.jpg?t=3779&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 3873,
+      "title": "Nye tiltak mot togkaos",
+      "img": "https://nrk-od-world-58.akamaized.net/open/ps/nnfa/nnfa05121126/b140b98c-6.smil/thumb.jpg?t=3899&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 4000,
+      "title": "Pårørende i eldreomsorg",
+      "img": "https://nrk-od-world-58.akamaized.net/open/ps/nnfa/nnfa05121126/b140b98c-6.smil/thumb.jpg?t=4025&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 4110,
+      "title": "Dom Økern-drap",
+      "img": "https://nrk-od-world-58.akamaized.net/open/ps/nnfa/nnfa05121126/b140b98c-6.smil/thumb.jpg?t=4135&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 4231,
+      "title": "Uro mellom Pakistan og Afghanistan",
+      "img": "https://nrk-od-world-58.akamaized.net/open/ps/nnfa/nnfa05121126/b140b98c-6.smil/thumb.jpg?t=4257&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 4491,
+      "title": "Topper 07:44",
+      "img": "https://nrk-od-world-58.akamaized.net/open/ps/nnfa/nnfa05121126/b140b98c-6.smil/thumb.jpg?t=4516&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 4499,
+      "title": "Overgang til Politisk kvarter",
+      "img": "https://nrk-od-world-58.akamaized.net/open/ps/nnfa/nnfa05121126/b140b98c-6.smil/thumb.jpg?t=4524&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 5398,
+      "title": "NRK Nyheter 08:00",
+      "img": "https://nrk-od-world-58.akamaized.net/open/ps/nnfa/nnfa05121126/b140b98c-6.smil/thumb.jpg?t=5424&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 5579,
+      "title": "Åpning 08:03",
+      "img": "https://nrk-od-world-58.akamaized.net/open/ps/nnfa/nnfa05121126/b140b98c-6.smil/thumb.jpg?t=5604&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 5640,
+      "title": "Brannen i Trondheim",
+      "img": "https://nrk-od-world-58.akamaized.net/open/ps/nnfa/nnfa05121126/b140b98c-6.smil/thumb.jpg?t=5666&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 5818,
+      "title": "Siste fra brannen i Trondheim",
+      "img": "https://nrk-od-world-58.akamaized.net/open/ps/nnfa/nnfa05121126/b140b98c-6.smil/thumb.jpg?t=5843&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 6027,
+      "title": "Ny regjering i Israel",
+      "img": "https://nrk-od-world-58.akamaized.net/open/ps/nnfa/nnfa05121126/b140b98c-6.smil/thumb.jpg?t=6052&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 6231,
+      "title": "Pårørende i eldreomsorg",
+      "img": "https://nrk-od-world-58.akamaized.net/open/ps/nnfa/nnfa05121126/b140b98c-6.smil/thumb.jpg?t=6256&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 6287,
+      "title": "Italiensk eldreomsorg",
+      "img": "https://nrk-od-world-58.akamaized.net/open/ps/nnfa/nnfa05121126/b140b98c-6.smil/thumb.jpg?t=6313&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 6529,
+      "title": "Overskrifter 08:15",
+      "img": "https://nrk-od-world-58.akamaized.net/open/ps/nnfa/nnfa05121126/b140b98c-6.smil/thumb.jpg?t=6554&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 6579,
+      "title": "Fredagspanelet",
+      "img": "https://nrk-od-world-58.akamaized.net/open/ps/nnfa/nnfa05121126/b140b98c-6.smil/thumb.jpg?t=6605&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 7259,
+      "title": "Overskrifter 08:30",
+      "img": "https://nrk-od-world-58.akamaized.net/open/ps/nnfa/nnfa05121126/b140b98c-6.smil/thumb.jpg?t=7284&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 7296,
+      "title": "Brann i Trondheim Spektrum",
+      "img": "https://nrk-od-world-58.akamaized.net/open/ps/nnfa/nnfa05121126/b140b98c-6.smil/thumb.jpg?t=7321&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 7385,
+      "title": "Brann i Trondheim Spektrum – direkte",
+      "img": "https://nrk-od-world-58.akamaized.net/open/ps/nnfa/nnfa05121126/b140b98c-6.smil/thumb.jpg?t=7411&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 7507,
+      "title": "Nye tiltak mot togkaos",
+      "img": "https://nrk-od-world-58.akamaized.net/open/ps/nnfa/nnfa05121126/b140b98c-6.smil/thumb.jpg?t=7533&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 7670,
+      "title": "Togpassasjerer i Askim",
+      "img": "https://nrk-od-world-58.akamaized.net/open/ps/nnfa/nnfa05121126/b140b98c-6.smil/thumb.jpg?t=7695&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 7895,
+      "title": "Dom etter Økern-drapet i dag",
+      "img": "https://nrk-od-world-58.akamaized.net/open/ps/nnfa/nnfa05121126/b140b98c-6.smil/thumb.jpg?t=7921&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 7996,
+      "title": "Dom i Økern-drapssaken",
+      "img": "https://nrk-od-world-58.akamaized.net/open/ps/nnfa/nnfa05121126/b140b98c-6.smil/thumb.jpg?t=8022&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 8182,
+      "title": "Overskrifter 08:45",
+      "img": "https://nrk-od-world-58.akamaized.net/open/ps/nnfa/nnfa05121126/b140b98c-6.smil/thumb.jpg?t=8208&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 8224,
+      "title": "Norge gratulerer Eisenkot",
+      "img": "https://nrk-od-world-58.akamaized.net/open/ps/nnfa/nnfa05121126/b140b98c-6.smil/thumb.jpg?t=8250&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 8375,
+      "title": "Pårørende i eldreomsorg",
+      "img": "https://nrk-od-world-58.akamaized.net/open/ps/nnfa/nnfa05121126/b140b98c-6.smil/thumb.jpg?t=8401&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 8534,
+      "title": "Årets beste serier",
+      "img": "https://nrk-od-world-58.akamaized.net/open/ps/nnfa/nnfa05121126/b140b98c-6.smil/thumb.jpg?t=8560&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 8820,
+      "title": "Været i dag",
+      "img": "https://nrk-od-world-58.akamaized.net/open/ps/nnfa/nnfa05121126/b140b98c-6.smil/thumb.jpg?t=8845&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 8982,
+      "title": "Avslutning",
+      "img": "https://nrk-od-world-58.akamaized.net/open/ps/nnfa/nnfa05121126/b140b98c-6.smil/thumb.jpg?t=9003.36&scale=1920x1080&v=high"
+    }
+  ]
+}
