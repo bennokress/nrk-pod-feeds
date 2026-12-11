@@ -1,0 +1,73 @@
+{
+  "version": "1.2.0",
+  "title": "Nobels fredspris delt ut i dag",
+  "author": "NRK",
+  "podcastName": "Dagsnytt 18",
+  "chapters": [
+    {
+      "startTime": 2,
+      "title": "Dagsnytt atten",
+      "img": "https://nrk-od-world-36.akamaized.net/open/ps/nnfa/nnfa56121026/dddad3c5-7.smil/thumb.jpg?t=27&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 67,
+      "title": "Pillay fikk Nobels fredspris",
+      "img": "https://nrk-od-world-36.akamaized.net/open/ps/nnfa/nnfa56121026/dddad3c5-7.smil/thumb.jpg?t=92&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 828,
+      "title": "JINGLE",
+      "img": "https://nrk-od-world-36.akamaized.net/open/ps/nnfa/nnfa56121026/dddad3c5-7.smil/thumb.jpg?t=854&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 845,
+      "title": "Dagligvarepriser",
+      "img": "https://nrk-od-world-36.akamaized.net/open/ps/nnfa/nnfa56121026/dddad3c5-7.smil/thumb.jpg?t=870&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1298,
+      "title": "Prisveksten fortsetter",
+      "img": "https://nrk-od-world-36.akamaized.net/open/ps/nnfa/nnfa56121026/dddad3c5-7.smil/thumb.jpg?t=1323&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1541,
+      "title": "Innovasjon Norge",
+      "img": "https://nrk-od-world-36.akamaized.net/open/ps/nnfa/nnfa56121026/dddad3c5-7.smil/thumb.jpg?t=1567&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1978,
+      "title": "JINGLE",
+      "img": "https://nrk-od-world-36.akamaized.net/open/ps/nnfa/nnfa56121026/dddad3c5-7.smil/thumb.jpg?t=2003&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2004,
+      "title": "Putins tale",
+      "img": "https://nrk-od-world-36.akamaized.net/open/ps/nnfa/nnfa56121026/dddad3c5-7.smil/thumb.jpg?t=2029&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2496,
+      "title": "Ukrainere rømmer til Wien",
+      "img": "https://nrk-od-world-36.akamaized.net/open/ps/nnfa/nnfa56121026/dddad3c5-7.smil/thumb.jpg?t=2521&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 3062,
+      "title": "JINGLE",
+      "img": "https://nrk-od-world-36.akamaized.net/open/ps/nnfa/nnfa56121026/dddad3c5-7.smil/thumb.jpg?t=3087&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 3075,
+      "title": "Lærerduell",
+      "img": "https://nrk-od-world-36.akamaized.net/open/ps/nnfa/nnfa56121026/dddad3c5-7.smil/thumb.jpg?t=3100&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 3486,
+      "title": "AVSLUTNING",
+      "img": "https://nrk-od-world-36.akamaized.net/open/ps/nnfa/nnfa56121026/dddad3c5-7.smil/thumb.jpg?t=3511&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 3494,
+      "title": "SLUTTKJENNING",
+      "img": "https://nrk-od-world-36.akamaized.net/open/ps/nnfa/nnfa56121026/dddad3c5-7.smil/thumb.jpg?t=3519&scale=1920x1080&v=high"
+    }
+  ]
+}

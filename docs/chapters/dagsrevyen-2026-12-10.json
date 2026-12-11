@@ -1,0 +1,133 @@
+{
+  "version": "1.2.0",
+  "title": "Pillay: Jeg har blitt demonisert",
+  "author": "NRK",
+  "podcastName": "Dagsrevyen",
+  "chapters": [
+    {
+      "startTime": 0,
+      "title": "Dagsrevyen",
+      "img": "https://nrk-od-world-74.akamaized.net/open/ps/nnfa/nnfa19121026/82cfc40b-19.smil/thumb.jpg?t=25&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 25,
+      "title": "Direkte Oslo",
+      "img": "https://nrk-od-world-74.akamaized.net/open/ps/nnfa/nnfa19121026/82cfc40b-19.smil/thumb.jpg?t=50&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 166,
+      "title": "Nobelseremoni",
+      "img": "https://nrk-od-world-74.akamaized.net/open/ps/nnfa/nnfa19121026/82cfc40b-19.smil/thumb.jpg?t=191&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 328,
+      "title": "Direkte: Oslo",
+      "img": "https://nrk-od-world-74.akamaized.net/open/ps/nnfa/nnfa19121026/82cfc40b-19.smil/thumb.jpg?t=353&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 491,
+      "title": "Barnas fredspris",
+      "img": "https://nrk-od-world-74.akamaized.net/open/ps/nnfa/nnfa19121026/82cfc40b-19.smil/thumb.jpg?t=517&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 578,
+      "title": "Gjest Sigurd",
+      "img": "https://nrk-od-world-74.akamaized.net/open/ps/nnfa/nnfa19121026/82cfc40b-19.smil/thumb.jpg?t=604&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 723,
+      "title": "Nobel Sverige",
+      "img": "https://nrk-od-world-74.akamaized.net/open/ps/nnfa/nnfa19121026/82cfc40b-19.smil/thumb.jpg?t=749&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 835,
+      "title": "Norsk økonomi",
+      "img": "https://nrk-od-world-74.akamaized.net/open/ps/nnfa/nnfa19121026/82cfc40b-19.smil/thumb.jpg?t=860&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 965,
+      "title": "Mobbetall",
+      "img": "https://nrk-od-world-74.akamaized.net/open/ps/nnfa/nnfa19121026/82cfc40b-19.smil/thumb.jpg?t=990&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1085,
+      "title": "Ny regjering Israel",
+      "img": "https://nrk-od-world-74.akamaized.net/open/ps/nnfa/nnfa19121026/82cfc40b-19.smil/thumb.jpg?t=1110&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1211,
+      "title": "Nyhetsmeldinger",
+      "img": "https://nrk-od-world-74.akamaized.net/open/ps/nnfa/nnfa19121026/82cfc40b-19.smil/thumb.jpg?t=1236&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1313,
+      "title": "Frp syrere",
+      "img": "https://nrk-od-world-74.akamaized.net/open/ps/nnfa/nnfa19121026/82cfc40b-19.smil/thumb.jpg?t=1338&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1437,
+      "title": "Fulle sykehus",
+      "img": "https://nrk-od-world-74.akamaized.net/open/ps/nnfa/nnfa19121026/82cfc40b-19.smil/thumb.jpg?t=1463&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1551,
+      "title": "Alle elsker Rasmus",
+      "img": "https://nrk-od-world-74.akamaized.net/open/ps/nnfa/nnfa19121026/82cfc40b-19.smil/thumb.jpg?t=1577&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1616,
+      "title": "Direkte: Stockholm",
+      "img": "https://nrk-od-world-74.akamaized.net/open/ps/nnfa/nnfa19121026/82cfc40b-19.smil/thumb.jpg?t=1642&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1729,
+      "title": "Alle elsker Rasmus",
+      "img": "https://nrk-od-world-74.akamaized.net/open/ps/nnfa/nnfa19121026/82cfc40b-19.smil/thumb.jpg?t=1755&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1808,
+      "title": "Direkte: Stockholm",
+      "img": "https://nrk-od-world-74.akamaized.net/open/ps/nnfa/nnfa19121026/82cfc40b-19.smil/thumb.jpg?t=1834&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1916,
+      "title": "Sporten",
+      "img": "https://nrk-od-world-74.akamaized.net/open/ps/nnfa/nnfa19121026/82cfc40b-19.smil/thumb.jpg?t=1941&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1923,
+      "title": "Skiskyting",
+      "img": "https://nrk-od-world-74.akamaized.net/open/ps/nnfa/nnfa19121026/82cfc40b-19.smil/thumb.jpg?t=1948&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2011,
+      "title": "Håndball",
+      "img": "https://nrk-od-world-74.akamaized.net/open/ps/nnfa/nnfa19121026/82cfc40b-19.smil/thumb.jpg?t=2037&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2117,
+      "title": "NHL",
+      "img": "https://nrk-od-world-74.akamaized.net/open/ps/nnfa/nnfa19121026/82cfc40b-19.smil/thumb.jpg?t=2142&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2154,
+      "title": "Friidrett",
+      "img": "https://nrk-od-world-74.akamaized.net/open/ps/nnfa/nnfa19121026/82cfc40b-19.smil/thumb.jpg?t=2179&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2252,
+      "title": "Værmelding",
+      "img": "https://nrk-od-world-74.akamaized.net/open/ps/nnfa/nnfa19121026/82cfc40b-19.smil/thumb.jpg?t=2278&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2430,
+      "title": "Grand Nobel",
+      "img": "https://nrk-od-world-74.akamaized.net/open/ps/nnfa/nnfa19121026/82cfc40b-19.smil/thumb.jpg?t=2456&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2465,
+      "title": "Direkte:Oslo",
+      "img": "https://nrk-od-world-74.akamaized.net/open/ps/nnfa/nnfa19121026/82cfc40b-19.smil/thumb.jpg?t=2490&scale=1920x1080&v=high"
+    }
+  ]
+}
