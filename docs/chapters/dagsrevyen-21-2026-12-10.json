@@ -1,0 +1,53 @@
+{
+  "version": "1.2.0",
+  "title": "Kraftig brann i Trondheim Spektrum",
+  "author": "NRK",
+  "podcastName": "Dagsrevyen 21",
+  "chapters": [
+    {
+      "startTime": 8,
+      "title": "Dagsrevyen 21",
+      "img": "https://nrk-od-world-37.akamaized.net/open/ps/nnfa/nnfa21121026/217f48f6-7.smil/thumb.jpg?t=34&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 39,
+      "title": "Brann Trondheim Spektrum",
+      "img": "https://nrk-od-world-37.akamaized.net/open/ps/nnfa/nnfa21121026/217f48f6-7.smil/thumb.jpg?t=65&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 88,
+      "title": "Israel regjering",
+      "img": "https://nrk-od-world-37.akamaized.net/open/ps/nnfa/nnfa21121026/217f48f6-7.smil/thumb.jpg?t=113&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 157,
+      "title": "Israel flagg Grand",
+      "img": "https://nrk-od-world-37.akamaized.net/open/ps/nnfa/nnfa21121026/217f48f6-7.smil/thumb.jpg?t=182&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 186,
+      "title": "Ny huang-høring",
+      "img": "https://nrk-od-world-37.akamaized.net/open/ps/nnfa/nnfa21121026/217f48f6-7.smil/thumb.jpg?t=212&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 224,
+      "title": "DAGSREVYPAKKE",
+      "img": "https://nrk-od-world-37.akamaized.net/open/ps/nnfa/nnfa21121026/217f48f6-7.smil/thumb.jpg?t=249&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 357,
+      "title": "Direkte:",
+      "img": "https://nrk-od-world-37.akamaized.net/open/ps/nnfa/nnfa21121026/217f48f6-7.smil/thumb.jpg?t=382&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 622,
+      "title": "Været",
+      "img": "https://nrk-od-world-37.akamaized.net/open/ps/nnfa/nnfa21121026/217f48f6-7.smil/thumb.jpg?t=647&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 672,
+      "title": "AVSLUTT",
+      "img": "https://nrk-od-world-37.akamaized.net/open/ps/nnfa/nnfa21121026/217f48f6-7.smil/thumb.jpg?t=693.6&scale=1920x1080&v=high"
+    }
+  ]
+}
