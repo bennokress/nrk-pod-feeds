@@ -1,0 +1,128 @@
+{
+  "version": "1.2.0",
+  "title": "Hertuginne Meghans pass lekket",
+  "author": "NRK",
+  "podcastName": "Dagsrevyen",
+  "chapters": [
+    {
+      "startTime": 10,
+      "title": "Dagsrevyen",
+      "img": "https://nrk-od-world-98.akamaized.net/open/ps/nnfa/nnfa19121126/a3553f41-5.smil/thumb.jpg?t=35&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 60,
+      "title": "Ukraina",
+      "img": "https://nrk-od-world-98.akamaized.net/open/ps/nnfa/nnfa19121126/a3553f41-5.smil/thumb.jpg?t=85&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 76,
+      "title": "Direkte Kyiv",
+      "img": "https://nrk-od-world-98.akamaized.net/open/ps/nnfa/nnfa19121126/a3553f41-5.smil/thumb.jpg?t=102&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 134,
+      "title": "Ukraina",
+      "img": "https://nrk-od-world-98.akamaized.net/open/ps/nnfa/nnfa19121126/a3553f41-5.smil/thumb.jpg?t=160&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 215,
+      "title": "Direkte Kyiv",
+      "img": "https://nrk-od-world-98.akamaized.net/open/ps/nnfa/nnfa19121126/a3553f41-5.smil/thumb.jpg?t=240&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 269,
+      "title": "Samtale Eide og Lavrov",
+      "img": "https://nrk-od-world-98.akamaized.net/open/ps/nnfa/nnfa19121126/a3553f41-5.smil/thumb.jpg?t=295&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 290,
+      "title": "Datalekkasje",
+      "img": "https://nrk-od-world-98.akamaized.net/open/ps/nnfa/nnfa19121126/a3553f41-5.smil/thumb.jpg?t=316&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 417,
+      "title": "Brann Trondheim",
+      "img": "https://nrk-od-world-98.akamaized.net/open/ps/nnfa/nnfa19121126/a3553f41-5.smil/thumb.jpg?t=442&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 552,
+      "title": "Direkte: Trondheim",
+      "img": "https://nrk-od-world-98.akamaized.net/open/ps/nnfa/nnfa19121126/a3553f41-5.smil/thumb.jpg?t=578&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 673,
+      "title": "Togkaos tiltak",
+      "img": "https://nrk-od-world-98.akamaized.net/open/ps/nnfa/nnfa19121126/a3553f41-5.smil/thumb.jpg?t=699&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 790,
+      "title": "Thomas Quick",
+      "img": "https://nrk-od-world-98.akamaized.net/open/ps/nnfa/nnfa19121126/a3553f41-5.smil/thumb.jpg?t=816&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 826,
+      "title": "Ekstremisme",
+      "img": "https://nrk-od-world-98.akamaized.net/open/ps/nnfa/nnfa19121126/a3553f41-5.smil/thumb.jpg?t=852&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 863,
+      "title": "Pårørende",
+      "img": "https://nrk-od-world-98.akamaized.net/open/ps/nnfa/nnfa19121126/a3553f41-5.smil/thumb.jpg?t=888&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 992,
+      "title": "Israel regjering",
+      "img": "https://nrk-od-world-98.akamaized.net/open/ps/nnfa/nnfa19121126/a3553f41-5.smil/thumb.jpg?t=1018&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1096,
+      "title": "Direkte: Istanbul",
+      "img": "https://nrk-od-world-98.akamaized.net/open/ps/nnfa/nnfa19121126/a3553f41-5.smil/thumb.jpg?t=1122&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1192,
+      "title": "Kirkekutt",
+      "img": "https://nrk-od-world-98.akamaized.net/open/ps/nnfa/nnfa19121126/a3553f41-5.smil/thumb.jpg?t=1217&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1292,
+      "title": "Grøtbord",
+      "img": "https://nrk-od-world-98.akamaized.net/open/ps/nnfa/nnfa19121126/a3553f41-5.smil/thumb.jpg?t=1318&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1365,
+      "title": "Sporten",
+      "img": "https://nrk-od-world-98.akamaized.net/open/ps/nnfa/nnfa19121126/a3553f41-5.smil/thumb.jpg?t=1390&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1371,
+      "title": "VM-trekning",
+      "img": "https://nrk-od-world-98.akamaized.net/open/ps/nnfa/nnfa19121126/a3553f41-5.smil/thumb.jpg?t=1397&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1393,
+      "title": "Klavenes, Pillay",
+      "img": "https://nrk-od-world-98.akamaized.net/open/ps/nnfa/nnfa19121126/a3553f41-5.smil/thumb.jpg?t=1418&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1448,
+      "title": "Skiskyting",
+      "img": "https://nrk-od-world-98.akamaized.net/open/ps/nnfa/nnfa19121126/a3553f41-5.smil/thumb.jpg?t=1473&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1489,
+      "title": "Langrenn",
+      "img": "https://nrk-od-world-98.akamaized.net/open/ps/nnfa/nnfa19121126/a3553f41-5.smil/thumb.jpg?t=1514&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1504,
+      "title": "Håndball",
+      "img": "https://nrk-od-world-98.akamaized.net/open/ps/nnfa/nnfa19121126/a3553f41-5.smil/thumb.jpg?t=1530&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1569,
+      "title": "Værmelding",
+      "img": "https://nrk-od-world-98.akamaized.net/open/ps/nnfa/nnfa19121126/a3553f41-5.smil/thumb.jpg?t=1594&scale=1920x1080&v=high"
+    }
+  ]
+}

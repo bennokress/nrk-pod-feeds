@@ -1,0 +1,48 @@
+{
+  "version": "1.2.0",
+  "title": "Fortsatt overnatting ved koranskoler",
+  "author": "NRK",
+  "podcastName": "Dagsnytt 18",
+  "chapters": [
+    {
+      "startTime": 0,
+      "title": "Dagsnytt atten",
+      "img": "https://nrk-od-world-60.akamaized.net/open/ps/nnfa/nnfa56121126/659f0274-5.smil/thumb.jpg?t=25&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 53,
+      "title": "Ansvar for jernbanen",
+      "img": "https://nrk-od-world-60.akamaized.net/open/ps/nnfa/nnfa56121126/659f0274-5.smil/thumb.jpg?t=78&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1188,
+      "title": "Overnatting på koranskoler",
+      "img": "https://nrk-od-world-60.akamaized.net/open/ps/nnfa/nnfa56121126/659f0274-5.smil/thumb.jpg?t=1214&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1839,
+      "title": "Netanyahu oppfordrer til demonstrasjon",
+      "img": "https://nrk-od-world-60.akamaized.net/open/ps/nnfa/nnfa56121126/659f0274-5.smil/thumb.jpg?t=1864&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2138,
+      "title": "KI-debatt",
+      "img": "https://nrk-od-world-60.akamaized.net/open/ps/nnfa/nnfa56121126/659f0274-5.smil/thumb.jpg?t=2164&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2671,
+      "title": "Søndagsåpne butikker",
+      "img": "https://nrk-od-world-60.akamaized.net/open/ps/nnfa/nnfa56121126/659f0274-5.smil/thumb.jpg?t=2696&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 3055,
+      "title": "Manusforfattere",
+      "img": "https://nrk-od-world-60.akamaized.net/open/ps/nnfa/nnfa56121126/659f0274-5.smil/thumb.jpg?t=3081&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 3529,
+      "title": "SLUTTKJENNING",
+      "img": "https://nrk-od-world-60.akamaized.net/open/ps/nnfa/nnfa56121126/659f0274-5.smil/thumb.jpg?t=3542.76&scale=1920x1080&v=high"
+    }
+  ]
+}
