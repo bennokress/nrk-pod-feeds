@@ -1,0 +1,63 @@
+{
+  "version": "1.2.0",
+  "title": "Varsler krigspause",
+  "author": "NRK",
+  "podcastName": "Kveldsnytt",
+  "chapters": [
+    {
+      "startTime": 0,
+      "title": "VIGNETT",
+      "img": "https://nrk-od-world-24.akamaized.net/open/ps/nnfa/nnfa23121126/444230a1-7.smil/thumb.jpg?t=25&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 51,
+      "title": "Ukraina",
+      "img": "https://nrk-od-world-24.akamaized.net/open/ps/nnfa/nnfa23121126/444230a1-7.smil/thumb.jpg?t=76&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 224,
+      "title": "Skyting Milwaukee",
+      "img": "https://nrk-od-world-24.akamaized.net/open/ps/nnfa/nnfa23121126/444230a1-7.smil/thumb.jpg?t=249&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 250,
+      "title": "Brannen i Trondheim",
+      "img": "https://nrk-od-world-24.akamaized.net/open/ps/nnfa/nnfa23121126/444230a1-7.smil/thumb.jpg?t=275&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 346,
+      "title": "Barnehagestreik",
+      "img": "https://nrk-od-world-24.akamaized.net/open/ps/nnfa/nnfa23121126/444230a1-7.smil/thumb.jpg?t=371&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 392,
+      "title": "Lagsprint i Davos",
+      "img": "https://nrk-od-world-24.akamaized.net/open/ps/nnfa/nnfa23121126/444230a1-7.smil/thumb.jpg?t=417&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 465,
+      "title": "VM-trekning",
+      "img": "https://nrk-od-world-24.akamaized.net/open/ps/nnfa/nnfa23121126/444230a1-7.smil/thumb.jpg?t=490&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 556,
+      "title": "Skiskyting",
+      "img": "https://nrk-od-world-24.akamaized.net/open/ps/nnfa/nnfa23121126/444230a1-7.smil/thumb.jpg?t=581&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 582,
+      "title": "Chiakha toppscorer",
+      "img": "https://nrk-od-world-24.akamaized.net/open/ps/nnfa/nnfa23121126/444230a1-7.smil/thumb.jpg?t=608&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 687,
+      "title": "Været Kveldsnytt",
+      "img": "https://nrk-od-world-24.akamaized.net/open/ps/nnfa/nnfa23121126/444230a1-7.smil/thumb.jpg?t=713&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 753,
+      "title": "AVSLUTT",
+      "img": "https://nrk-od-world-24.akamaized.net/open/ps/nnfa/nnfa23121126/444230a1-7.smil/thumb.jpg?t=774.44&scale=1920x1080&v=high"
+    }
+  ]
+}
